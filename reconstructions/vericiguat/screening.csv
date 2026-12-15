@@ -1,0 +1,7 @@
+record,role,provisional_decision,reason,reviewer_1,reviewer_2,resolution
+NCT02861534,VICTORIA,include,Symptomatic HFrEF after worsening with randomized placebo comparator,,,
+NCT05093933,VICTOR,include,Stable HFrEF without recent worsening with randomized placebo comparator,,,
+NCT01951625,SOCRATES-REDUCED,include,Phase 2 multiarm HFrEF trial with exploratory clinical events. Hold from independent pooled estimates until time and arms reconciled,,,
+10.1016/S0140-6736(25)01682-4,Pooled phase 3 report,link,Secondary source covering VICTORIA and VICTOR. No additional trial,,,
+PMID40884032,VICTOR mortality,link,Endpoint report within VICTOR,,,
+NCT06697353,registry candidate,exclude provisionally,Observational design. Verify registry,,,

@@ -2,7 +2,7 @@
 
 [Read the archive](https://mahmood726-cyber.github.io/reconstructions/)
 
-Synthesis is an independent initiative. The example on the landing page uses fictional counts. The risk difference is the treatment event proportion minus the control proportion, multiplied by 100.
+Synthesis is an independent initiative. The vericiguat page is a working preview. Full screening and independent review remain outstanding.
 
 ## What each release should show
 
