@@ -1,0 +1,4 @@
+record,date,decision,reason,human_review
+NCT05420012 / PMC13107246,2026-02-27,include for update provisionally,Randomized placebo controlled HFrEF pilot; 26 randomized and 25 observed at week 12; mortality double zero; hospitalizations all cause; historical registry version not independently retrieved,pending
+10.1093/ejhf/xuag193.597,2026-06-29,exclude provisionally,Randomized 40 participants but open comparison against optimal medical treatment rather than matched placebo; conference abstract only,pending
+PMID40897188,2025-08-30,link secondary report,IPD analysis of VICTORIA and VICTOR; do not add as separate trial,pending
