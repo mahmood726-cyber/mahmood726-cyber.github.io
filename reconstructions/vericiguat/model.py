@@ -12,9 +12,9 @@ def model(rows):
     tau=max(0,(Q-df)/(sum(w)-sum(i*i for i in w)/sum(w)))
     u=[1/(i+tau) for i in v];mean=sum(i*j for i,j in zip(u,y))/sum(u)
     out=dict(random=ci(mean,1/m.sqrt(sum(u))),fixedMH=ci(mh,m.sqrt(P/R/S)),Q=Q,tau2=tau,I2=max(0,100*(1-df/Q)) if Q else 0)
-    if df==1:
+    if df in (1,2):
         scale=max(1,sum(i*(j-mean)**2 for i,j in zip(u,y))/df)
-        out['modifiedHK']=ci(mean,m.sqrt(scale/sum(u)),12.706204736)
+        out['modifiedHK']=ci(mean,m.sqrt(scale/sum(u)),12.706204736 if df==1 else 4.30265273)
     return out
 if __name__=='__main__':
     rows={}

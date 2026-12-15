@@ -41,3 +41,12 @@ HF admission phase 3 only,1,691,2526,747,2524,VICTORIA,Fig 5 and pooled Table 2
 HF admission phase 3 only,2,348,3053,362,3052,VICTOR,Fig 5 and pooled Table 2
 First CV death phase 3 only,1,206,2526,225,2524,VICTORIA,Fig 4 and pooled Table 2
 First CV death phase 3 only,2,201,3053,222,3052,VICTOR,Fig 4 and pooled Table 2
+CV death including phase 2,1,414,2526,441,2524,VICTORIA,Phase 3 reports and pooled Table 2
+CV death including phase 2,2,292,3053,346,3052,VICTOR,Phase 3 reports and pooled Table 2
+CV death including phase 2,3,15,364,6,92,SOCRATES-REDUCED,EU 2013-002287-11 clinical events at 16 weeks
+HF admission including phase 2,1,691,2526,747,2524,VICTORIA,Phase 3 reports and pooled Table 2
+HF admission including phase 2,2,348,3053,362,3052,VICTOR,Phase 3 reports and pooled Table 2
+HF admission including phase 2,3,57,364,21,92,SOCRATES-REDUCED,EU 2013-002287-11 clinical events at 16 weeks
+Registry serious adverse events,1,852,2519,897,2515,VICTORIA,NCT02861534 Results / Serious adverse events / Total
+Registry serious adverse events,2,732,3049,766,3049,VICTOR,NCT05093933 Results / Serious adverse events / Total
+Registry serious adverse events,3,97,363,30,92,SOCRATES-REDUCED,NCT01951625 Results / Serious adverse events / Total
