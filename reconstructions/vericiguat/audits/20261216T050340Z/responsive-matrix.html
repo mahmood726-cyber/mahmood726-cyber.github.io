@@ -50,7 +50,7 @@ function audit(width){
       const controls=[...d.querySelectorAll('button,select,input:not([type="checkbox"]),nav a,.statusRail a')].map(el=>({el,r:el.getBoundingClientRect()})).filter(x=>x.r.width<44||x.r.height<44);
       const landmarks=['.hero h1','.statusRail','#source','#review','#downloads'].filter(selector=>!d.querySelector(selector));
       const sourceLinks=[...d.querySelectorAll('#source a[href]')].filter(a=>/^https?:/.test(a.href));
-      const output=d.querySelector('#out')?.textContent?.trim()||'';
+      const output=d.querySelector('#result')?.textContent?.trim()||'';
       const ok=root.scrollWidth<=viewport+1&&overflow.length===0&&controls.length===0&&landmarks.length===0&&sourceLinks.length>0&&output.startsWith('RR ');
       card.className='result '+(ok?'pass':'fail');
       card.querySelector('strong').textContent=width+' px · '+(ok?'PASS':'CHECK');
