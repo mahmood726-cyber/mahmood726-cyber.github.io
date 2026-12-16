@@ -1,0 +1,14 @@
+SYNTHESIS • RESEARCH EVIDENCE • 16 DECEMBER 2026, 23:00 GMT
+Status: provisional. This is not a manuscript submission or a deposit package. No independent human verification.
+
+M-TEER figure rehearsal
+Inputs: source_inputs.csv and source_receipt.json copied from https://github.com/mahmood726-cyber/e156-ecosystem-starter/tree/81316a6a50b0cdc85ab43c42bab125cec4dafdce/docs/scheduled-research/psx-flagship-pmc-paper/20261215T232716Z-v25; render_mteer.py confirms same named trial order and effect inputs, 24-month endpoint and eligible analytical count of 1,423 candidate participants. The historical input CSV retains its original source URL field; for the primary RESHAPE-HF2 article, use https://doi.org/10.1056/NEJMoa2314328 instead of the obsolete mirror link.
+Endpoint: all-cause mortality at 24 months; hazard ratios; pooled interval uses REML with modified Hartung–Knapp. Full-precision pooled HR 0.75735781660121 (0.4049844915301404–1.4163279690038786). Display at two decimals consistently: 0.76 (0.40–1.42).
+Output: 6.6 × 3.13 inches; vector PDF and SVG, plus LZW-compressed 1,000 dpi RGB TIFF (6,600 × 3,130, no alpha). Rehearsal typography ≥8 pt and scale-mark thickness ≥2 pt at target width. TIFF is a new render from values, not a resampled PNG. Visual PNG inspection and PDF representative text extraction passed. Verify final accepted format, copy quality and paper-to-JATS parity on the future validated deposit. No new XML or DTD/StyleChecker/PMC pass is claimed.
+Reproduce: use Python with Matplotlib 3.10.8 and Pillow; run python render_mteer.py from this folder. All generated outputs marked provisional. Web SVG is not a PMC figure-deposit format.
+TIFF SHA-256: 11ff08851b3c3b096a3cc26a9eae8f55d9812ef6b27bd578c58fc6b3fbbcf57e
+PDF SHA-256: 2650ca5a9758a55ebc298cf81c81a7e6c2d4fbae1dd368d565d98ff7c3f19348
+SVG SHA-256: 5cb0ad648c3d7d492952d259dc8e72dc0e243f9955fe4f950f72fff7a9181add
+
+TB-PRACTECAL source crop
+Nyang’wa et al., Lancet Respiratory Medicine, DOI 10.1016/S2213-2600(23)00389-2. UCL deposited open-access Version of Record (CC BY 4.0): https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf. Render PDF page 7 only at 220 dpi with Poppler crop x=112, y=394, W=648, H=372. Original PDF bytes SHA-256 dbc0888b5e75ff985435fb2599ab771654a345d0193941d90d3e75a2542e597a. Crop SHA-256 a7a9914f615cf7def4edec8ba1e770ca619d499ff3211a95765e737d9590a3da. Labels and lines are a separate HTML overlay. No new clinical pooling.
