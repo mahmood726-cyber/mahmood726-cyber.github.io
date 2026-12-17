@@ -1,0 +1,525 @@
+{
+  "version": "0.1",
+  "status": "Project readiness rule based on RAISE, not an external certification. No lane passed.",
+  "source_version_note": "Official Cochrane implementation guidance reviewed; direct latest RAISE 3 OSF file inaccessible in current check. Reconfirm exact living version and task-level classification before asserting alignment.",
+  "sources": {
+    "joint": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12577299/",
+    "selection": "https://www.cochrane.org/about-us/news/right-tool-right-job-deciding-when-not-use-ai-tool",
+    "raise_project": "https://osf.io/fwaud/",
+    "raise3": "https://osf.io/kd9q5/",
+    "search_reporting": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/"
+  },
+  "calibration_not_validation": {
+    "seed": "psx-raise-feasibility-dec17-v01",
+    "description": "24 provisional identifiers per review; selected deterministically from frozen routes and omit known mapped example IDs. Check report-family overlap, accessibility and rights before assigning. This feasibility panel is not representative enough by itself to establish high recall. Do not pool lane performance; report identifiable eligible records and a CI, and no sensitivity estimate where the denominator is zero. If a known eligible study is missed, a critical extraction value differs, or a source is impermissible, stop the shortcut and revert to manual or redesign and retest. More validation is required before removing any human step.",
+    "known_landmarks_excluded_from_random_sample": true,
+    "sample_route": "45a13cd998c9f36ad6424c1386ed6b3c2c2a5da2"
+  },
+  "checks": {
+    "mteer": {
+      "readiness": "blocked_pending_evidence",
+      "gates": {
+        "purpose": {
+          "status": "partial",
+          "observed": "Workflow scope and authority rule set. Model/configuration receipts for a formal batch not yet recorded.",
+          "independent_signoff": null
+        },
+        "rights": {
+          "status": "pending",
+          "observed": "Public registry and selected entitled crops used for prototypes; complete source and journal permission decision not established.",
+          "independent_signoff": null
+        },
+        "coverage": {
+          "status": "partial",
+          "observed": "Stored route union and known family examples, not an exhaustive trial map or human disposition log.",
+          "independent_signoff": null
+        },
+        "evaluation": {
+          "status": "pending",
+          "observed": "Candidate calibration strata selected; nothing independently judged. Design/tolerance approval, blinded reference and true task performance remain pending.",
+          "independent_signoff": null
+        },
+        "extraction": {
+          "status": "pending",
+          "observed": "27 example fields on source cards; no genuine human verification events or complete outcome ledger.",
+          "independent_signoff": null
+        },
+        "human_timing": {
+          "status": "pending",
+          "observed": "No timed human pilot; not an efficiency claim.",
+          "independent_signoff": null
+        },
+        "disclosure": {
+          "status": "pending",
+          "observed": "Working reporting plan only. Final review-specific disclosure and approval absent.",
+          "independent_signoff": null
+        }
+      },
+      "pilot": {
+        "priority": {
+          "frame_count": 215,
+          "provisional_ids": [
+            "41275243",
+            "30894288",
+            "40357542",
+            "40390996",
+            "42233921",
+            "21503702"
+          ],
+          "reference_locked": false,
+          "prelabel_done": false
+        },
+        "refined_other": {
+          "frame_count": 1025,
+          "provisional_ids": [
+            "28117279",
+            "40018837",
+            "26814651",
+            "33646125",
+            "40270165",
+            "23359543"
+          ],
+          "reference_locked": false,
+          "prelabel_done": false
+        },
+        "prior_only": {
+          "frame_count": 985,
+          "provisional_ids": [
+            "24452608",
+            "25495815",
+            "27752761",
+            "40866032",
+            "33211450",
+            "33498935"
+          ],
+          "reference_locked": false,
+          "prelabel_done": false
+        },
+        "registry_refined": {
+          "frame_count": 75,
+          "provisional_ids": [
+            "NCT04913727",
+            "NCT05298124",
+            "NCT07263659"
+          ],
+          "reference_locked": false,
+          "prelabel_done": false
+        },
+        "registry_prior_only": {
+          "frame_count": 125,
+          "provisional_ids": [
+            "NCT07853963",
+            "NCT05455489",
+            "NCT04200378"
+          ],
+          "reference_locked": false,
+          "prelabel_done": false
+        }
+      }
+    },
+    "af": {
+      "readiness": "blocked_pending_evidence",
+      "gates": {
+        "purpose": {
+          "status": "partial",
+          "observed": "Workflow scope and authority rule set. Model/configuration receipts for a formal batch not yet recorded.",
+          "independent_signoff": null
+        },
+        "rights": {
+          "status": "pending",
+          "observed": "Public registry and selected entitled crops used for prototypes; complete source and journal permission decision not established.",
+          "independent_signoff": null
+        },
+        "coverage": {
+          "status": "partial",
+          "observed": "Stored route union and known family examples, not an exhaustive trial map or human disposition log.",
+          "independent_signoff": null
+        },
+        "evaluation": {
+          "status": "pending",
+          "observed": "Candidate calibration strata selected; nothing independently judged. Design/tolerance approval, blinded reference and true task performance remain pending.",
+          "independent_signoff": null
+        },
+        "extraction": {
+          "status": "pending",
+          "observed": "27 example fields on source cards; no genuine human verification events or complete outcome ledger.",
+          "independent_signoff": null
+        },
+        "human_timing": {
+          "status": "pending",
+          "observed": "No timed human pilot; not an efficiency claim.",
+          "independent_signoff": null
+        },
+        "disclosure": {
+          "status": "pending",
+          "observed": "Working reporting plan only. Final review-specific disclosure and approval absent.",
+          "independent_signoff": null
+        }
+      },
+      "pilot": {
+        "priority": {
+          "frame_count": 148,
+          "provisional_ids": [
+            "26133284",
+            "32412119",
+            "29579168",
+            "34674223",
+            "28975641",
+            "40875644"
+          ],
+          "reference_locked": false,
+          "prelabel_done": false
+        },
+        "refined_other": {
+          "frame_count": 410,
+          "provisional_ids": [
+            "23567770",
+            "29138143",
+            "11084094",
+            "15623542",
+            "33382500",
+            "30754983"
+          ],
+          "reference_locked": false,
+          "prelabel_done": false
+        },
+        "prior_only": {
+          "frame_count": 959,
+          "provisional_ids": [
+            "28357448",
+            "16416065",
+            "19182738",
+            "29590385",
+            "28028067",
+            "21894821"
+          ],
+          "reference_locked": false,
+          "prelabel_done": false
+        },
+        "registry_refined": {
+          "frame_count": 58,
+          "provisional_ids": [
+            "NCT03140631",
+            "NCT07316270",
+            "NCT06598280"
+          ],
+          "reference_locked": false,
+          "prelabel_done": false
+        },
+        "registry_prior_only": {
+          "frame_count": 68,
+          "provisional_ids": [
+            "NCT06987825",
+            "NCT05221229",
+            "NCT04997824"
+          ],
+          "reference_locked": false,
+          "prelabel_done": false
+        }
+      }
+    },
+    "tb": {
+      "readiness": "blocked_pending_evidence",
+      "gates": {
+        "purpose": {
+          "status": "partial",
+          "observed": "Workflow scope and authority rule set. Model/configuration receipts for a formal batch not yet recorded.",
+          "independent_signoff": null
+        },
+        "rights": {
+          "status": "pending",
+          "observed": "Public registry and selected entitled crops used for prototypes; complete source and journal permission decision not established.",
+          "independent_signoff": null
+        },
+        "coverage": {
+          "status": "partial",
+          "observed": "Stored route union and known family examples, not an exhaustive trial map or human disposition log.",
+          "independent_signoff": null
+        },
+        "evaluation": {
+          "status": "pending",
+          "observed": "Candidate calibration strata selected; nothing independently judged. Design/tolerance approval, blinded reference and true task performance remain pending.",
+          "independent_signoff": null
+        },
+        "extraction": {
+          "status": "pending",
+          "observed": "27 example fields on source cards; no genuine human verification events or complete outcome ledger.",
+          "independent_signoff": null
+        },
+        "human_timing": {
+          "status": "pending",
+          "observed": "No timed human pilot; not an efficiency claim.",
+          "independent_signoff": null
+        },
+        "disclosure": {
+          "status": "pending",
+          "observed": "Working reporting plan only. Final review-specific disclosure and approval absent.",
+          "independent_signoff": null
+        }
+      },
+      "pilot": {
+        "priority": {
+          "frame_count": 184,
+          "provisional_ids": [
+            "29059214",
+            "22640511",
+            "36209235",
+            "30477961",
+            "41972019",
+            "39330900"
+          ],
+          "reference_locked": false,
+          "prelabel_done": false
+        },
+        "refined_other": {
+          "frame_count": 1432,
+          "provisional_ids": [
+            "35170980",
+            "37154592",
+            "27149451",
+            "27818361",
+            "24846578",
+            "32691718"
+          ],
+          "reference_locked": false,
+          "prelabel_done": false
+        },
+        "prior_only": {
+          "frame_count": 1199,
+          "provisional_ids": [
+            "38161267",
+            "32444311",
+            "23422415",
+            "27698595",
+            "39161971",
+            "36185922"
+          ],
+          "reference_locked": false,
+          "prelabel_done": false
+        },
+        "registry_refined": {
+          "frame_count": 160,
+          "provisional_ids": [
+            "NCT05917340",
+            "NCT03032367",
+            "NCT05007821"
+          ],
+          "reference_locked": false,
+          "prelabel_done": false
+        },
+        "registry_prior_only": {
+          "frame_count": 30,
+          "provisional_ids": [
+            "NCT07191834",
+            "NCT02120638",
+            "NCT04783727"
+          ],
+          "reference_locked": false,
+          "prelabel_done": false
+        }
+      }
+    },
+    "vivax": {
+      "readiness": "blocked_pending_evidence",
+      "gates": {
+        "purpose": {
+          "status": "partial",
+          "observed": "Workflow scope and authority rule set. Model/configuration receipts for a formal batch not yet recorded.",
+          "independent_signoff": null
+        },
+        "rights": {
+          "status": "pending",
+          "observed": "Public registry and selected entitled crops used for prototypes; complete source and journal permission decision not established.",
+          "independent_signoff": null
+        },
+        "coverage": {
+          "status": "partial",
+          "observed": "Stored route union and known family examples, not an exhaustive trial map or human disposition log.",
+          "independent_signoff": null
+        },
+        "evaluation": {
+          "status": "pending",
+          "observed": "Candidate calibration strata selected; nothing independently judged. Design/tolerance approval, blinded reference and true task performance remain pending.",
+          "independent_signoff": null
+        },
+        "extraction": {
+          "status": "pending",
+          "observed": "27 example fields on source cards; no genuine human verification events or complete outcome ledger.",
+          "independent_signoff": null
+        },
+        "human_timing": {
+          "status": "pending",
+          "observed": "No timed human pilot; not an efficiency claim.",
+          "independent_signoff": null
+        },
+        "disclosure": {
+          "status": "pending",
+          "observed": "Working reporting plan only. Final review-specific disclosure and approval absent.",
+          "independent_signoff": null
+        }
+      },
+      "pilot": {
+        "priority": {
+          "frame_count": 167,
+          "provisional_ids": [
+            "10715674",
+            "34930278",
+            "10715673",
+            "29141719",
+            "28143518",
+            "17038680"
+          ],
+          "reference_locked": false,
+          "prelabel_done": false
+        },
+        "refined_other": {
+          "frame_count": 815,
+          "provisional_ids": [
+            "22165853",
+            "41276021",
+            "36941701",
+            "28440745",
+            "35857669",
+            "32338364"
+          ],
+          "reference_locked": false,
+          "prelabel_done": false
+        },
+        "prior_only": {
+          "frame_count": 354,
+          "provisional_ids": [
+            "30753364",
+            "31539427",
+            "764937",
+            "19091042",
+            "29141760",
+            "31678235"
+          ],
+          "reference_locked": false,
+          "prelabel_done": false
+        },
+        "registry_refined": {
+          "frame_count": 68,
+          "provisional_ids": [
+            "NCT01178021",
+            "NCT05879224",
+            "NCT00158587"
+          ],
+          "reference_locked": false,
+          "prelabel_done": false
+        },
+        "registry_prior_only": {
+          "frame_count": 26,
+          "provisional_ids": [
+            "NCT04698980",
+            "NCT01878357",
+            "NCT06191458"
+          ],
+          "reference_locked": false,
+          "prelabel_done": false
+        }
+      }
+    },
+    "finerenone": {
+      "readiness": "blocked_pending_evidence",
+      "gates": {
+        "purpose": {
+          "status": "partial",
+          "observed": "Workflow scope and authority rule set. Model/configuration receipts for a formal batch not yet recorded.",
+          "independent_signoff": null
+        },
+        "rights": {
+          "status": "pending",
+          "observed": "Public registry and selected entitled crops used for prototypes; complete source and journal permission decision not established.",
+          "independent_signoff": null
+        },
+        "coverage": {
+          "status": "partial",
+          "observed": "Stored route union and known family examples, not an exhaustive trial map or human disposition log.",
+          "independent_signoff": null
+        },
+        "evaluation": {
+          "status": "pending",
+          "observed": "Candidate calibration strata selected; nothing independently judged. Design/tolerance approval, blinded reference and true task performance remain pending.",
+          "independent_signoff": null
+        },
+        "extraction": {
+          "status": "pending",
+          "observed": "27 example fields on source cards; no genuine human verification events or complete outcome ledger.",
+          "independent_signoff": null
+        },
+        "human_timing": {
+          "status": "pending",
+          "observed": "No timed human pilot; not an efficiency claim.",
+          "independent_signoff": null
+        },
+        "disclosure": {
+          "status": "pending",
+          "observed": "Working reporting plan only. Final review-specific disclosure and approval absent.",
+          "independent_signoff": null
+        }
+      },
+      "pilot": {
+        "priority": {
+          "frame_count": 213,
+          "provisional_ids": [
+            "42914747",
+            "38858818",
+            "40730031",
+            "42832444",
+            "39193541",
+            "42565898"
+          ],
+          "reference_locked": false,
+          "prelabel_done": false
+        },
+        "refined_other": {
+          "frame_count": 350,
+          "provisional_ids": [
+            "41178160",
+            "41649423",
+            "38095038",
+            "40268166",
+            "36849579",
+            "36094559"
+          ],
+          "reference_locked": false,
+          "prelabel_done": false
+        },
+        "prior_only": {
+          "frame_count": 432,
+          "provisional_ids": [
+            "36331803",
+            "42890508",
+            "41051293",
+            "37664579",
+            "38954133",
+            "42107500"
+          ],
+          "reference_locked": false,
+          "prelabel_done": false
+        },
+        "registry_refined": {
+          "frame_count": 40,
+          "provisional_ids": [
+            "NCT05196035",
+            "NCT07585526",
+            "NCT06818305"
+          ],
+          "reference_locked": false,
+          "prelabel_done": false
+        },
+        "registry_prior_only": {
+          "frame_count": 43,
+          "provisional_ids": [
+            "NCT07056595",
+            "NCT06082063",
+            "NCT06278207"
+          ],
+          "reference_locked": false,
+          "prelabel_done": false
+        }
+      }
+    }
+  }
+}
