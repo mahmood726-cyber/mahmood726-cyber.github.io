@@ -1,0 +1,79 @@
+{
+  "schema_version": "0.1",
+  "status": "Pilot boundary-case review; no independent eligibility statuses",
+  "identifier_counts": {
+    "PubMed": {
+      "memberships": 8082,
+      "unique": 8080,
+      "shared": 2
+    },
+    "ClinicalTrialsGov": {
+      "memberships": 602,
+      "unique": 600,
+      "shared": 2
+    }
+  },
+  "rules": "Stable identifiers only within each database. Do not infer study counts. Independent reviewer decisions are intentionally null.",
+  "cases": [
+    {
+      "lane": "mteer",
+      "study": "MATTERHORN",
+      "identifiers": "PMID 39216093 / NCT02371512",
+      "source": "https://doi.org/10.1056/NEJMoa2408739",
+      "provisional_status": "Comparator does not match",
+      "source_basis": "The randomized comparator is mitral-valve surgery, not medical therapy alone.",
+      "next_decision": "Do not add MATTERHORN as a fourth randomized comparison in the medical-therapy synthesis.",
+      "reviewer_1": null,
+      "reviewer_2": null,
+      "adjudication": null
+    },
+    {
+      "lane": "af",
+      "study": "POCKET-OAC",
+      "identifiers": "NCT06216769",
+      "source": "https://clinicaltrials.gov/api/v2/studies/NCT06216769",
+      "provisional_status": "Awaiting results; comparator check",
+      "source_basis": "The registry record retrieved on 17 December says Recruiting, with no results posted. It tests intermittent management rather than permanent discontinuation.",
+      "next_decision": "Keep in the relevant ongoing-study list; do not impute events or treat it as simple withdrawal.",
+      "reviewer_1": null,
+      "reviewer_2": null,
+      "adjudication": null
+    },
+    {
+      "lane": "tb",
+      "study": "endTB",
+      "identifiers": "NCT02754765",
+      "source": "https://doi.org/10.1056/NEJMoa2400327",
+      "provisional_status": "Duration rule needs adjudication",
+      "source_basis": "This published randomized comparison enrolled people with rifampicin-resistant, fluoroquinolone-susceptible TB and evaluated nine-month intervention regimens.",
+      "next_decision": "If the protocol sets an approximately six-month intervention, this is a duration exclusion; if it asks a broader short-course question, assess separately. Do not choose the scope after seeing effects.",
+      "reviewer_1": null,
+      "reviewer_2": null,
+      "adjudication": null
+    },
+    {
+      "lane": "vivax",
+      "study": "IMPROV",
+      "identifiers": "PMID 31327563",
+      "source": "https://doi.org/10.1016/S0140-6736(19)31285-1",
+      "provisional_status": "Outcome and contrast hold",
+      "source_basis": "IMPROV reports symptomatic recurrence incidence over 12 months after supervised primaquine regimens, not a direct tafenoquine contrast.",
+      "next_decision": "Keep this candidate for appropriately defined primaquine comparisons, not the tafenoquine-versus-primaquine pool by default.",
+      "reviewer_1": null,
+      "reviewer_2": null,
+      "adjudication": null
+    },
+    {
+      "lane": "finerenone",
+      "study": "FIND-CKD",
+      "identifiers": "PMID 42246672 / NCT05047263",
+      "source": "https://doi.org/10.1056/NEJMoa2604625",
+      "provisional_status": "Population does not match",
+      "source_basis": "FIND-CKD enrolled people with chronic kidney disease without diabetes; its primary outcome is change in kidney function.",
+      "next_decision": "Keep it separate from the diabetes-with-CKD, first cardiovascular composite reproduction. Do not equate a shared drug name with eligibility.",
+      "reviewer_1": null,
+      "reviewer_2": null,
+      "adjudication": null
+    }
+  ]
+}
