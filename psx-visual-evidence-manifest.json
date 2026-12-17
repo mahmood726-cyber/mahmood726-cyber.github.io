@@ -1,0 +1,199 @@
+{
+  "af-ablation-anticoagulation": {
+    "asset": "source-evidence.webp",
+    "source": "https://link.springer.com/article/10.1007/s00392-023-02319-9/figures/2",
+    "sha256": "75454522dbe11bd8b7887441bc2b8917c4b80cd95df130207f6919ee3b14b02e",
+    "pixel_cut": null,
+    "annotation_targets": [
+      [
+        [
+          94,
+          63,
+          144,
+          78
+        ],
+        [
+          235,
+          289,
+          275,
+          303
+        ]
+      ],
+      [
+        [
+          423,
+          52,
+          480,
+          66
+        ],
+        [
+          567,
+          292,
+          608,
+          306
+        ]
+      ]
+    ],
+    "credit": "Schrickel et al., ODIn-AF, Figure 2. <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>; cropped and/or annotated.",
+    "review_status": "candidate only"
+  },
+  "short-course-rr-tb": {
+    "asset": "source-evidence.webp",
+    "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+    "sha256": "c1a7971da84cc631ee96491758e282438686486ad4e7b7288b2087264ad11c62",
+    "pixel_cut": [
+      60,
+      198,
+      764,
+      525
+    ],
+    "annotation_targets": [
+      [
+        [
+          306,
+          345,
+          356,
+          369
+        ],
+        [
+          305,
+          384,
+          346,
+          400
+        ]
+      ],
+      [
+        [
+          234,
+          345,
+          282,
+          369
+        ],
+        [
+          229,
+          384,
+          276,
+          400
+        ]
+      ],
+      [
+        [
+          304,
+          486,
+          367,
+          519
+        ]
+      ]
+    ],
+    "credit": "Nyang’wa et al., TB-PRACTECAL final report, Table 2, PDF p. 7.  <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>; cropped and/or annotated.",
+    "review_status": "candidate only"
+  },
+  "vivax-recurrence-prevention": {
+    "asset": "source-evidence.webp",
+    "source": "https://media.malariaworld.org/Effectiveness_and_safety_of_7_day_high_dose_primaquine_and_single_dose_tafenoquine_versus_14_day_low_dose_primaquine_in_patients_with_Plasmodium_vivax_malaria_3ebe701a09.pdf#page=7",
+    "sha256": "f9c5679b697975154bb5ec1493b14233793703cdbca5aa0ac9a8a88f16e539dc",
+    "pixel_cut": [
+      56,
+      712,
+      764,
+      899
+    ],
+    "annotation_targets": [
+      [
+        [
+          214,
+          799,
+          291,
+          814
+        ]
+      ],
+      [
+        [
+          309,
+          799,
+          386,
+          814
+        ],
+        [
+          579,
+          829,
+          660,
+          848
+        ]
+      ],
+      [
+        [
+          397,
+          799,
+          482,
+          814
+        ]
+      ]
+    ],
+    "credit": "Degaga et al., EFFORT, Table 2, PDF p. 7. <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>; cropped and/or annotated.",
+    "review_status": "candidate only"
+  },
+  "finerenone-cv-review": {
+    "asset": "source-evidence.webp",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215341Orig1s000IntegratedR.pdf#page=56",
+    "sha256": "acf46af05765ebb117f3d49e647a4c013a411e01b00995694cb638d1ae80ec60",
+    "pixel_cut": [
+      113,
+      106,
+      850,
+      227
+    ],
+    "annotation_targets": [
+      [
+        [
+          235,
+          198,
+          280,
+          216
+        ]
+      ],
+      [
+        [
+          293,
+          198,
+          340,
+          216
+        ]
+      ],
+      [
+        [
+          695,
+          198,
+          775,
+          216
+        ]
+      ]
+    ],
+    "credit": "US FDA Integrated Review, NDA 215341, Figure 8, PDF p. 56. Cropped and annotated; not an endorsement.",
+    "review_status": "candidate only"
+  },
+  "m-teer-secondary-mr": {
+    "workbook": "visual-source-review.html",
+    "assets": [
+      [
+        "b66b58015885533f785547adcc7c9242696666d3bd9ff39f4a46a6006ba6ad0f",
+        "fda-1.png"
+      ],
+      [
+        "7e3ab683807fe9ed8257129f0ac7a304ac6ee94968727cf9039b82abd8fa2649",
+        "fda-2.png"
+      ],
+      [
+        "cc766d2b26ba516e47c8bbbaa39eab6b9e898f4744fc38aea2d497ac711aaeec",
+        "fda-3.png"
+      ],
+      [
+        "92e574c1f0f302636f98a8fb70f7f5752cabdf5d4e2e78ac6cce34c9b0e6a104",
+        "fda-4.png"
+      ]
+    ],
+    "source": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S028B.pdf",
+    "journal_asset_basis": "factual-only numeric snippets; no full journal pages, arts or distinct table layout",
+    "review_status": "candidate only"
+  }
+}
