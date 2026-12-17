@@ -1,0 +1,153 @@
+{
+  "version": "2026-12-17T02:00Z",
+  "scope": "Selected trial/report links, not a full screening log. Independent review pending for all rows.",
+  "lanes": [
+    {
+      "id": "mteer",
+      "title": "M-TEER for secondary mitral regurgitation",
+      "summary": "One set of randomized trials, two legitimate ways to count participants.",
+      "rows": [
+        [
+          "COAPT",
+          "NCT01626079",
+          "https://pubmed.ncbi.nlm.nih.gov/30280640/",
+          "Main report plus FDA SSED Table 7",
+          "614 randomized. FDA Table 7 supports all-cause mortality HR 0.615 (95% CI 0.463–0.816) at 24 months.",
+          "Keep event counts and Kaplan–Meier percentages separate."
+        ],
+        [
+          "MITRA-FR",
+          "NCT01920698",
+          "https://doi.org/10.1002/ejhf.1616",
+          "Iung et al., Patients and procedures; Table 1 and Fig. 2A",
+          "307 randomized (152 vs 155); three control participants were excluded for consent issues. Mortality analysis: 53/152 vs 52/152, HR 1.02 (95% CI 0.70–1.50).",
+          "The three exclusions explain the arithmetic difference between 1,426 randomized and 1,423 in our mortality inputs, assuming the other trial counts are held fixed."
+        ],
+        [
+          "RESHAPE-HF2",
+          "NCT02444338",
+          "https://doi.org/10.1056/NEJMoa2314328",
+          "Primary article, trial population and primary endpoint",
+          "505 randomized (250 vs 255). The published primary result is a composite rate ratio, not an all-cause mortality hazard ratio.",
+          "The provisional mortality input remains mapped separately; do not substitute the primary composite or imply independent sign-off."
+        ]
+      ]
+    },
+    {
+      "id": "af",
+      "title": "Anticoagulation after AF ablation",
+      "summary": "Separate withdrawal, aspirin substitution, and the MRI and clinical outcomes.",
+      "rows": [
+        [
+          "ODIn-AF",
+          "NCT02067182 · EudraCT 2013-003492-35",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC11269394/",
+          "Design PMID 26514352 and final PMID 37921923; also EU registry",
+          "200 randomized (101 no OAC; 99 dabigatran). The reported 0/90 vs 2/86 pertains to the MRI comparison, not the entire randomized denominator or clinical stroke.",
+          "Link the protocol, registry and final report. Resolve MRI missingness and separate clinical outcomes; do not pool MRI lesions as strokes."
+        ],
+        [
+          "OCEAN",
+          "NCT02168829",
+          "https://doi.org/10.1056/NEJMoa2509688",
+          "Table 2",
+          "Rivaroxaban versus aspirin; 36-month all stroke or systemic embolism 5/641 versus 7/643. Covert MRI lesions belong to a different composite.",
+          "Keep aspirin a separate comparator and do not equate all stroke with ischemic stroke."
+        ],
+        [
+          "OAT pilot",
+          "NCT01959425",
+          "https://clinicaltrials.gov/study/NCT01959425?tab=results",
+          "Registry result and protocol v3.0 §§9.6–10.1",
+          "No recorded events in the mixed major thromboembolism/major bleeding composite; protocol follow-up could end early at recurrence, re-ablation or treatment restart.",
+          "Keep descriptive. The absence of recorded composite events does not establish safety."
+        ]
+      ]
+    },
+    {
+      "id": "tb",
+      "title": "Short-course pulmonary TB",
+      "summary": "BEAT is a distinct candidate, not another arm of TB-PRACTECAL.",
+      "rows": [
+        [
+          "TB-PRACTECAL",
+          "NCT02589782",
+          "https://pubmed.ncbi.nlm.nih.gov/37980911/",
+          "Final Table 2; interim doi:10.1056/NEJMoa2117166",
+          "One trial with interim and final reports. The BPaLM comparison uses a 72-week unfavorable-outcome composite.",
+          "Read the published analysis sets and contrasts separately. Do not count same trial twice or treat shared controls as independent."
+        ],
+        [
+          "BEAT Tuberculosis",
+          "NCT04062201",
+          "https://doi.org/10.1056/NEJMoa2503687",
+          "2026 final Table 2 and Figure 2; preprint doi:10.1101/2025.05.04.25326549",
+          "The South African trial compares a six-month strategy with a nine-month strategy. Successful outcome at end of treatment and at week 76: 174/202 vs 172/200; 203 vs 200 randomized.",
+          "Not a direct replicate of a week-72 unfavorable outcome. Eligibility depends on whether the question is regimen-specific or strategy-based. No new pool."
+        ]
+      ]
+    },
+    {
+      "id": "vivax",
+      "title": "Vivax recurrence prevention",
+      "summary": "Keep the GATHER-only comparison distinct from the published GATHER + DETECTIVE analysis.",
+      "rows": [
+        [
+          "EFFORT",
+          "NCT04411836",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+          "Final Outcomes and Statistical analysis",
+          "Three randomized arms; the day-15 risk set and 97.55% confidence intervals belong to this report.",
+          "Keep tafenoquine vs low-dose primaquine as secondary; avoid trading a published HR for crude event arithmetic."
+        ],
+        [
+          "DETECTIVE phase 3",
+          "NCT01376167",
+          "https://doi.org/10.1056/NEJMoa1710775",
+          "Design, arm allocation and 6-month outcome",
+          "Tafenoquine, placebo and primaquine groups shared chloroquine co-treatment. The published HRs in the abstract compare active arms with placebo.",
+          "Do not call the placebo comparison equivalent to a direct tafenoquine–primaquine HR."
+        ],
+        [
+          "GATHER and prespecified pooled analysis",
+          "NCT02216123; pooled report also uses NCT01376167",
+          "https://pubmed.ncbi.nlm.nih.gov/30650326/",
+          "GATHER methods and published pooled efficacy result",
+          "GATHER is an independent randomized trial, but the report’s pooled six-month efficacy estimate already includes DETECTIVE phase 3.",
+          "Use separately identified trial-level estimates if eligibility and endpoint compatibility hold; never add the combined estimate as an independent third input."
+        ]
+      ]
+    },
+    {
+      "id": "finerenone",
+      "title": "Finerenone cardiovascular review",
+      "summary": "An additional heart-failure trial is not an automatic third DKD composite estimate.",
+      "rows": [
+        [
+          "FIDELIO-DKD and FIGARO-DKD",
+          "NCT02540993; NCT02545049",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC8830527/",
+          "FIDELITY Table 1 footnote a; Results",
+          "FIDELITY reuses both DKD trial cohorts. The aggregate reproduction uses their individual composite HRs, not the pooled FIDELITY result.",
+          "Report the existing scope transparently; do not count pooled FIDELITY as another trial."
+        ],
+        [
+          "FINEARTS-HF",
+          "NCT04435626",
+          "https://doi.org/10.1056/NEJMoa2407107",
+          "Primary article, Methods",
+          "A distinct trial selected by heart failure with mildly reduced or preserved ejection fraction; primary outcome includes recurrent heart-failure events and cardiovascular death.",
+          "Hold its all-trial primary estimate out of the DKD composite reproduction. Investigate a matching subgroup estimand only if the review protocol supports it."
+        ],
+        [
+          "FINE-HEART",
+          "Pooled report of the three parent NCTs",
+          "https://doi.org/10.1038/s41591-024-03264-4",
+          "Methods and outcome definitions",
+          "This is participant-level pooling of all three parents; cardiovascular death is primary. Urgent heart-failure visits were not collected in the two DKD parents.",
+          "Useful to justify endpoint harmonization; not another independent cohort or a source for an interchangeable effect."
+        ]
+      ]
+    }
+  ]
+}
