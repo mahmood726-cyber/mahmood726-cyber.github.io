@@ -1,0 +1,51 @@
+{
+  "date_utc": "2026-12-17",
+  "status": "Source observations for future independent RoB 2 review; no ratings or certainty judgments",
+  "rows": [
+    {
+      "lane": "Valve repair",
+      "title": "MITRA-FR · 24-month all-cause mortality",
+      "source": "https://doi.org/10.1002/ejhf.1616",
+      "locator": "Results, Patients and procedures and Efficacy outcomes",
+      "observation": "Three controls were excluded after randomization for consent issues. At 24 months data were available for 149/152 intervention and 140/152 control participants.",
+      "review_question": "Check how losses and consent exclusions affect the hazard-ratio risk set. Unequal data availability is a question for review, not a bias judgement.",
+      "rating": null
+    },
+    {
+      "lane": "AF ablation",
+      "title": "ODIn-AF · 12-month MRI endpoint",
+      "source": "https://link.springer.com/article/10.1007/s00392-023-02319-9",
+      "locator": "Results, Table 2 and Figure 2",
+      "observation": "Final MRI was missing for 11/101 in the no-anticoagulant arm and 13/99 on anticoagulation. Observed lesions were 0/90 and 2/86. Counting all missing scans as events changes those to 11/101 and 15/99.",
+      "review_question": "Keep observed and missing-as-event rows separate, and neither is clinical stroke. Record 10 restarts and two discontinuations separately when considering effects of assignment.",
+      "rating": null
+    },
+    {
+      "lane": "Pulmonary TB",
+      "title": "TB-PRACTECAL · 72-week unfavorable outcome",
+      "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+      "locator": "Main report Methods and Table 2",
+      "observation": "The result includes treatment discontinuation and loss to follow-up, and investigators were aware of assignment. The BPaLM row has 138 in modified intention-to-treat but 137 with an assessable result.",
+      "review_question": "Review whether discontinuation and missingness differ by arm, and keep the per-protocol comparison separate. A count and interval replay does not establish low risk of bias.",
+      "rating": null
+    },
+    {
+      "lane": "Vivax",
+      "title": "EFFORT · six-month recurrence",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+      "locator": "Figure 1 and primary outcome population",
+      "observation": "Of 320 randomized per arm, 25 high-dose primaquine, 15 tafenoquine and 19 low-dose primaquine participants were lost before day 15 and excluded from the primary risk set.",
+      "review_question": "Record 960 randomized versus 901 at risk. Check post-day-15 censoring by arm; do not infer the time-to-event outcome from these losses.",
+      "rating": null
+    },
+    {
+      "lane": "Finerenone",
+      "title": "FIDELIO/FIGARO · first cardiovascular composite",
+      "source": "https://academic.oup.com/eurheartj/article/43/6/474/6433104",
+      "locator": "FIDELITY, Table 1 footnote a and Methods",
+      "observation": "Both trials were double-blind. The pooled FIDELITY report says 145 randomized patients were excluded before database lock for critical Good Clinical Practice violations.",
+      "review_question": "Record the exclusion rationale and timing, not a low-risk label based on blinding alone. FINE-HEART’s later analysis makes further exclusions and is not a substitute for the two trial estimates.",
+      "rating": null
+    }
+  ]
+}
