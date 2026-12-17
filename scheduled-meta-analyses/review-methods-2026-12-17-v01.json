@@ -1,0 +1,84 @@
+{
+  "schema_version": "0.1",
+  "date_utc": "2026-12-17",
+  "status": "Working scope written after pilot search and outcome access; not registered, approved, or a completed review",
+  "lanes": [
+    {
+      "id": "mteer",
+      "label": "M-TEER",
+      "question": "Does adding M-TEER to medical therapy change 24-month mortality in adults with HF and secondary MR?",
+      "eligibility": "Randomized M-TEER + trial-specified medical therapy vs medical therapy alone. Surgery and device-vs-device comparators are separate.",
+      "estimand": "All-cause mortality through 24 months, expressed as reported HR. Record assignment population, exclusions and censoring. Keep recurrent HF admissions, CV death composites and all-follow-up results separate.",
+      "analysis": "Reproduce the exact three-input candidate model (REML with modified Hartung–Knapp; common effect for sensitivity). Verify each estimate and analysis population in primary sources before an updated fit. No claim of clinical novelty."
+    },
+    {
+      "id": "af",
+      "label": "AF ablation",
+      "question": "What is the effect of withdrawing oral anticoagulants after successful AF ablation?",
+      "eligibility": "Randomized withdrawal/no OAC versus continuation. Analyze aspirin substitution and intermittent restart strategies separately. Record time since ablation, AF monitoring, baseline stroke risk and restart rules.",
+      "estimand": "Clinical ischemic stroke or systemic embolism and major bleeding as separate endpoints; 12-month data are not combined with 36-month risks. Document MRI-only lesions and mixed composites separately.",
+      "analysis": "Use narrative synthesis until comparator, events, risk windows and censoring are compatible. Do not convert absent component results to zero or infer safety from a zero-event pilot."
+    },
+    {
+      "id": "tb",
+      "label": "Pulmonary TB",
+      "question": "How do approximately six-month strategies compare with their trial controls for pulmonary rifampicin-resistant TB?",
+      "eligibility": "Proposed strategy review: include randomized clinical comparisons of approximately six-month assigned strategies versus contemporaneous standard care; record strategy generation and susceptibility/population scope. Nine-month intervention strategies become a separate question rather than mixed in.",
+      "estimand": "Capture published unfavorable/successful outcomes in the trial’s own terms at the stated post-randomization horizon. Align composite definitions, deaths, switches, loss and analysis populations before comparing results.",
+      "analysis": "Retain TB-PRACTECAL unadjusted arithmetic replay as a separate report. BEAT stays a distinct screening candidate; 72-week unfavorable and 76-week successful outcomes are not automatically complements."
+    },
+    {
+      "id": "vivax",
+      "label": "Vivax",
+      "question": "How do randomized recurrence-prevention strategies compare at six months after vivax malaria?",
+      "eligibility": "Keep tafenoquine versus primaquine, primaquine regimen versus regimen, and any placebo contrasts in different comparison groups. Record co-treatment and supervision context.",
+      "estimand": "Six-month time to first parasitaemia recurrence, symptomatic recurrence as a separate endpoint; record day-zero vs day-15 population, follow-up, censoring and adjusted confidence level.",
+      "analysis": "Keep EFFORT secondary tafenoquine comparison in its assigned hierarchy. Do not mix 12-month symptomatic incidence rates with six-month cumulative outcomes or add the GATHER/DETECTIVE pooled report to parent trials."
+    },
+    {
+      "id": "finerenone",
+      "label": "Finerenone",
+      "question": "Can the first cardiovascular composite in diabetes and CKD be reproduced from the parent trial estimates?",
+      "eligibility": "Preserve the named FIDELIO/FIGARO programme reproduction. For a systematic-review extension, require randomized finerenone versus placebo, diabetes with CKD at baseline, and a compatible outcome independently of trial name.",
+      "estimand": "First CV death, nonfatal MI, nonfatal stroke or HF admission. Record hazard ratio, exact CI precision, estimate hierarchy, analyzed versus randomized totals and follow-up.",
+      "analysis": "No double-counting of participant-level FIDELITY or FINE-HEART reports. FINEARTS-HF trial-wide recurrent HF composite and FIND-CKD without diabetes are different evidence. A subgroup requires a prespecified matching estimand."
+    }
+  ],
+  "reporting_status": [
+    {
+      "item": "Question and eligibility",
+      "status": "Draft v0.1",
+      "evidence_or_next": "These five definitions follow prior access to trial results. Confirm boundaries and log rationale before formal screening."
+    },
+    {
+      "item": "Search methods and counts",
+      "status": "Pilot recorded",
+      "evidence_or_next": "Timestamped queries and raw IDs saved. Independent search review, final strategy, citation-chasing and selected additional sources pending."
+    },
+    {
+      "item": "Screening and data collection",
+      "status": "Not complete",
+      "evidence_or_next": "Five examples only. Log distinct records, retrieved reports, study IDs, full-text exclusions, separate reviewer decisions and adjudication."
+    },
+    {
+      "item": "Risk of bias and certainty",
+      "status": "Not rated",
+      "evidence_or_next": "Use outcome-level RoB 2 and a separate certainty rationale. Reviewers must remain independent; no assistant check is treated as a reviewer vote."
+    },
+    {
+      "item": "Synthesis and code",
+      "status": "Partial",
+      "evidence_or_next": "Candidate valve model, unadjusted TB replay and named finerenone reproduction are distinct. Keep AF and vivax unpooled. Export comparable estimates only."
+    },
+    {
+      "item": "Registration and amendments",
+      "status": "Not registered here",
+      "evidence_or_next": "Keep dates of prior outcome access, current protocol approval, amendments and their effects separate. A timestamp does not make prior exploration prospective."
+    },
+    {
+      "item": "Declarations and deposit",
+      "status": "Not cleared",
+      "evidence_or_next": "Confirm contributors, funding/conflicts, AI disclosure and licences. Validate JATS and figure inventory only against the final editorially approved version."
+    }
+  ]
+}
