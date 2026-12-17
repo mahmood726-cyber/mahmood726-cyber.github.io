@@ -1,0 +1,127 @@
+{
+  "status": "Exploratory assistant replay; candidate inputs not human verified. Not a primary-model change.",
+  "model": "Normal likelihood on reported log HR; log-mean N(0,1 squared); heterogeneity half-normal at 0.10, 0.25, 0.50 log-HR SD; do not combine incompatible arms or reports.",
+  "numeric_checks": "Midpoint quadrature at 0.001 and 0.0005 agreed within 1e-5; treatment-label reversal recovers reciprocal median and complementary probability.",
+  "replay": {
+    "mteer": {
+      "endpoint": "All-cause mortality through 24 months",
+      "studies": [
+        [
+          "COAPT",
+          0.615,
+          0.463,
+          0.816,
+          "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S028B.pdf#page=21"
+        ],
+        [
+          "MITRA-FR",
+          1.02,
+          0.7,
+          1.5,
+          "https://pubmed.ncbi.nlm.nih.gov/31476260/"
+        ],
+        [
+          "RESHAPE-HF2",
+          0.73,
+          0.51,
+          1.05,
+          "https://pubmed.ncbi.nlm.nih.gov/39216092/"
+        ]
+      ],
+      "prior_grid": [
+        {
+          "tau_prior_scale": 0.1,
+          "median_hr": 0.7444777534788171,
+          "lo95": 0.5953109327546948,
+          "hi95": 0.9419915012136266,
+          "p_hr_lt_1": 0.9913132896449706
+        },
+        {
+          "tau_prior_scale": 0.25,
+          "median_hr": 0.7531080172436956,
+          "lo95": 0.5539586719374352,
+          "hi95": 1.066181549015502,
+          "p_hr_lt_1": 0.9542696644248448
+        },
+        {
+          "tau_prior_scale": 0.5,
+          "median_hr": 0.7585617455388067,
+          "lo95": 0.5030514462135921,
+          "hi95": 1.2246197882132945,
+          "p_hr_lt_1": 0.9113856750701573
+        }
+      ]
+    },
+    "finerenone": {
+      "endpoint": "First cardiovascular composite in the two named diabetic CKD parent trials",
+      "studies": [
+        [
+          "FIDELIO-DKD",
+          0.86,
+          0.747,
+          0.989,
+          "https://clinicaltrials.gov/study/NCT02540993?tab=results"
+        ],
+        [
+          "FIGARO-DKD",
+          0.87,
+          0.76,
+          0.98,
+          "https://clinicaltrials.gov/study/NCT02545049?tab=results"
+        ]
+      ],
+      "prior_grid": [
+        {
+          "tau_prior_scale": 0.1,
+          "median_hr": 0.8658726052308624,
+          "lo95": 0.7478416886910288,
+          "hi95": 1.0036114010052972,
+          "p_hr_lt_1": 0.973017525029105
+        },
+        {
+          "tau_prior_scale": 0.25,
+          "median_hr": 0.8662952102442499,
+          "lo95": 0.6711812299739814,
+          "hi95": 1.128512552195328,
+          "p_hr_lt_1": 0.9196258294369867
+        },
+        {
+          "tau_prior_scale": 0.5,
+          "median_hr": 0.8669758719740557,
+          "lo95": 0.581237355346597,
+          "hi95": 1.3318815244347748,
+          "p_hr_lt_1": 0.8699914339547012
+        }
+      ]
+    }
+  },
+  "checks": {
+    "af": {
+      "outcome": "ODIn-AF: 12-month MRI lesions, off versus on OAC; not clinical stroke.",
+      "observed_difference_pp": -2.3255813953488373,
+      "all_missing_non_events_pp": -2.0202020202020203,
+      "worst_for_off": 8.870887088708871,
+      "best_for_off": -15.151515151515152,
+      "not_confidence_bounds": true
+    },
+    "tb": {
+      "outcome": "TB-PRACTECAL unfavorable 72-week composite",
+      "assessable_rd_pp": -29.1970802919708,
+      "reported_rd_pp": -29.2,
+      "reported_ci_level": 96.6,
+      "reported_upper_ci_pp": -18.6,
+      "noninferiority_margin_pp": 12,
+      "upper_ci_below_margin_pp": 30.6,
+      "not_adjusted_replay": true
+    },
+    "vivax": {
+      "outcome": "EFFORT six-month recurrence",
+      "primary_p": 0.063,
+      "secondary_p": 0.041,
+      "multiplicity_alpha": 0.0245,
+      "primary_below_alpha": false,
+      "secondary_below_alpha": false,
+      "not_recomputed_p_values": true
+    }
+  }
+}
