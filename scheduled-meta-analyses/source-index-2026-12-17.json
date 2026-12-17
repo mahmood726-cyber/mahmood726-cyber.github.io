@@ -1,0 +1,366 @@
+{
+  "date_utc": "2026-12-17T05:01:23+00:00",
+  "status": "Selected source metadata only; no independent eligibility decisions; not the full search export",
+  "seed_sets": {
+    "mteer": {
+      "pmids": [
+        "30280640",
+        "30145927",
+        "31476260",
+        "39216092",
+        "39216093"
+      ],
+      "ncts": [
+        "NCT01626079",
+        "NCT01920698",
+        "NCT02444338",
+        "NCT02371512"
+      ]
+    },
+    "af": {
+      "pmids": [
+        "26514352",
+        "37921923",
+        "42717288"
+      ],
+      "ncts": [
+        "NCT01959425",
+        "NCT02067182",
+        "NCT02168829",
+        "NCT06216769"
+      ]
+    },
+    "tb": {
+      "pmids": [
+        "37980911",
+        "42341301"
+      ],
+      "ncts": [
+        "NCT02589782",
+        "NCT04062201",
+        "NCT02754765"
+      ]
+    },
+    "vivax": {
+      "pmids": [
+        "41690325",
+        "30650326",
+        "31327563"
+      ],
+      "ncts": [
+        "NCT04411836",
+        "NCT01376167",
+        "NCT02216123"
+      ]
+    },
+    "finerenone": {
+      "pmids": [
+        "33198491",
+        "34449181",
+        "35023547",
+        "39218030",
+        "42246672"
+      ],
+      "ncts": [
+        "NCT02540993",
+        "NCT02545049",
+        "NCT04435626",
+        "NCT05047263"
+      ]
+    }
+  },
+  "pubmed_request": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=30280640%2C30145927%2C31476260%2C39216092%2C39216093%2C26514352%2C37921923%2C42717288%2C37980911%2C42341301%2C41690325%2C30650326%2C31327563%2C33198491%2C34449181%2C35023547%2C39218030%2C42246672",
+  "pubmed_response_sha256": "8853fb760da6fd0b233d1708d4791916e7de2c7c0df4deefd1d8b3849672a648",
+  "pubmed": {
+    "26514352": {
+      "title": "Rationale and design of the ODIn-AF Trial: randomized evaluation of the prevention of silent cerebral thromboembolism by oral anticoagulation with dabigatran after pulmonary vein isolation for atrial fibrillation",
+      "doi": "10.1007/s00392-015-0933-1",
+      "journal": "Clinical research in cardiology : official journal of the German Cardiac Society",
+      "first_author": "Schrickel JW",
+      "publication_date_as_reported": "2016 Feb",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/26514352/"
+    },
+    "30145927": {
+      "title": "Percutaneous Repair or Medical Treatment for Secondary Mitral Regurgitation",
+      "doi": "10.1056/NEJMoa1805374",
+      "journal": "The New England journal of medicine",
+      "first_author": "Obadia JF",
+      "publication_date_as_reported": "2018 Dec 13",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/30145927/"
+    },
+    "30280640": {
+      "title": "Transcatheter Mitral-Valve Repair in Patients with Heart Failure",
+      "doi": "10.1056/NEJMoa1806640",
+      "journal": "The New England journal of medicine",
+      "first_author": "Stone GW",
+      "publication_date_as_reported": "2018 Dec 13",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/30280640/"
+    },
+    "30650326": {
+      "title": "Tafenoquine versus Primaquine to Prevent Relapse of Plasmodium vivax Malaria",
+      "doi": "10.1056/NEJMoa1802537",
+      "journal": "The New England journal of medicine",
+      "first_author": "Llanos-Cuentas A",
+      "publication_date_as_reported": "2019 Jan 17",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/30650326/"
+    },
+    "31327563": {
+      "title": "Short-course primaquine for the radical cure of Plasmodium vivax malaria: a multicentre, randomised, placebo-controlled non-inferiority trial",
+      "doi": "10.1016/S0140-6736(19)31285-1",
+      "journal": "Lancet (London, England)",
+      "first_author": "Taylor WRJ",
+      "publication_date_as_reported": "2019 Sep 14",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/31327563/"
+    },
+    "31476260": {
+      "title": "Percutaneous repair or medical treatment for secondary mitral regurgitation: outcomes at 2 years",
+      "doi": "10.1002/ejhf.1616",
+      "journal": "European journal of heart failure",
+      "first_author": "Iung B",
+      "publication_date_as_reported": "2019 Dec",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/31476260/"
+    },
+    "33198491": {
+      "title": "Finerenone and Cardiovascular Outcomes in Patients With Chronic Kidney Disease and Type 2 Diabetes",
+      "doi": "10.1161/CIRCULATIONAHA.120.051898",
+      "journal": "Circulation",
+      "first_author": "Filippatos G",
+      "publication_date_as_reported": "2021 Feb 9",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/33198491/"
+    },
+    "34449181": {
+      "title": "Cardiovascular Events with Finerenone in Kidney Disease and Type 2 Diabetes",
+      "doi": "10.1056/NEJMoa2110956",
+      "journal": "The New England journal of medicine",
+      "first_author": "Pitt B",
+      "publication_date_as_reported": "2021 Dec 9",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/34449181/"
+    },
+    "35023547": {
+      "title": "Cardiovascular and kidney outcomes with finerenone in patients with type 2 diabetes and chronic kidney disease: the FIDELITY pooled analysis",
+      "doi": "10.1093/eurheartj/ehab777",
+      "journal": "European heart journal",
+      "first_author": "Agarwal R",
+      "publication_date_as_reported": "2022 Feb 10",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/35023547/"
+    },
+    "37921923": {
+      "title": "Prevention of cerebral thromboembolism by oral anticoagulation with dabigatran after pulmonary vein isolation for atrial fibrillation: the ODIn-AF trial",
+      "doi": "10.1007/s00392-023-02319-9",
+      "journal": "Clinical research in cardiology : official journal of the German Cardiac Society",
+      "first_author": "Schrickel JW",
+      "publication_date_as_reported": "2024 Aug",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/37921923/"
+    },
+    "37980911": {
+      "title": "Short oral regimens for pulmonary rifampicin-resistant tuberculosis (TB-PRACTECAL): an open-label, randomised, controlled, phase 2B-3, multi-arm, multicentre, non-inferiority trial",
+      "doi": "10.1016/S2213-2600(23)00389-2",
+      "journal": "The Lancet. Respiratory medicine",
+      "first_author": "Nyang'wa BT",
+      "publication_date_as_reported": "2024 Feb",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/37980911/"
+    },
+    "39216092": {
+      "title": "Transcatheter Valve Repair in Heart Failure with Moderate to Severe Mitral Regurgitation",
+      "doi": "10.1056/NEJMoa2314328",
+      "journal": "The New England journal of medicine",
+      "first_author": "Anker SD",
+      "publication_date_as_reported": "2024 Nov 14",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/39216092/"
+    },
+    "39216093": {
+      "title": "Transcatheter Repair versus Mitral-Valve Surgery for Secondary Mitral Regurgitation",
+      "doi": "10.1056/NEJMoa2408739",
+      "journal": "The New England journal of medicine",
+      "first_author": "Baldus S",
+      "publication_date_as_reported": "2024 Nov 14",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/39216093/"
+    },
+    "39218030": {
+      "title": "Finerenone in heart failure and chronic kidney disease with type 2 diabetes: FINE-HEART pooled analysis of cardiovascular, kidney and mortality outcomes",
+      "doi": "10.1038/s41591-024-03264-4",
+      "journal": "Nature medicine",
+      "first_author": "Vaduganathan M",
+      "publication_date_as_reported": "2024 Dec",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/39218030/"
+    },
+    "41690325": {
+      "title": "Effectiveness and safety of 7-day high-dose primaquine and single-dose tafenoquine versus 14-day low-dose primaquine in patients with Plasmodium vivax malaria (EFFORT): a multicentre, open-label, randomised, controlled, superiority trial",
+      "doi": "10.1016/S1473-3099(25)00729-7",
+      "journal": "The Lancet. Infectious diseases",
+      "first_author": "Degaga TS",
+      "publication_date_as_reported": "2026 Jun",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/41690325/"
+    },
+    "42246672": {
+      "title": "Finerenone in Persons with Chronic Kidney Disease without Diabetes",
+      "doi": "10.1056/NEJMoa2604625",
+      "journal": "The New England journal of medicine",
+      "first_author": "Heerspink HJL",
+      "publication_date_as_reported": "2026 Aug 6",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42246672/"
+    },
+    "42341301": {
+      "title": "A Pragmatic Trial of a 6-Month Strategy for Rifampicin-Resistant Tuberculosis",
+      "doi": "10.1056/NEJMoa2503687",
+      "journal": "The New England journal of medicine",
+      "first_author": "Conradie F",
+      "publication_date_as_reported": "2026 Jun 25",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42341301/"
+    },
+    "42717288": {
+      "title": "Discontinuation of Oral Anticoagulation After Successful Atrial Fibrillation Ablation: A Meta-Analysis of Randomized Controlled Trials",
+      "doi": "10.1097/CRD.0000000000001458",
+      "journal": "Cardiology in review",
+      "first_author": "Karthikeyan A",
+      "publication_date_as_reported": "2026 Sep 10",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42717288/"
+    }
+  },
+  "clinicaltrials_gov": {
+    "NCT01626079": {
+      "title": "Cardiovascular Outcomes Assessment of the MitraClip Percutaneous Therapy for Heart Failure Patients With Functional Mitral Regurgitation (The COAPT Trial) and COAPT CAS",
+      "last_update": "2023-11-27",
+      "record_status": "UNKNOWN",
+      "results_posted": true,
+      "source": "https://clinicaltrials.gov/api/v2/studies/NCT01626079",
+      "sha256": "cc1ffcbb461fa564e8c70678db4e7d58376358f1516dea51dcba8f5189c7305f"
+    },
+    "NCT01920698": {
+      "title": "Multicentre Study of Percutaneous Mitral Valve Repair MitraClip Device in Patients With Severe Secondary Mitral Regurgitation",
+      "last_update": "2025-09-04",
+      "record_status": "COMPLETED",
+      "results_posted": false,
+      "source": "https://clinicaltrials.gov/api/v2/studies/NCT01920698",
+      "sha256": "fe1a055ba2dbad689354b0f335ea9e5eeb20ef300ee04a9016f0c623131615e8"
+    },
+    "NCT02444338": {
+      "title": "A Clinical Evaluation of the Safety and Effectiveness of the MitraClip System in the Treatment of Clinically Significant Functional Mitral Regurgitation",
+      "last_update": "2024-09-19",
+      "record_status": "COMPLETED",
+      "results_posted": false,
+      "source": "https://clinicaltrials.gov/api/v2/studies/NCT02444338",
+      "sha256": "46547da48833f407eff35701f702358d222dea996a62e9b240c84faf352b02ae"
+    },
+    "NCT02371512": {
+      "title": "A Multicenter, Randomized, Controlled Study to Assess Mitral vAlve reconsTrucTion for advancEd Insufficiency of Functional or iscHemic ORigiN",
+      "last_update": "2017-08-01",
+      "record_status": "UNKNOWN",
+      "results_posted": false,
+      "source": "https://clinicaltrials.gov/api/v2/studies/NCT02371512",
+      "sha256": "38b47131461d00ed5f96ec88375b91b91d6ab7c64526c4e15f481c507eeb45b7"
+    },
+    "NCT01959425": {
+      "title": "Oral Anticoagulation Therapy Pilot Study",
+      "last_update": "2025-02-04",
+      "record_status": "TERMINATED",
+      "results_posted": true,
+      "source": "https://clinicaltrials.gov/api/v2/studies/NCT01959425",
+      "sha256": "224f09dacf17154207a5e6e5ccab9baa4cefeaab6a6697ddd3923f4a41f8c559"
+    },
+    "NCT02067182": {
+      "title": "Prevention of Silent Cerebral Thromboembolism by Oral Anticoagulation With Dabigatran After Pulmonary Vein Isolation for Atrial Fibrillation",
+      "last_update": "2022-11-07",
+      "record_status": "COMPLETED",
+      "results_posted": false,
+      "source": "https://clinicaltrials.gov/api/v2/studies/NCT02067182",
+      "sha256": "df19c3b01f2d5aba97f93b5340ad71ab28bd4f8cdd9d5d9c5f57145a250226e4"
+    },
+    "NCT02168829": {
+      "title": "Optimal Anticoagulation for Higher Risk Patients Post-Catheter Ablation for Atrial Fibrillation Trial",
+      "last_update": "2025-10-06",
+      "record_status": "COMPLETED",
+      "results_posted": false,
+      "source": "https://clinicaltrials.gov/api/v2/studies/NCT02168829",
+      "sha256": "ea351aab49e3fade2545f14dcf401fce04cc4a383ad639893e4b0a50fedc1a7a"
+    },
+    "NCT06216769": {
+      "title": "Pill-in-the-POCKET Oral Anticoagulation Strategy After AF Catheter Ablation",
+      "last_update": "2026-05-04",
+      "record_status": "RECRUITING",
+      "results_posted": false,
+      "source": "https://clinicaltrials.gov/api/v2/studies/NCT06216769",
+      "sha256": "9269e213ab231caf4db330d0e007984e6c55a2ebdea3e38161d8fe6ba5da52b3"
+    },
+    "NCT02589782": {
+      "title": "Pragmatic Clinical Trial for a More Effective Concise and Less Toxic MDR-TB Treatment Regimen(s)",
+      "last_update": "2024-05-01",
+      "record_status": "COMPLETED",
+      "results_posted": false,
+      "source": "https://clinicaltrials.gov/api/v2/studies/NCT02589782",
+      "sha256": "dcaf7dd47ea6dd07003bb58688b921c996b7175f3d523c9d00bf0a0847a627fd"
+    },
+    "NCT04062201": {
+      "title": "Building Evidence for Advancing New Treatment for Rifampicin Resistant Tuberculosis (RR-TB) Comparing a Short Course of Treatment (Containing Bedaquiline, Delamanid and Linezolid) With the Current South African Standard of Care",
+      "last_update": "2024-08-28",
+      "record_status": "COMPLETED",
+      "results_posted": false,
+      "source": "https://clinicaltrials.gov/api/v2/studies/NCT04062201",
+      "sha256": "48edc8bfa6cce1304e6fa4d45e41a31130f80da511a1b1ea6c17afa63de24c01"
+    },
+    "NCT02754765": {
+      "title": "Evaluating Newly Approved Drugs for Multidrug-resistant TB",
+      "last_update": "2025-02-10",
+      "record_status": "COMPLETED",
+      "results_posted": false,
+      "source": "https://clinicaltrials.gov/api/v2/studies/NCT02754765",
+      "sha256": "744188b7a25a1107ae7f691a3ca9a6070962f9906dee3887ad7b810591079dc6"
+    },
+    "NCT04411836": {
+      "title": "Effectiveness of Novel Approaches to Radical Cure With Tafenoquine and Primaquine",
+      "last_update": "2024-10-08",
+      "record_status": "COMPLETED",
+      "results_posted": false,
+      "source": "https://clinicaltrials.gov/api/v2/studies/NCT04411836",
+      "sha256": "0d9b0a4444f2cd873e8fb10adaf1d5d93c35ee2462dea0bc7194c6ad7b30f0d8"
+    },
+    "NCT01376167": {
+      "title": "Ph 2B/3 Tafenoquine (TFQ) Study in Prevention of Vivax Relapse",
+      "last_update": "2018-04-23",
+      "record_status": "COMPLETED",
+      "results_posted": true,
+      "source": "https://clinicaltrials.gov/api/v2/studies/NCT01376167",
+      "sha256": "6ff9645e8b4190a9454011e7d0c9343f40cb1d4ee79719c022676998c6e5b804"
+    },
+    "NCT02216123": {
+      "title": "Study to Assess the Incidence of Hemolysis, Safety, and Efficacy of Tafenoquine (SB-252263, WR238605) Versus Primaquine in Subjects With Plasmodium Vivax Malaria",
+      "last_update": "2018-05-16",
+      "record_status": "COMPLETED",
+      "results_posted": true,
+      "source": "https://clinicaltrials.gov/api/v2/studies/NCT02216123",
+      "sha256": "15d0d3197f1eaf3c01b6dd0c676b9674ef6401c5215c10a01377072237d27851"
+    },
+    "NCT02540993": {
+      "title": "Efficacy and Safety of Finerenone in Subjects With Type 2 Diabetes Mellitus and Diabetic Kidney Disease",
+      "last_update": "2023-07-24",
+      "record_status": "COMPLETED",
+      "results_posted": true,
+      "source": "https://clinicaltrials.gov/api/v2/studies/NCT02540993",
+      "sha256": "da8201d21042e26d242927260d5544a9984b10953e493de2af2f172e1eb9febd"
+    },
+    "NCT02545049": {
+      "title": "Efficacy and Safety of Finerenone in Subjects With Type 2 Diabetes Mellitus and the Clinical Diagnosis of Diabetic Kidney Disease",
+      "last_update": "2022-04-15",
+      "record_status": "COMPLETED",
+      "results_posted": true,
+      "source": "https://clinicaltrials.gov/api/v2/studies/NCT02545049",
+      "sha256": "3b704ddac302a9f5647444fb954db108f1bf53abe932442bb208e57aa9f93334"
+    },
+    "NCT04435626": {
+      "title": "Study to Evaluate the Efficacy (Effect on Disease) and Safety of Finerenone in Participants With Heart Failure and Left Ventricular Ejection Fraction (Proportion of Blood Expelled Per Heart Stroke) Greater or Equal to 40%",
+      "last_update": "2025-08-26",
+      "record_status": "COMPLETED",
+      "results_posted": true,
+      "source": "https://clinicaltrials.gov/api/v2/studies/NCT04435626",
+      "sha256": "4176f2fcd5e230d0508176a9c93c6a44b51958ae633118b305ab14bb0badc8d8"
+    },
+    "NCT05047263": {
+      "title": "A Trial to Learn How Well Finerenone Works and How Safe it is in Adult Participants With Non-diabetic Chronic Kidney Disease",
+      "last_update": "2026-02-13",
+      "record_status": "COMPLETED",
+      "results_posted": false,
+      "source": "https://clinicaltrials.gov/api/v2/studies/NCT05047263",
+      "sha256": "037bbc9971777be1050daf2808d9e125af420357c195c3cdc2e84f8b285f6754"
+    }
+  }
+}

@@ -27,9 +27,9 @@
           "RESHAPE-HF2",
           "NCT02444338",
           "https://doi.org/10.1056/NEJMoa2314328",
-          "Primary article, trial population and primary endpoint",
-          "505 randomized (250 vs 255). The published primary result is a composite rate ratio, not an all-cause mortality hazard ratio.",
-          "The provisional mortality input remains mapped separately; do not substitute the primary composite or imply independent sign-off."
+          "Anker et al., primary article Table 3, 24-month adverse events",
+          "505 randomized (250 vs 255). The 24-month all-cause death row in Table 3 reports 51 and 67 events, with Kaplan–Meier estimates 22.3% and 29.6%, and HR 0.73 (95% CI 0.51–1.05). This is not the all-follow-up mortality estimate or the primary recurrent-HF/CV-death composite.",
+          "Input matched to the source row; independent human verification still pending. Neither the full follow-up outcome nor the primary composite replaces this input."
         ]
       ]
     },
