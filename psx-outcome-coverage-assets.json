@@ -1,0 +1,800 @@
+[
+  {
+    "page": "af-ablation-anticoagulation",
+    "asset": "proof-OC-A-1.webp",
+    "source": "https://www.nejm.org/doi/10.1056/NEJMoa2509688#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      264,
+      570,
+      288,
+      582
+    ],
+    "sha256": "53f882b49a378fac0671f1d05872a898248377d80440bd1e22a5356275e5c911",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "af-ablation-anticoagulation",
+    "asset": "proof-OC-A-2.webp",
+    "source": "https://www.nejm.org/doi/10.1056/NEJMoa2509688#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      275,
+      338,
+      289,
+      349
+    ],
+    "sha256": "06cec2ea910d60d8771e14a42ef3c06398e6b60dad9966e94ccd1b1ddc569a50",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "af-ablation-anticoagulation",
+    "asset": "proof-OC-B-1.webp",
+    "source": "https://www.nejm.org/doi/10.1056/NEJMoa2509688#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      330,
+      570,
+      354,
+      582
+    ],
+    "sha256": "1ff77d151783926296f66acad56c7b1728e5a45d0dfb8d45081b8e9021897893",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "af-ablation-anticoagulation",
+    "asset": "proof-OC-B-2.webp",
+    "source": "https://www.nejm.org/doi/10.1056/NEJMoa2509688#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      341,
+      338,
+      355,
+      349
+    ],
+    "sha256": "090d5d9a978f9c54878d390f979d31ef6f569ac02323278ac5c042a53199c1ca",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "short-course-rr-tb",
+    "asset": "proof-TB-ITT-1.webp",
+    "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      144.0,
+      184.69565217391303,
+      169.04347826086956,
+      196.59130434782608
+    ],
+    "sha256": "0d526d58b828947e0046c8eb8190223371c14a5023af15444bbc3de2b5a1f094",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "short-course-rr-tb",
+    "asset": "proof-TB-ITT-2.webp",
+    "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      190.95652173913044,
+      185.3217391304348,
+      214.7478260869565,
+      197.84347826086957
+    ],
+    "sha256": "d89a03ad8acc6b80b4f11f888c7d6434c711a96ca2aeb26812e5b9393ffb4d83",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "short-course-rr-tb",
+    "asset": "proof-TB-ITT-3.webp",
+    "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      145.2521739130435,
+      217.2521739130435,
+      174.6782608695652,
+      231.65217391304347
+    ],
+    "sha256": "6f44a1c23e01865e710b2978427a4ce9dfef36b5eebcb7d28ce663aaa1768c89",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "short-course-rr-tb",
+    "asset": "proof-TB-ITT-4.webp",
+    "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      191.58260869565217,
+      216.0,
+      222.88695652173914,
+      231.02608695652174
+    ],
+    "sha256": "40c23b580ed2319b24343f145346c9125e34081aa183a48cdeaf99b89af21dcd",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "short-course-rr-tb",
+    "asset": "proof-TB-ITT-5.webp",
+    "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      190.95652173913044,
+      240.41739130434783,
+      216.62608695652173,
+      250.43478260869566
+    ],
+    "sha256": "a68f5302413c411b5998b6f1ebe5580d56ebc8ec9ecae3ccb6a883a3d7efb214",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "short-course-rr-tb",
+    "asset": "proof-TB-ITT-6.webp",
+    "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      189.70434782608694,
+      251.68695652173912,
+      247.30434782608697,
+      272.97391304347826
+    ],
+    "sha256": "b443f2a4c44eb413f24d8d19f658609922405774b5a046d6056a0c528cddeb36",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "short-course-rr-tb",
+    "asset": "proof-TB-ITT-7.webp",
+    "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      190.3304347826087,
+      304.2782608695652,
+      229.77391304347827,
+      324.9391304347826
+    ],
+    "sha256": "65023cabd25e6ad8cbe9391548faf694b5d9216cd85c9c58ee92501182227df3",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "short-course-rr-tb",
+    "asset": "proof-TB-PP-1.webp",
+    "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      376.90434782608696,
+      185.3217391304348,
+      389.4260869565217,
+      197.84347826086957
+    ],
+    "sha256": "e94a6c7ae895199a297d4cb176a1dabf20e1f2032ac14a5c2be09a8a2fda4a86",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "short-course-rr-tb",
+    "asset": "proof-TB-PP-2.webp",
+    "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      380.03478260869565,
+      217.87826086956522,
+      401.9478260869565,
+      231.65217391304347
+    ],
+    "sha256": "fcff49f74f5e4f5ee286516e5196b6239deccbff46828cadce365ff1107dfa48",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "short-course-rr-tb",
+    "asset": "proof-TB-PP-3.webp",
+    "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      418.2260869565217,
+      185.3217391304348,
+      433.8782608695652,
+      197.84347826086957
+    ],
+    "sha256": "de53d769a7868b71d072aa57f80288c9b2eaf80e774ac1aff4ecf731be3a2fd2",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "short-course-rr-tb",
+    "asset": "proof-TB-PP-4.webp",
+    "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      424.4869565217391,
+      217.87826086956522,
+      447.02608695652174,
+      231.65217391304347
+    ],
+    "sha256": "5b43b049e84b95dd82ef89ea72843f9a255f72342ecac736cedee4a9bcded728",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "short-course-rr-tb",
+    "asset": "proof-TB-PP-5.webp",
+    "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      418.2260869565217,
+      251.68695652173912,
+      469.5652173913044,
+      272.97391304347826
+    ],
+    "sha256": "cd4591f3023a6a87ccff2e7735cbd1175b967cd2b01a0fa725f01f2255765a4c",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "short-course-rr-tb",
+    "asset": "proof-TB-PP-6.webp",
+    "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      418.2260869565217,
+      305.5304347826087,
+      459.54782608695655,
+      325.5652173913044
+    ],
+    "sha256": "b50c414be7c8299ce2845a22b0662c3719a7280f1d0348a870d26116c617f865",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "short-course-rr-tb",
+    "asset": "proof-TB-LC-1.webp",
+    "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      253.56521739130434,
+      185.3217391304348,
+      269.2173913043478,
+      197.84347826086957
+    ],
+    "sha256": "48fddbbcf6097233a3d06d02d3621d457fa3677aba2391eef981caf9d0e9336c",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "short-course-rr-tb",
+    "asset": "proof-TB-LC-2.webp",
+    "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      256.69565217391306,
+      217.87826086956522,
+      285.495652173913,
+      231.65217391304347
+    ],
+    "sha256": "2af65c9c3217ee8f842f75eb14275a54de0589703bbf3b474defb23846e126a7",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "short-course-rr-tb",
+    "asset": "proof-TB-LC-3.webp",
+    "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      145.2521739130435,
+      217.87826086956522,
+      174.6782608695652,
+      231.65217391304347
+    ],
+    "sha256": "a97c4ddba6530af9cc9e24765fc7992356e7f744aeea1657ab3418ec482b07cb",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "short-course-rr-tb",
+    "asset": "proof-TB-LC-4.webp",
+    "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      143.37391304347827,
+      185.3217391304348,
+      157.77391304347827,
+      197.84347826086957
+    ],
+    "sha256": "7acb78c8134a5cdaa0f0781d7a6ff64e28861fa1e867113645ff01daff6c240c",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "short-course-rr-tb",
+    "asset": "proof-TB-LC-5.webp",
+    "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      252.9391304347826,
+      251.68695652173912,
+      306.7826086956522,
+      272.97391304347826
+    ],
+    "sha256": "00aa86caa62fbffe709563c13a50783c213abfd70d9fbbc5185338cb8c24ea6a",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "short-course-rr-tb",
+    "asset": "proof-TB-LC-6.webp",
+    "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      252.9391304347826,
+      305.5304347826087,
+      294.2608695652174,
+      325.5652173913044
+    ],
+    "sha256": "042cde0707d6c660dae1fa5f207c5744cae36c9d34b004446d590b8892f86067",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "short-course-rr-tb",
+    "asset": "proof-TB-L-1.webp",
+    "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      311.16521739130434,
+      185.3217391304348,
+      326.81739130434784,
+      197.84347826086957
+    ],
+    "sha256": "3df557f34cb0321f05962606952af6b718b2b9039c8c332fc8d34459be587f0d",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "short-course-rr-tb",
+    "asset": "proof-TB-L-2.webp",
+    "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      314.295652173913,
+      217.87826086956522,
+      343.09565217391304,
+      231.65217391304347
+    ],
+    "sha256": "a44e8d09440ea905eaa6ac1f37526c44e4af002be63ed79b01b5bcf497e77c58",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "short-course-rr-tb",
+    "asset": "proof-TB-L-3.webp",
+    "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      145.2521739130435,
+      217.87826086956522,
+      174.6782608695652,
+      231.65217391304347
+    ],
+    "sha256": "a97c4ddba6530af9cc9e24765fc7992356e7f744aeea1657ab3418ec482b07cb",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "short-course-rr-tb",
+    "asset": "proof-TB-L-4.webp",
+    "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      143.37391304347827,
+      185.3217391304348,
+      157.77391304347827,
+      197.84347826086957
+    ],
+    "sha256": "7acb78c8134a5cdaa0f0781d7a6ff64e28861fa1e867113645ff01daff6c240c",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "short-course-rr-tb",
+    "asset": "proof-TB-L-5.webp",
+    "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      310.53913043478263,
+      251.68695652173912,
+      367.5130434782609,
+      272.97391304347826
+    ],
+    "sha256": "407dc854c1c540cda5f21a57b9d61904931a269abac8b60fe61f7f668129a16b",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "short-course-rr-tb",
+    "asset": "proof-TB-L-6.webp",
+    "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      310.53913043478263,
+      305.5304347826087,
+      350.60869565217394,
+      325.5652173913044
+    ],
+    "sha256": "476d389c08c23632c2d8cd83d3cd785ce915cb61ffd7e9f30451878925e2d4d5",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "short-course-rr-tb",
+    "asset": "proof-TB-ADJ-1.webp",
+    "source": "https://ars.els-cdn.com/content/image/1-s2.0-S2213260023003892-mmc1.pdf#page=14",
+    "pdf_page": 14,
+    "source_rect": [
+      418,
+      427,
+      517,
+      442
+    ],
+    "sha256": "90b69ec6c3c2b148ebc021b160b02d13b1d1281e257f913789c705595fa8eae3",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "short-course-rr-tb",
+    "asset": "proof-TB-ADJ-2.webp",
+    "source": "https://ars.els-cdn.com/content/image/1-s2.0-S2213260023003892-mmc1.pdf#page=14",
+    "pdf_page": 14,
+    "source_rect": [
+      352,
+      354,
+      373,
+      368
+    ],
+    "sha256": "54e45621778976f82cada88c71df68b10e76b4d018e758a1033f35fcdcd16913",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "vivax-recurrence-prevention",
+    "asset": "proof-VX-SEC-1.webp",
+    "source": "https://media.malariaworld.org/Effectiveness_and_safety_of_7_day_high_dose_primaquine_and_single_dose_tafenoquine_versus_14_day_low_dose_primaquine_in_patients_with_Plasmodium_vivax_malaria_3ebe701a09.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      363.0,
+      519.5,
+      411.5,
+      529.0
+    ],
+    "sha256": "f5ab931dd148e4f36b3e9df11641e25d0c53ee2ada2759870957c12f10671c3c",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "vivax-recurrence-prevention",
+    "asset": "proof-VX-SEC-2.webp",
+    "source": "https://media.malariaworld.org/Effectiveness_and_safety_of_7_day_high_dose_primaquine_and_single_dose_tafenoquine_versus_14_day_low_dose_primaquine_in_patients_with_Plasmodium_vivax_malaria_3ebe701a09.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      368.5,
+      529.0,
+      388.5,
+      538.0
+    ],
+    "sha256": "de0e0111e5bf90f1f1c7819afaddbd87530caf4250590cf6bd3dff1583b01f60",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "vivax-recurrence-prevention",
+    "asset": "proof-VX-PRI-1.webp",
+    "source": "https://media.malariaworld.org/Effectiveness_and_safety_of_7_day_high_dose_primaquine_and_single_dose_tafenoquine_versus_14_day_low_dose_primaquine_in_patients_with_Plasmodium_vivax_malaria_3ebe701a09.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      306.0,
+      519.5,
+      356.0,
+      529.0
+    ],
+    "sha256": "c3484c1ed65b8aca500f193d3acd9eabb39124098e432030c90a1d5e70aab861",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "vivax-recurrence-prevention",
+    "asset": "proof-VX-PRI-2.webp",
+    "source": "https://media.malariaworld.org/Effectiveness_and_safety_of_7_day_high_dose_primaquine_and_single_dose_tafenoquine_versus_14_day_low_dose_primaquine_in_patients_with_Plasmodium_vivax_malaria_3ebe701a09.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      312.5,
+      529.0,
+      332.5,
+      537.5
+    ],
+    "sha256": "3cf0e88e6e3ae000c54913c80ed733ed719c75f686684e1b0a6b0545b3f1a927",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "vivax-recurrence-prevention",
+    "asset": "proof-VX-RISK-1.webp",
+    "source": "https://media.malariaworld.org/Effectiveness_and_safety_of_7_day_high_dose_primaquine_and_single_dose_tafenoquine_versus_14_day_low_dose_primaquine_in_patients_with_Plasmodium_vivax_malaria_3ebe701a09.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      135.0,
+      465.5,
+      157.5,
+      476.0
+    ],
+    "sha256": "1fc2731dedc58caeb762ea96af2f84b6eef8789d844be27abde2adb1135bd35b",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "vivax-recurrence-prevention",
+    "asset": "proof-VX-RISK-2.webp",
+    "source": "https://media.malariaworld.org/Effectiveness_and_safety_of_7_day_high_dose_primaquine_and_single_dose_tafenoquine_versus_14_day_low_dose_primaquine_in_patients_with_Plasmodium_vivax_malaria_3ebe701a09.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      193.5,
+      465.5,
+      215.5,
+      476.0
+    ],
+    "sha256": "e5898585bc57f19bee3426e31ecc98752a737ce73639451a5bf5e6118c6a0f32",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "vivax-recurrence-prevention",
+    "asset": "proof-VX-RISK-3.webp",
+    "source": "https://media.malariaworld.org/Effectiveness_and_safety_of_7_day_high_dose_primaquine_and_single_dose_tafenoquine_versus_14_day_low_dose_primaquine_in_patients_with_Plasmodium_vivax_malaria_3ebe701a09.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      249.5,
+      465.5,
+      272.0,
+      476.0
+    ],
+    "sha256": "5f888fb542b32ec08e4b669adb1050475b4c0865c12c54ace147dca89635f673",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "vivax-recurrence-prevention",
+    "asset": "proof-VX-320-1.webp",
+    "source": "https://media.malariaworld.org/Effectiveness_and_safety_of_7_day_high_dose_primaquine_and_single_dose_tafenoquine_versus_14_day_low_dose_primaquine_in_patients_with_Plasmodium_vivax_malaria_3ebe701a09.pdf#page=1",
+    "pdf_page": 1,
+    "source_rect": [
+      425.0,
+      579.0,
+      445.5,
+      590.0
+    ],
+    "sha256": "29a9f300ec3fea4bccef9fe591ad78804dcd97d06c63ad6ae9336f4233a15a86",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "vivax-recurrence-prevention",
+    "asset": "proof-VX-ALPHA-1.webp",
+    "source": "https://media.malariaworld.org/Effectiveness_and_safety_of_7_day_high_dose_primaquine_and_single_dose_tafenoquine_versus_14_day_low_dose_primaquine_in_patients_with_Plasmodium_vivax_malaria_3ebe701a09.pdf#page=7",
+    "pdf_page": 7,
+    "source_rect": [
+      354.5,
+      672.0,
+      376.5,
+      681.0
+    ],
+    "sha256": "8f6e0d6b709ae2ab599211f55c5687c4c48456a29340239d1edbe240a06da295",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "vivax-recurrence-prevention",
+    "asset": "proof-VX-CAM-1.webp",
+    "source": "https://ars.els-cdn.com/content/image/1-s2.0-S1473309925007297-mmc1.pdf#page=55",
+    "pdf_page": 55,
+    "source_rect": [
+      140,
+      232,
+      171,
+      247
+    ],
+    "sha256": "261ded6ba96b6abe8189b8239227fb86d306497a435d76ea2ed99d8136632a08",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "vivax-recurrence-prevention",
+    "asset": "proof-VX-CAM-2.webp",
+    "source": "https://ars.els-cdn.com/content/image/1-s2.0-S1473309925007297-mmc1.pdf#page=55",
+    "pdf_page": 55,
+    "source_rect": [
+      217,
+      232,
+      248,
+      247
+    ],
+    "sha256": "3e388f38028ac71444d121e1b3a7b58d1209a7c5e4cae4cf784bc0c55abb8f60",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "vivax-recurrence-prevention",
+    "asset": "proof-VX-CAM-3.webp",
+    "source": "https://ars.els-cdn.com/content/image/1-s2.0-S1473309925007297-mmc1.pdf#page=55",
+    "pdf_page": 55,
+    "source_rect": [
+      290,
+      232,
+      321,
+      247
+    ],
+    "sha256": "dbd8db9b4b68134e59201e2b1ad8ab04b9516ce8bfd97b8ab0edb563ec6b470d",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "finerenone-cv-review",
+    "asset": "proof-FD-PREC-1.webp",
+    "source": "https://www.ema.europa.eu/en/documents/variation-report/kerendia-h-c-5200-ii-0001-g-epar-assessment-report-variation_en.pdf#page=119",
+    "pdf_page": 119,
+    "source_rect": [
+      167,
+      247,
+      190,
+      260
+    ],
+    "sha256": "18f474a29c26d6cd7d3e1480cfcc6d7ff2dbd05d4c086ba6ad38f8980a3baa7c",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "finerenone-cv-review",
+    "asset": "proof-FD-PREC-2.webp",
+    "source": "https://www.ema.europa.eu/en/documents/variation-report/kerendia-h-c-5200-ii-0001-g-epar-assessment-report-variation_en.pdf#page=119",
+    "pdf_page": 119,
+    "source_rect": [
+      232,
+      247,
+      294,
+      260
+    ],
+    "sha256": "936ae82f04f45228d32df9fa1bfdc69ab9eed5068b9ecceb9c202db455527cce",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "finerenone-cv-review",
+    "asset": "proof-FG-N-1.webp",
+    "source": "https://www.ema.europa.eu/en/documents/variation-report/kerendia-h-c-5200-ii-0001-g-epar-assessment-report-variation_en.pdf#page=96",
+    "pdf_page": 96,
+    "source_rect": [
+      257,
+      297,
+      284,
+      312
+    ],
+    "sha256": "d50efd7222e87f06f65d84f39796bbb1284f91189d91f694b3969d91c8a84f93",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "finerenone-cv-review",
+    "asset": "proof-FG-N-2.webp",
+    "source": "https://www.ema.europa.eu/en/documents/variation-report/kerendia-h-c-5200-ii-0001-g-epar-assessment-report-variation_en.pdf#page=96",
+    "pdf_page": 96,
+    "source_rect": [
+      387,
+      297,
+      415,
+      312
+    ],
+    "sha256": "c8028d66beee4338a922e59dc38e08bb79289ed610f74d1391630aa126d805ff",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "finerenone-cv-review",
+    "asset": "proof-FG-N-3.webp",
+    "source": "https://www.ema.europa.eu/en/documents/variation-report/kerendia-h-c-5200-ii-0001-g-epar-assessment-report-variation_en.pdf#page=96",
+    "pdf_page": 96,
+    "source_rect": [
+      257,
+      368,
+      279,
+      383
+    ],
+    "sha256": "b21f3d5906500a5f221c500df3284413839eaa33e9b37b956232d93da1a0a9d7",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "finerenone-cv-review",
+    "asset": "proof-FG-N-4.webp",
+    "source": "https://www.ema.europa.eu/en/documents/variation-report/kerendia-h-c-5200-ii-0001-g-epar-assessment-report-variation_en.pdf#page=96",
+    "pdf_page": 96,
+    "source_rect": [
+      387,
+      368,
+      410,
+      383
+    ],
+    "sha256": "6fa71ebe9a4f44bbe62902b84163c88f11c37ca10a0ddb38089360e4452e5e01",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "finerenone-cv-review",
+    "asset": "proof-FG-HR-1.webp",
+    "source": "https://www.ema.europa.eu/en/documents/variation-report/kerendia-h-c-5200-ii-0001-g-epar-assessment-report-variation_en.pdf#page=97",
+    "pdf_page": 97,
+    "source_rect": [
+      391,
+      271,
+      414,
+      285
+    ],
+    "sha256": "fc084bb10eb6ffbb9e771f3de401c7fe84b47e62d4c9d7566685ba35ee29a6ab",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "finerenone-cv-review",
+    "asset": "proof-FG-HR-2.webp",
+    "source": "https://www.ema.europa.eu/en/documents/variation-report/kerendia-h-c-5200-ii-0001-g-epar-assessment-report-variation_en.pdf#page=97",
+    "pdf_page": 97,
+    "source_rect": [
+      394,
+      285,
+      454,
+      300
+    ],
+    "sha256": "1e3c2efd8015c8c024b8d5637ee441661104e87c76c18bd86092daf4470b4f00",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "finerenone-cv-review",
+    "asset": "proof-FG-HR-3.webp",
+    "source": "https://www.ema.europa.eu/en/documents/variation-report/kerendia-h-c-5200-ii-0001-g-epar-assessment-report-variation_en.pdf#page=97",
+    "pdf_page": 97,
+    "source_rect": [
+      394,
+      300,
+      430,
+      314
+    ],
+    "sha256": "0f3092324788da392a3436dcf57b546f9a3db6f31cc3465f568c82787ef27c54",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "finerenone-cv-review",
+    "asset": "proof-FD-ARM-1.webp",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215341Orig1s000IntegratedR.pdf#page=46",
+    "pdf_page": 46,
+    "source_rect": [
+      471,
+      453,
+      497,
+      468
+    ],
+    "sha256": "997cba54a1beb77091058ceeb7edc13ae94fb1b27e1f2d016d11243a626b9001",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "finerenone-cv-review",
+    "asset": "proof-FD-ARM-2.webp",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215341Orig1s000IntegratedR.pdf#page=46",
+    "pdf_page": 46,
+    "source_rect": [
+      471,
+      477,
+      497,
+      493
+    ],
+    "sha256": "b3bd05acba4b1b8cbfc86aaf147700607f2b13da1af289444b957fec78c0884e",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "finerenone-cv-review",
+    "asset": "proof-FG-ARM-1.webp",
+    "source": "https://www.ema.europa.eu/en/documents/variation-report/kerendia-h-c-5200-ii-0001-g-epar-assessment-report-variation_en.pdf#page=96",
+    "pdf_page": 96,
+    "source_rect": [
+      199,
+      87,
+      225,
+      100
+    ],
+    "sha256": "6e40b7f519a35c243bcd22d46a17a15db41486f47976f0eb2f18da9b0fa23b0d",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "finerenone-cv-review",
+    "asset": "proof-FG-ARM-2.webp",
+    "source": "https://www.ema.europa.eu/en/documents/variation-report/kerendia-h-c-5200-ii-0001-g-epar-assessment-report-variation_en.pdf#page=96",
+    "pdf_page": 96,
+    "source_rect": [
+      325,
+      87,
+      339,
+      100
+    ],
+    "sha256": "dff406ee8065c0945fefbe176a76237ea6312d1733b8d7945bb0a8212feb1bba",
+    "encoding": "inline WebP, evidence filename for verification only"
+  },
+  {
+    "page": "finerenone-cv-review",
+    "asset": "proof-FG-ARM-3.webp",
+    "source": "https://www.ema.europa.eu/en/documents/variation-report/kerendia-h-c-5200-ii-0001-g-epar-assessment-report-variation_en.pdf#page=96",
+    "pdf_page": 96,
+    "source_rect": [
+      230,
+      115,
+      256,
+      128
+    ],
+    "sha256": "944a36cb9c99d33173c9519d4738fc57088ce9ed4bb70952db98245e29546238",
+    "encoding": "inline WebP, evidence filename for verification only"
+  }
+]
