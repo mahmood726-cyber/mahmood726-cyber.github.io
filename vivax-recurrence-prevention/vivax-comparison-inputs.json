@@ -1,0 +1,126 @@
+{
+  "status": "provisional extraction display, no pooling or independent human verification",
+  "scale_guard": [
+    "Match comparator and background therapy",
+    "Keep hazard ratio and odds ratio separate",
+    "Shared control cannot be treated as independent",
+    "Do not substitute six-month proportions for time-to-event effects"
+  ],
+  "source": {
+    "EFFORT": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/pdf/#page=7",
+    "INSPECTOR": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10533414.1/PMC10533414.1.pdf#page=6"
+  },
+  "rows": [
+    {
+      "id": "eff-pq",
+      "trial": "EFFORT",
+      "label": "Higher- vs lower-dose primaquine",
+      "ref": "Lower-dose primaquine",
+      "active": "Higher-dose primaquine",
+      "est": "HR",
+      "v": 0.66,
+      "lo": 0.4,
+      "hi": 1.09,
+      "level": "97.55%",
+      "p": "0.063",
+      "note": "Primary comparison. The interval includes 1; the reported P value is above the trial’s adjusted .0245 threshold.",
+      "images": [
+        "effort-table2.png",
+        "effort-table2-note.png"
+      ],
+      "role": "primary"
+    },
+    {
+      "id": "eff-tq",
+      "trial": "EFFORT",
+      "label": "Tafenoquine vs lower-dose primaquine",
+      "ref": "Lower-dose primaquine",
+      "active": "Tafenoquine",
+      "est": "HR",
+      "v": 0.64,
+      "lo": 0.39,
+      "hi": 1.05,
+      "level": "97.55%",
+      "p": "0.041",
+      "note": "Shares the same active control as the preceding row. P=.041 does not meet the adjusted .0245 threshold.",
+      "images": [
+        "effort-table2.png",
+        "effort-table2-note.png"
+      ],
+      "role": "secondary"
+    },
+    {
+      "id": "eff-head",
+      "trial": "EFFORT",
+      "label": "Tafenoquine vs higher-dose primaquine",
+      "ref": "Higher-dose primaquine",
+      "active": "Tafenoquine",
+      "est": "HR",
+      "v": 0.96,
+      "lo": 0.56,
+      "hi": 1.66,
+      "level": "Table 2 interval",
+      "p": "0.875",
+      "note": "Additional prespecified comparison. Outside the two contrasts governed by .0245. Do not infer equivalence from this interval.",
+      "images": [
+        "effort-table2.png",
+        "effort-table2-note.png"
+      ],
+      "role": "additional"
+    },
+    {
+      "id": "ins-tq",
+      "trial": "INSPECTOR",
+      "label": "Tafenoquine + DP vs DP alone",
+      "ref": "DP alone",
+      "active": "Tafenoquine + DP",
+      "est": "HR",
+      "v": 0.444,
+      "lo": 0.285,
+      "hi": 0.693,
+      "level": "95%",
+      "p": "0.0004",
+      "note": "Battalion-adjusted Cox estimate for relapse during follow-up. DP means dihydroartemisinin–piperaquine.",
+      "images": [
+        "inspector-figure2.webp"
+      ],
+      "role": "primary"
+    },
+    {
+      "id": "ins-pq",
+      "trial": "INSPECTOR",
+      "label": "Primaquine + DP vs DP alone",
+      "ref": "DP alone",
+      "active": "Primaquine + DP",
+      "est": "HR",
+      "v": 0.258,
+      "lo": 0.155,
+      "hi": 0.431,
+      "level": "95%",
+      "p": "<0.0001",
+      "note": "Additional Cox estimate. Reuses the INSPECTOR DP-only group; it is not an independent study from the preceding row.",
+      "images": [
+        "inspector-figure2.webp"
+      ],
+      "role": "secondary"
+    },
+    {
+      "id": "ins-head",
+      "trial": "INSPECTOR",
+      "label": "Tafenoquine + DP vs primaquine + DP",
+      "ref": "Primaquine + DP",
+      "active": "Tafenoquine + DP",
+      "est": "OR",
+      "v": 4.57,
+      "lo": 1.75,
+      "hi": 11.97,
+      "level": "95%",
+      "p": null,
+      "note": "The authors found the proportional-hazards assumption did not hold for this comparison and report an adjusted odds ratio of relapse at six months instead. Do not equate this with EFFORT’s hazard ratio.",
+      "images": [
+        "inspector-table2.webp"
+      ],
+      "role": "head-to-head"
+    }
+  ]
+}
