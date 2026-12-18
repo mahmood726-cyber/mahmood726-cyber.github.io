@@ -1,0 +1,68 @@
+{
+  "status": "provisional; no human verification or pooling",
+  "endpoint": "At least one treatment-emergent serious registry-coded Hyperkalaemia adverse event; episodes separate",
+  "parent_trials": [
+    {
+      "trial": "FIDELIO-DKD",
+      "id": "NCT02540993",
+      "snapshot_date": "2026-12-18",
+      "sha256": "071aeb3ee54f63744048444f400eb2f5fb1ffb1ba6f4ec428f4192271ecc623c",
+      "source": "https://clinicaltrials.gov/api/v2/studies/NCT02540993",
+      "category": "seriousEvents",
+      "term": "Hyperkalaemia",
+      "version": "MedDRA (23.0)",
+      "ascertainment": "NON_SYSTEMATIC_ASSESSMENT",
+      "window": "After the first dose of study drug up to 3 days after any temporary or permanent interruption of study drug, with an average treatment duration of 27 months",
+      "population": "Adverse events are reported for the safety analysis set (SAF) that comprised all randomized subjects who took at least 1 dose of study drug. Adverse event reporting for the all-cause mortality considers all deaths in full analysis set (FAS, comprised all randomized participants except those with critical GCP violations) that occurred at any time during the study after randomization, including deaths after end of study visit (with an average study duration of 32 months).",
+      "fields": [
+        {
+          "arm": "Finerenone",
+          "groupId": "EG000",
+          "numEvents": 45,
+          "numAffected": 42,
+          "numAtRisk": 2827,
+          "source": "/resultsSection/adverseEventsModule/seriousEvents/466/stats/0"
+        },
+        {
+          "arm": "Placebo",
+          "groupId": "EG001",
+          "numEvents": 14,
+          "numAffected": 12,
+          "numAtRisk": 2831,
+          "source": "/resultsSection/adverseEventsModule/seriousEvents/466/stats/1"
+        }
+      ]
+    },
+    {
+      "trial": "FIGARO-DKD",
+      "id": "NCT02545049",
+      "snapshot_date": "2026-12-18",
+      "sha256": "69531466b3d65deb0d2556622cbe3351734dba83ec6b6305c1427b0b15a4ee0c",
+      "source": "https://clinicaltrials.gov/api/v2/studies/NCT02545049",
+      "category": "seriousEvents",
+      "term": "Hyperkalaemia",
+      "version": "MedDRA (23.1)",
+      "ascertainment": "NON_SYSTEMATIC_ASSESSMENT",
+      "window": "After the first dose of study drug up to 3 days after any temporary or permanent interruption of study drug, with an average treatment duration of 36 months.",
+      "population": "Adverse events are reported for the safety analysis set (SAF) that comprised all randomized participants who took at least 1 dose of study drug (except those with critical GCP violations). Adverse events for all-cause mortality are reported for the Full analysis set (FAS) that comprised all randomized participants (except those with critical GCP violations) and considers all deaths after randomization, including those after the end of study visit.",
+      "fields": [
+        {
+          "arm": "Finerenone",
+          "groupId": "EG000",
+          "numEvents": 25,
+          "numAffected": 23,
+          "numAtRisk": 3683,
+          "source": "/resultsSection/adverseEventsModule/seriousEvents/555/stats/0"
+        },
+        {
+          "arm": "Placebo",
+          "groupId": "EG001",
+          "numEvents": 6,
+          "numAffected": 4,
+          "numAtRisk": 3658,
+          "source": "/resultsSection/adverseEventsModule/seriousEvents/555/stats/1"
+        }
+      ]
+    }
+  ]
+}
