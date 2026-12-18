@@ -9,13 +9,13 @@
     },
     {
       "id": "O1",
-      "statement": "OCEAN clinical stroke/systemic embolism 5/641 vs 7/643; RR 0.72 (0.23\u20132.25)",
+      "statement": "OCEAN clinical stroke/systemic embolism 5/641 vs 7/643; RR 0.72 (0.23–2.25)",
       "source": "https://orbi.uliege.be/bitstream/2268/338069/1/_OCEAN%20NEJM%2008NOV2025.pdf#page=7",
       "status": "secondary and provisional"
     },
     {
       "id": "O2",
-      "statement": "OCEAN primary composite including covert MRI 5/641 vs 9/643; RR 0.56 (0.19\u20131.65)",
+      "statement": "OCEAN primary composite including covert MRI 5/641 vs 9/643; RR 0.56 (0.19–1.65)",
       "source": "https://orbi.uliege.be/bitstream/2268/338069/1/_OCEAN%20NEJM%2008NOV2025.pdf#page=7",
       "status": "same trial; distinct event definition"
     },
@@ -30,6 +30,12 @@
       "statement": "ODIn serious adverse event people 34/107 vs 18/93",
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11269394.1/PMC11269394.1.pdf#page=11",
       "status": "treatment received; not causal assignment effect"
+    },
+    {
+      "id": "A1",
+      "statement": "ALONE-AF assigned 417 to stop and 423 to continue. At 24 months first stroke, systemic embolism or major bleeding occurred in 1 versus 8, with published estimates 0.3% versus 2.2%; difference stop minus continue −1.9 percentage points (95% CI −3.5 to −0.3).",
+      "source": "alone-af-abstract-source-receipt.json",
+      "status": "Indexed abstract only; proportions not recalculated, underlying Table 2 and clinical-only combinations held; not pooled"
     },
     {
       "id": "B1",
