@@ -61,7 +61,7 @@ function meAdvice(o,i){
 }
 function gradeEvidence(o,i){
  const z=outs[o];return [
- ['extraction.html#certainty','RoB 2 trial-result judgements'],
+ ['extraction.html#rob2','RoB 2 trial-result judgements'],
  [z.plot,'Compare study estimates and heterogeneity'],
  ['paper-studio.html#clinical-context','PICO, treatment era and outcome definitions'],
  [z.plot,'Confidence interval and absolute-risk context'],
@@ -70,29 +70,140 @@ function gradeEvidence(o,i){
  ][i];
 }
 const mode=()=>root.querySelector('input[name=certmode]:checked').value;
-function save(k,item){if(item)book[k]=item;else delete book[k];try{localStorage.setItem(key,JSON.stringify(book));blocked=false}catch{blocked=true}report()}
-function report(){const n=Object.keys(book).length;status.textContent=n+' draft decision'+(n===1?'':'s')+' recorded here. '+(blocked?'Browser storage is unavailable; download before leaving.':'Saved on this device only.');}
+const pendingKey=key+':pending';
+let pending={}, undo=null;
+try{const p=JSON.parse(localStorage.getItem(pendingKey)||'{}');if(p&&typeof p==='object'&&!Array.isArray(p))pending=p;}catch{blocked=true}
+if(!book||typeof book!=='object'||Array.isArray(book))book={};
+const panel=document.createElement('div');panel.className='psx-box';
+panel.innerHTML='<p><strong>Protect your draft:</strong> Export before switching devices. Restore a portable backup here. Existing decisions will not be overwritten.</p><label>Restore from JSON <input type="file" accept=".json,application/json"></label> <button type="button" class="certRestore" disabled>Restore previewed decisions</button> <button type="button" class="certUndo" hidden>Undo last clear</button><p class="certRestoreStatus" role="status"></p>';
+el('certExport').after(panel);
+const input=panel.querySelector('input'), restore=panel.querySelector('.certRestore'), undoBtn=panel.querySelector('.certUndo'), restoreNote=panel.querySelector('.certRestoreStatus');
+let importPlan=null, importEpoch=0;
+function flush(){
+ try{localStorage.setItem(key,JSON.stringify(book));localStorage.setItem(pendingKey,JSON.stringify(pending));blocked=false}catch{blocked=true}
+ report();
+}
+function report(){
+ const n=Object.keys(book).length,p=Object.keys(pending).length;
+ status.textContent=n+' saved draft decision'+(n===1?'':'s')+'. '+(p?p+' unfinished edit'+(p===1?'':'s')+' kept separately. ':'')+(blocked?'Browser storage is unavailable. Export before leaving.':'Stored only in this browser. Not submitted.');
+ undoBtn.hidden=!undo;
+}
+const dictionary=new Map();
+function spec(m,o,t,i){
+ const z=outs[o], isR=m==='rob', isM=m==='robme', overallRow=isM?i===2:i===5;
+ const name=(isR?rn:isM?meDomains:gn)[i];
+ const [hint,reason]=isR?robAdvice(t,o,i):isM?meAdvice(o,i):gradeAdvice(o,i);
+ const [url,lab]=isR?source(t,o,i):isM?(i===0?[z.plot,'Contributing trials and exact aggregate results']:i===1?['search-two-sources.html','Screening coverage and linked trial identifiers']:['https://methods.cochrane.org/bias/resources/rob-me','Official synthesis-level ROB-ME tool']):gradeEvidence(o,i);
+ const id=isR?z.ids[tr.indexOf(t)]:null;
+ const choices=isR?rob:isM?(overallRow?['Low risk of bias','Some concerns','High risk of bias','Not judged']:['No issue demonstrated','Potentially missing evidence','Not enough information','Not judged']):overallRow?overall:grade;
+ return {m,o,t,z,isR,isM,overallRow,name,hint,reason,url,lab,id,choices,k:[m,o,isR?t:'all',i].join('|'),framework:isR?'RoB 2':isM?'ROB-ME':'GRADE',code:(isR?'R':isM?'ME':'G')+(overallRow?'–Overall':i+1)};
+}
+for(const o of Object.keys(outs))for(const m of ['rob','grade','robme']){
+ if(m==='robme'&&!isPooled(o))continue;
+ for(const t of (m==='rob'?tr:[null]))for(let i=0;i<(m==='robme'?3:6);i++){
+  const r=spec(m,o,t,i);dictionary.set(r.k,r);
+ }
+}
+function validDecision(x){
+ if(!x||typeof x!=='object'||Array.isArray(x)||x.status!=='reviewer draft; not adjudicated'||typeof x.reason!=='string'||x.reason.length>1000||typeof x.recorded_at!=='string'||!Number.isFinite(Date.parse(x.recorded_at))||!['masked','suggestion-visible'].includes(x.mode))throw Error('Invalid decision details.');
+ const q=[...dictionary.values()].find(d=>x.framework===d.framework&&x.outcome===d.z.label&&x.trial===(d.isR?d.t:null)&&x.domain===d.name);
+ if(!q||!q.choices.includes(x.decision)||x.source!==q.url||x.extraction_id!==q.id)throw Error('Decision does not match this release or source.');
+ if((q.overallRow||x.mode==='masked'||x.decision!==q.hint)&&!x.reason.trim())throw Error('A required rationale is missing.');
+ if(x.entry_method!==undefined&&!['manual','used-ai-suggestion'].includes(x.entry_method))throw Error('Invalid decision provenance.');
+ if(x.entry_method==='used-ai-suggestion'&&(x.mode!=='suggestion-visible'||x.decision!==q.hint||q.isM||q.overallRow))throw Error('AI suggestion provenance does not match this decision.');
+ return [q.k,{framework:q.framework,outcome:q.z.label,trial:q.isR?q.t:null,domain:q.name,decision:x.decision,reason:x.reason,source:q.url,extraction_id:q.id,mode:x.mode,recorded_at:x.recorded_at,status:'reviewer draft; not adjudicated',...(x.entry_method?{entry_method:x.entry_method}:{})}];
+}
+function validPending(k,x){
+ const q=dictionary.get(k);
+ if(!q||!x||typeof x!=='object'||Array.isArray(x)||typeof x.decision!=='string'||(x.decision&&!q.choices.includes(x.decision))||typeof x.reason!=='string'||x.reason.length>1000||!['masked','suggestion-visible'].includes(x.mode))throw Error('Unfinished edit does not match this release.');
+ return {decision:x.decision,reason:x.reason,mode:x.mode};
+}
+input.addEventListener('change',async()=>{
+ const ordinal=++importEpoch;importPlan=null;restore.disabled=true;restoreNote.textContent='';
+ const file=input.files?.[0];if(!file)return;
+ try{
+  if(file.size>300000)throw Error('File exceeds the draft format limit.');
+  const data=JSON.parse(await file.text());
+  if(ordinal!==importEpoch)return;
+  if(data?.version!==version||data.independent_signoff!==false||!Array.isArray(data.decisions)||data.decisions.length>dictionary.size)throw Error('This is not a matching M-TEER draft backup.');
+  const decoded=new Map();for(const x of data.decisions){const [k,v]=validDecision(x);if(decoded.has(k))throw Error('Duplicate decision in the backup.');decoded.set(k,v);}
+  const edits=new Map();if(data.pending_edits!==undefined){
+   if(!data.pending_edits||typeof data.pending_edits!=='object'||Array.isArray(data.pending_edits)||Object.keys(data.pending_edits).length>dictionary.size)throw Error('Invalid unfinished edits.');
+   for(const [k,x] of Object.entries(data.pending_edits))edits.set(k,validPending(k,x));
+  }
+  const occupied=k=>Boolean(book[k]||pending[k]);
+  const add=[...decoded].filter(([k])=>!occupied(k)), edit=[...edits].filter(([k])=>!occupied(k));
+  const skipped=new Set([...decoded.keys(),...edits.keys()].filter(occupied)).size;
+  importPlan={add,edit};
+  restore.disabled=!add.length&&!edit.length;
+  restoreNote.textContent='Preview: '+add.length+' saved decisions and '+edit.length+' unfinished edits can be restored. '+skipped+' existing entries will be kept unchanged.';
+ }catch(e){if(ordinal===importEpoch)restoreNote.textContent='Nothing imported. '+(e instanceof SyntaxError?'The file is not valid JSON.':e.message)}
+});
+restore.addEventListener('click',()=>{
+ if(!importPlan)return;
+ const occupied=new Set([...Object.keys(book),...Object.keys(pending)]);let n=0,p=0;
+ for(const [k,v] of importPlan.add)if(!occupied.has(k)){book[k]=v;n++}
+ for(const [k,v] of importPlan.edit)if(!occupied.has(k)){pending[k]=v;p++}
+ importPlan=null;restore.disabled=true;input.value='';flush();render();
+ restoreNote.textContent='Restored '+n+' saved decisions and '+p+' unfinished edits. No existing entry was overwritten.';
+});
+undoBtn.addEventListener('click',()=>{
+ if(!undo)return;
+ const {k,previous,draft}=undo;
+ if(book[k]||pending[k]){restoreNote.textContent='Undo skipped: this field has a newer draft.';undo=null;report();return}
+ if(previous)book[k]=previous;if(draft)pending[k]=draft;undo=null;flush();render();
+});
+function loadAnchor(){
+ const cut=location.hash;
+ const modes={'#rob2':'rob','#grade':'grade','#rob-me':'robme'};
+ if(!modes[cut])return;
+ const radio=root.querySelector('input[name=certmode][value="'+modes[cut]+'"]');
+ if(radio)radio.checked=true;
+ requestAnimationFrame(()=>root.scrollIntoView({block:'start'}));
+}
+mask.checked=true;
 function render(){
- const m=mode(),o=outcome.value,t=trial.value,z=outs[o],isR=m==='rob';el('certTrialWrap').hidden=!isR;
- const isM=m==='robme';
- el('certSummary').textContent=isM?(isPooled(o)?'ROB-ME: applies to this specific quantitative synthesis. '+z.summary:'ROB-ME is not assigned here: this page reports trial-level findings without an eligible synthesis estimate.'):((isR?t+' · effect of assignment. ':'Across the eligible randomized evidence. ')+z.summary);
+ const m=mode(),o=outcome.value,t=trial.value,z=outs[o],isR=m==='rob',isM=m==='robme';
+ el('certTrialWrap').hidden=!isR;
+ el('certSummary').textContent=isM?(isPooled(o)?'ROB-ME: review missing evidence for this quantitative synthesis. '+z.summary:'ROB-ME is not implemented for this trial-only outcome in this workspace.'):((isR?t+' · effect of assignment. ':'Across the eligible randomized evidence. ')+z.summary);
  el('certRows').replaceChildren();
  if(isM&&!isPooled(o)){report();return;}
  (isR?rn:isM?meDomains:gn).forEach((name,i)=>{
-  const overallRow=isM?i===2:i===5;
-  const code=(isR?'R':isM?'ME':'G')+(overallRow?'–Overall':i+1), [hint,reason]=isR?robAdvice(t,o,i):isM?meAdvice(o,i):gradeAdvice(o,i), [url,lab]=isR?source(t,o,i):isM?(i===0?[z.plot,'Contributing trials and exact aggregate results']:i===1?['search-two-sources.html','Screening coverage and linked trial identifiers']:['https://methods.cochrane.org/bias/resources/rob-me','Official synthesis-level ROB-ME tool']):gradeEvidence(o,i);
-  const id=isR?z.ids[tr.indexOf(t)]:null,k=[m,o,isR?t:'all',i].join('|'),previous=book[k], choices=isR?rob:isM?(overallRow?['Low risk of bias','Some concerns','High risk of bias','Not judged']:['No issue demonstrated','Potentially missing evidence','Not enough information','Not judged']):overallRow?overall:grade;
+  const q=dictionary.get([m,o,isR?t:'all',i].join('|')), {k,code,hint,reason,url,lab,id,choices,overallRow}=q;
+  const previous=book[k], draft=pending[k];
   const row=document.createElement('article');row.className='certrow';
-  row.innerHTML='<div class="certcard"><span class="certchip">'+code+'</span> <strong>'+enc(name)+'</strong>'+(mask.checked?'':'<p><strong>AI suggestion:</strong> '+enc(hint)+'</p>')+'<div class="certchoice"><label>My judgement<select aria-label="My judgement: '+enc(name)+'"><option value="">Choose…</option>'+choices.map(opt).join('')+'</select></label>'+((mask.checked||isM)?'':'<button type="button" class="certuse" aria-label="Use AI suggestion for '+enc(name)+'">Use suggestion</button>')+'</div><label class="cert-choice">Reason <span class="certReasonHelp">(required when changing a suggestion or rating the overall outcome)</span><input type="text" aria-label="Reason: '+enc(name)+'" maxlength="1000"></label></div><div class="certwire" aria-hidden="true"></div><div class="certcard"><span class="certchip">'+code+' · EVIDENCE</span><p>'+enc(mask.checked?'Read the linked evidence before making your independent judgement.':reason)+'</p><a href="'+enc(url)+'" target="_blank" rel="noopener">'+enc(lab)+' ↗</a>'+(id?'<br><a href="extraction.html#'+id+'" target="_blank" rel="noopener">Open source field '+id+' ↗</a>':'')+'</div>';
-  const sel=row.querySelector('select'), why=row.querySelector('input'), use=row.querySelector('.certuse');
-  sel.value=previous?.decision||'';why.value=previous?.reason||'';
-  const persist=()=>{if(!sel.value){sel.removeAttribute('aria-invalid');save(k,null);return}if(((sel.value!==hint&&!mask.checked)||mask.checked||overallRow)&&!why.value.trim()){sel.setAttribute('aria-invalid','true');delete book[k];try{localStorage.setItem(key,JSON.stringify(book))}catch{blocked=true}status.textContent='Add a reason to save '+code+'.';return}sel.removeAttribute('aria-invalid');save(k,{framework:isR?'RoB 2':isM?'ROB-ME':'GRADE',outcome:z.label,trial:isR?t:null,domain:name,decision:sel.value,reason:why.value.trim(),source:url,extraction_id:id,mode:mask.checked?'masked':'suggestion-visible',recorded_at:new Date().toISOString(),status:'reviewer draft; not adjudicated'});};
-  sel.addEventListener('change',persist);why.addEventListener('change',persist);
-  if(use){use.disabled=overallRow||isM; if(overallRow||isM)use.title='Overall needs an independent judgement and reason';use.addEventListener('click',()=>{sel.value=hint;why.value=reason;persist()})}
-  el('certRows').append(row)
+  row.innerHTML='<div class="certcard"><span class="certchip">'+code+'</span> <strong>'+enc(name)+'</strong>'+(mask.checked?'':'<p><strong>AI suggestion:</strong> '+enc(hint)+'</p>')+'<div class="certchoice"><label>My judgement<select aria-label="My judgement: '+enc(name)+'"><option value="">Choose…</option>'+choices.map(opt).join('')+'</select></label>'+((mask.checked||isM||overallRow)?'':'<button type="button" class="certuse" aria-label="Use AI suggestion for '+enc(name)+'">Use suggestion</button>')+'</div><label class="cert-choice">Reason <span class="certReasonHelp">(required for independent, changed or overall judgements)</span><input type="text" aria-label="Reason: '+enc(name)+'" maxlength="1000"></label><button type="button" class="certclear" aria-label="Clear '+enc(name)+' draft">Clear this draft</button><p class="certedit" aria-live="polite"></p></div><div class="certwire" aria-hidden="true"></div><div class="certcard"><span class="certchip">'+code+' · EVIDENCE</span><p>'+enc(mask.checked?'Read the linked evidence before making your independent judgement.':reason)+'</p><a href="'+enc(url)+'" target="_blank" rel="noopener">'+enc(lab)+' ↗</a>'+(id?'<br><a href="extraction.html#'+id+'" target="_blank" rel="noopener">Open source field '+id+' ↗</a>':'')+'</div>';
+  const sel=row.querySelector('select'),why=row.querySelector('input'),use=row.querySelector('.certuse'),clear=row.querySelector('.certclear'),note=row.querySelector('.certedit');
+  sel.value=draft?.decision??previous?.decision??'';why.value=draft?.reason??previous?.reason??'';
+  function show(){
+   const edit=pending[k], saved=book[k];clear.hidden=!(edit||saved);
+   if(edit)note.textContent='Unfinished edit. '+(saved?'Last valid judgement kept: '+saved.decision+'. ':'')+(edit.decision?'Add a reason to save.':'Choose a judgement to save, or explicitly clear this draft.');
+   else note.textContent=saved?'Draft saved'+(saved.mode==='suggestion-visible'?' · AI suggestions visible.': ' · independent view.'):'';
+  }
+  const persist=(method='manual')=>{
+   const value=sel.value, text=why.value.trim(), prior=pending[k]??book[k];
+   const origin=prior?.mode==='suggestion-visible'||!mask.checked?'suggestion-visible':'masked';
+   if(!value||((value!==hint||origin==='masked'||overallRow)&&!text)){
+    if(value||why.value||book[k])pending[k]={decision:value,reason:why.value,mode:origin};else delete pending[k];
+    if(value)sel.setAttribute('aria-invalid','true');else sel.removeAttribute('aria-invalid');
+   }else{
+    sel.removeAttribute('aria-invalid'); delete pending[k];
+    book[k]={framework:q.framework,outcome:z.label,trial:isR?t:null,domain:name,decision:value,reason:text,source:url,extraction_id:id,mode:origin,entry_method:method,recorded_at:new Date().toISOString(),status:'reviewer draft; not adjudicated'};
+   }
+   flush();show();
+  };
+  sel.addEventListener('change',()=>persist());why.addEventListener('input',()=>persist());
+  if(use)use.addEventListener('click',()=>{sel.value=hint;why.value=reason;persist('used-ai-suggestion')});
+  clear.addEventListener('click',()=>{undo={k,previous:book[k],draft:pending[k]};delete book[k];delete pending[k];flush();sel.value='';why.value='';sel.removeAttribute('aria-invalid');show();sel.focus()});
+  show();el('certRows').append(row);
  });report();
 }
-root.querySelectorAll('input[name=certmode]').forEach(x=>x.addEventListener('change',render));[outcome,trial,mask].forEach(x=>x.addEventListener('change',render));
-el('certExport').addEventListener('click',()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({version,independent_signoff:false,decisions:Object.values(book)},null,2)],{type:'application/json'}));a.download='mteer-draft-bias-certainty.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)});
-render();
+root.querySelectorAll('input[name=certmode]').forEach(x=>x.addEventListener('change',render));
+[outcome,trial,mask].forEach(x=>x.addEventListener('change',render));
+window.addEventListener('hashchange',()=>{if(['#rob2','#grade','#rob-me'].includes(location.hash)){loadAnchor();render()}});
+el('certExport').addEventListener('click',()=>{
+ const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([JSON.stringify({version,independent_signoff:false,decisions:Object.values(book),pending_edits:pending},null,2)],{type:'application/json'}));
+ a.download='mteer-draft-bias-certainty.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+});
+loadAnchor();render();
 })();
