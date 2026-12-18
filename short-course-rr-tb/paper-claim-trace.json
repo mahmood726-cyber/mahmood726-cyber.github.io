@@ -32,6 +32,12 @@
       "status": "paper Methods"
     },
     {
+      "id": "H3",
+      "statement": "BEAT-TB grade ≥3 events: 63/202 vs 74/200, Table 3 +5.8 pp (95% CI −3.4 to 15.1). Separate window and endpoint from PRACTECAL; paper and registry windows retained separately.",
+      "source": "beat-safety-source-receipt.json",
+      "status": "as reported; direction not inferred from footnote; separate serious-event control count held; no pooling or human sign-off"
+    },
+    {
       "id": "L1",
       "statement": "Independent risk-of-bias and certainty judgments not complete",
       "source": "risk-of-bias.html",
