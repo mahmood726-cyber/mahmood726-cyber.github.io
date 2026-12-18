@@ -1,0 +1,10 @@
+{
+  "status":"provisional report-level benchmark, not clinical guidance or human-adjudicated",
+  "endpoint":"Time to first cardiovascular death, nonfatal myocardial infarction, nonfatal stroke, or hospitalisation for heart failure",
+  "parent_trials":[
+    {"id":"NCT02540993","label":"FIDELIO-DKD","role":"key secondary","hr":0.860,"lo":0.747,"hi":0.989,"source":"https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215341Orig1s000IntegratedR.pdf#page=51","locator":"FDA Integrated Review Table 19"},
+    {"id":"NCT02545049","label":"FIGARO-DKD","role":"primary","hr":0.87,"lo":0.76,"hi":0.98,"source":"https://clinicaltrials.gov/api/v2/studies/NCT02545049","locator":"/resultsSection/outcomeMeasuresModule/outcomeMeasures/0/analyses/0"}
+  ],
+  "assumed_tau_values":[0,0.05,0.10,0.20],
+  "published_same_participant_benchmark":{"id":"PMID35023547","label":"FIDELITY","hr":0.86,"lo":0.78,"hi":0.95,"source":"https://pubmed.ncbi.nlm.nih.gov/35023547/","not_an_input":true}
+}
