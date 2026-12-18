@@ -1,0 +1,52 @@
+{
+  "trial": "NCT04062201",
+  "protocol_stage": "provisional source check only; no independent human approvals",
+  "report": "https://www.nejm.org/doi/10.1056/NEJMoa2503687",
+  "image": {
+    "source": "https://www.nejm.org/cms/10.1056/NEJMoa2503687/asset/9d0a6f1e-3987-482c-9faa-ef671c2bd60d/assets/images/large/nejmoa2503687_t3.jpg",
+    "sha256": "4f25805d4c9369576fea7d65b43ee42a336da22f03800222f37af40162db9974",
+    "locator": "Table 3, denominators and grade ≥3 event during treatment",
+    "reproduced": "selected factual numerical pixels only; labels and guide lines added"
+  },
+  "published": {
+    "population": "randomized and started assigned regimen",
+    "strategy": [
+      63,
+      202
+    ],
+    "control": [
+      74,
+      200
+    ],
+    "risk_difference_pp": [
+      5.8,
+      -3.4,
+      15.1
+    ],
+    "confidence_percent": 95,
+    "subtraction_order": "not explicit in Table 3 footnote",
+    "window": "up to 14 days after last TB medication; Methods, Statistical Analysis"
+  },
+  "registry": {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT04062201",
+    "window": "up to 30 days after end of treatment",
+    "eligible_for_result_substitution": false
+  },
+  "excluded_from_pooling": true,
+  "hold": {
+    "endpoint": "Serious adverse event during treatment",
+    "table_counts": [
+      38,
+      42
+    ],
+    "prose_counts": [
+      38,
+      44
+    ],
+    "separate_any_time_counts": [
+      45,
+      44
+    ],
+    "action": "do not choose a count or calculate an effect pending source reconciliation"
+  }
+}
