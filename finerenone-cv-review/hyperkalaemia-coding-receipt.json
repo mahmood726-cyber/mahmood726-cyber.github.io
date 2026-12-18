@@ -1,0 +1,196 @@
+{
+  "status": "provisional source comparison; non-independent categories; no pooling or human sign-off",
+  "grouping": [
+    "Hyperkalaemia",
+    "Blood potassium increased"
+  ],
+  "pmda_original": "https://www.pmda.go.jp/RMP/www/630004/d94f0602-1cbf-4a9a-82f8-3ca5c2683119/630004_21900C2F1028_01_002RMPm.pdf",
+  "pmda_pdf_sha256": "41c1fab73b2d7d91dfe37ede082464208db3340c8efb23e215c8ce9628f23d98",
+  "ema_corroboration": "https://www.ema.europa.eu/en/documents/variation-report/kerendia-h-c-5200-ii-0001-g-epar-assessment-report-variation_en.pdf#page=134",
+  "trials": [
+    {
+      "trial": "FIDELIO-DKD",
+      "denominators": [
+        2827,
+        2831
+      ],
+      "pmda_page": 20,
+      "cropped_rows": [
+        {
+          "label": "Any event under grouped definition",
+          "id": "F1",
+          "people": [
+            516,
+            255
+          ],
+          "crop": "hyperkalaemia-f1-pmda.webp",
+          "coordinates": [
+            [
+              290,
+              209,
+              359,
+              224
+            ],
+            [
+              450,
+              209,
+              517,
+              224
+            ]
+          ],
+          "sha256": "bbf3c444984d9fb5d6d9c7dbec7bed04ae6efbb5ed78b28f3907b0c749f1bb13"
+        },
+        {
+          "label": "Event leading to permanent discontinuation",
+          "id": "F2",
+          "people": [
+            64,
+            25
+          ],
+          "crop": "hyperkalaemia-f2-pmda.webp",
+          "coordinates": [
+            [
+              290,
+              268,
+              359,
+              283
+            ],
+            [
+              450,
+              268,
+              517,
+              283
+            ]
+          ],
+          "sha256": "331504c298c6cef5a194980f1d718b44fb0d5c8706035e35a5a89ffb49ff03e7"
+        },
+        {
+          "label": "Serious event under grouped definition",
+          "id": "F3",
+          "people": [
+            44,
+            12
+          ],
+          "crop": "hyperkalaemia-f3-pmda.webp",
+          "coordinates": [
+            [
+              290,
+              288,
+              359,
+              303
+            ],
+            [
+              450,
+              288,
+              517,
+              303
+            ]
+          ],
+          "sha256": "d0ad4a7ee5be52def15d3b50fafd425620e09c68461dffdf42bd51dc8b25efb6"
+        }
+      ],
+      "native_registry": {
+        "nct": "NCT02540993",
+        "preferred_term": "Hyperkalaemia",
+        "serious_event_index": 466,
+        "people": [
+          42,
+          12
+        ],
+        "average_treatment_months": 27
+      }
+    },
+    {
+      "trial": "FIGARO-DKD",
+      "denominators": [
+        3683,
+        3658
+      ],
+      "pmda_page": 24,
+      "cropped_rows": [
+        {
+          "label": "Any event under grouped definition",
+          "id": "G1",
+          "people": [
+            396,
+            193
+          ],
+          "crop": "hyperkalaemia-g1-pmda.webp",
+          "coordinates": [
+            [
+              290,
+              209,
+              359,
+              224
+            ],
+            [
+              450,
+              209,
+              517,
+              224
+            ]
+          ],
+          "sha256": "7220cfb49c84db72fdaba6cd99a44c1026e1ecb1ac43bdba9e12f75b160f9d02"
+        },
+        {
+          "label": "Event leading to permanent discontinuation",
+          "id": "G2",
+          "people": [
+            46,
+            13
+          ],
+          "crop": "hyperkalaemia-g2-pmda.webp",
+          "coordinates": [
+            [
+              290,
+              268,
+              359,
+              283
+            ],
+            [
+              450,
+              268,
+              517,
+              283
+            ]
+          ],
+          "sha256": "299f10eccd545c812c7fe874dd86088fbc51f4b0f0f41ffa0406e4b0636f0991"
+        },
+        {
+          "label": "Serious event under grouped definition",
+          "id": "G3",
+          "people": [
+            25,
+            4
+          ],
+          "crop": "hyperkalaemia-g3-pmda.webp",
+          "coordinates": [
+            [
+              290,
+              288,
+              359,
+              303
+            ],
+            [
+              450,
+              288,
+              517,
+              303
+            ]
+          ],
+          "sha256": "faf84f1b1a3b6bbe20f217838d63afccd0a8a70a1e027e882f9201d79bb1cca0"
+        }
+      ],
+      "native_registry": {
+        "nct": "NCT02545049",
+        "preferred_term": "Hyperkalaemia",
+        "serious_event_index": 555,
+        "people": [
+          23,
+          4
+        ],
+        "average_treatment_months": 36
+      }
+    }
+  ]
+}
