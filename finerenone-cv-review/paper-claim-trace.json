@@ -1,0 +1,61 @@
+{
+  "status": "author working draft; not submitted and not suitable for clinical inference",
+  "fidelity_source": {
+    "filename": "fidelity-parent-trials.webp",
+    "asset_sha256": "24cbbe675603ca2642566dcad5661ae72098270a33e18a836866dec66dda676b",
+    "original": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8830527.1/PMC8830527.1.pdf",
+    "pdf_sha256": "fcfbf59294c8441002ed17527ed44dc4aef81ac48148f565b8258c9240e8c9c4",
+    "page": 1,
+    "rect": [
+      130,
+      460,
+      562,
+      496
+    ],
+    "license": "CC BY-NC 4.0; cropped and marked for non-commercial research drafting"
+  },
+  "claims": [
+    {
+      "id": "M1",
+      "claim": "92 PubMed and 31 ClinicalTrials.gov focused records; not unique studies or screened records",
+      "source": "focused-search.html",
+      "status": "technical check only"
+    },
+    {
+      "id": "R1",
+      "claim": "FIDELIO 367/2833 vs 420/2841; HR 0.860 (0.747–0.989)",
+      "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215341Orig1s000IntegratedR.pdf#page=51",
+      "status": "marked FDA Table 19 and extraction worksheet; human check pending"
+    },
+    {
+      "id": "R2",
+      "claim": "FIGARO 458/3686 vs 519/3666; HR 0.87 (0.76–0.98)",
+      "source": "https://clinicaltrials.gov/api/v2/studies/NCT02545049",
+      "status": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0]; human check pending"
+    },
+    {
+      "id": "R3",
+      "claim": "Two-parent common-effect benchmark 0.865 (0.788–0.951); assumed tau=.10 sensitivity 0.865 (0.732–1.023)",
+      "source": "cv-benchmark-output.json",
+      "status": "deterministic approximate aggregate-data reproduction"
+    },
+    {
+      "id": "R4",
+      "claim": "FIDELITY reuses FIDELIO and FIGARO participants; reported HR 0.86 (0.78–0.95)",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8830527.1/PMC8830527.1.pdf#page=1",
+      "status": "same-parent comparator; not independent validation"
+    },
+    {
+      "id": "R5",
+      "claim": "Serious hyperkalaemia 42/2827 vs 12/2831 and 23/3683 vs 4/3658",
+      "source": "hyperkalaemia-source-receipt.json",
+      "status": "treated groups and unequal windows; no pooling"
+    },
+    {
+      "id": "L1",
+      "claim": "Formal screening, independent verification, RoB 2 and GRADE not completed",
+      "source": "risk-of-bias.html",
+      "status": "unadjudicated"
+    }
+  ]
+}
