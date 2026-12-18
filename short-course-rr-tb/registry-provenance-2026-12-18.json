@@ -1,0 +1,848 @@
+{
+  "as_of": "2026-12-18",
+  "focused_pubmed": 205,
+  "focused_registry": 117,
+  "broader_pubmed": 3470,
+  "broader_registry": 201,
+  "historical_focused_ids_sha256": "4d0c97b2cfd03382ce38030a1f69907635e2c2d32f9206b7b328c5e3c7274f42",
+  "native_batches": {
+    "0": "fdda8a2c45ffd99a8a8a574d33059aa5e39f7ec79ce78dbb612a3174d50433e0",
+    "15": "5d60c86abe02f037236e2fcb93b4cc4873c8aca6adfc6396b3bcb382494aaa3e",
+    "30": "b1127d0303f681aaa12b9281b687c303feaf19fc068b261e3a34b9b3fa24d838",
+    "45": "d2796e865d95734e79c0297ab434947b1bb528ded05a8ee5e7dcd45edb40171e",
+    "60": "e9a6370641e4cbe50a0969ce440d21253584ac5594e17aa87a2151f67386be86",
+    "75": "0f1dce075f8878cb02b93ba30af4e11e9a509e20cc9662ebc5cb98d3b280feff",
+    "90": "d8ff725eef9a16667fea80e113fbf0c29747a70992832d1397ebd35f49a2b330",
+    "105": "40b30afb182fe6e4134f7b6ffa4c47e73ed7d2ee6286636f0924182bbbbc3c3c"
+  },
+  "native_metadata_records_verified": 117,
+  "type_counts": {
+    "INTERVENTIONAL": 117
+  },
+  "randomized_as_registry_field": 85,
+  "results_posted_flag_true": 34,
+  "results_flag_not_returned": 0,
+  "records": {
+    "NCT00933790": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2019-04-10",
+      "registry_results_flag": false
+    },
+    "NCT05381194": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NA",
+      "status": "RECRUITING",
+      "last_posted": "2024-03-15",
+      "registry_results_flag": false
+    },
+    "NCT03867136": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2024-11-12",
+      "registry_results_flag": false
+    },
+    "NCT01131351": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NON_RANDOMIZED",
+      "status": "TERMINATED",
+      "last_posted": "2021-11-11",
+      "registry_results_flag": true
+    },
+    "NCT06476210": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NA",
+      "status": "UNKNOWN",
+      "last_posted": "2024-06-26",
+      "registry_results_flag": false
+    },
+    "NCT03575299": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "UNKNOWN",
+      "last_posted": "2018-07-02",
+      "registry_results_flag": false
+    },
+    "NCT05553236": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "RECRUITING",
+      "last_posted": "2026-01-26",
+      "registry_results_flag": false
+    },
+    "NCT03044158": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2025-02-18",
+      "registry_results_flag": true
+    },
+    "NCT06649721": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NA",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "last_posted": "2025-09-02",
+      "registry_results_flag": false
+    },
+    "NCT00727844": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2016-03-14",
+      "registry_results_flag": true
+    },
+    "NCT01618422": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2015-12-07",
+      "registry_results_flag": true
+    },
+    "NCT05971602": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "TERMINATED",
+      "last_posted": "2026-05-20",
+      "registry_results_flag": true
+    },
+    "NCT05633056": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "RECRUITING",
+      "last_posted": "2026-05-28",
+      "registry_results_flag": false
+    },
+    "NCT01424670": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2019-05-15",
+      "registry_results_flag": true
+    },
+    "NCT02589782": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2024-05-01",
+      "registry_results_flag": false
+    },
+    "NCT04309656": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2024-07-24",
+      "registry_results_flag": true
+    },
+    "NCT00910871": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NA",
+      "status": "COMPLETED",
+      "last_posted": "2015-04-24",
+      "registry_results_flag": true
+    },
+    "NCT05534750": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "RECRUITING",
+      "last_posted": "2025-02-03",
+      "registry_results_flag": false
+    },
+    "NCT05671718": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "RECRUITING",
+      "last_posted": "2026-10-26",
+      "registry_results_flag": false
+    },
+    "NCT00000796": {
+      "type": "INTERVENTIONAL",
+      "allocation": null,
+      "status": "COMPLETED",
+      "last_posted": "2021-11-03",
+      "registry_results_flag": false
+    },
+    "NCT03237182": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "TERMINATED",
+      "last_posted": "2023-09-01",
+      "registry_results_flag": false
+    },
+    "NCT05493267": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "RECRUITING",
+      "last_posted": "2022-08-10",
+      "registry_results_flag": false
+    },
+    "NCT05007795": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "NOT_YET_RECRUITING",
+      "last_posted": "2026-05-06",
+      "registry_results_flag": false
+    },
+    "NCT04717908": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NA",
+      "status": "COMPLETED",
+      "last_posted": "2024-11-12",
+      "registry_results_flag": false
+    },
+    "NCT05040126": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "UNKNOWN",
+      "last_posted": "2024-01-03",
+      "registry_results_flag": false
+    },
+    "NCT04421495": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NA",
+      "status": "UNKNOWN",
+      "last_posted": "2022-07-07",
+      "registry_results_flag": false
+    },
+    "NCT04575519": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "TERMINATED",
+      "last_posted": "2026-06-01",
+      "registry_results_flag": true
+    },
+    "NCT01856634": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NON_RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2018-01-30",
+      "registry_results_flag": false
+    },
+    "NCT02120638": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NON_RANDOMIZED",
+      "status": "UNKNOWN",
+      "last_posted": "2014-04-23",
+      "registry_results_flag": false
+    },
+    "NCT02454738": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NA",
+      "status": "COMPLETED",
+      "last_posted": "2016-06-07",
+      "registry_results_flag": false
+    },
+    "NCT04081077": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "UNKNOWN",
+      "last_posted": "2021-05-14",
+      "registry_results_flag": false
+    },
+    "NCT02754765": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2025-02-10",
+      "registry_results_flag": false
+    },
+    "NCT05526911": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NA",
+      "status": "COMPLETED",
+      "last_posted": "2024-10-08",
+      "registry_results_flag": true
+    },
+    "NCT04545788": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "UNKNOWN",
+      "last_posted": "2020-09-16",
+      "registry_results_flag": false
+    },
+    "NCT01061593": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2015-05-20",
+      "registry_results_flag": false
+    },
+    "NCT07209761": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "RECRUITING",
+      "last_posted": "2026-10-26",
+      "registry_results_flag": false
+    },
+    "NCT05586230": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NON_RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2026-09-28",
+      "registry_results_flag": false
+    },
+    "NCT07058233": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NON_RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2025-07-10",
+      "registry_results_flag": false
+    },
+    "NCT03141060": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NON_RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2026-06-25",
+      "registry_results_flag": true
+    },
+    "NCT04783727": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "TERMINATED",
+      "last_posted": "2023-12-13",
+      "registry_results_flag": false
+    },
+    "NCT06590428": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "RECRUITING",
+      "last_posted": "2026-05-04",
+      "registry_results_flag": false
+    },
+    "NCT04119375": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2022-01-21",
+      "registry_results_flag": false
+    },
+    "NCT02778828": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NA",
+      "status": "COMPLETED",
+      "last_posted": "2019-02-04",
+      "registry_results_flag": false
+    },
+    "NCT07170800": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "RECRUITING",
+      "last_posted": "2026-01-30",
+      "registry_results_flag": false
+    },
+    "NCT06224036": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "UNKNOWN",
+      "last_posted": "2024-01-25",
+      "registry_results_flag": false
+    },
+    "NCT02409290": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2023-09-28",
+      "registry_results_flag": true
+    },
+    "NCT05081401": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "RECRUITING",
+      "last_posted": "2025-04-06",
+      "registry_results_flag": false
+    },
+    "NCT07393438": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "NOT_YET_RECRUITING",
+      "last_posted": "2026-02-06",
+      "registry_results_flag": false
+    },
+    "NCT00425113": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2013-07-10",
+      "registry_results_flag": true
+    },
+    "NCT03828201": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "last_posted": "2026-07-08",
+      "registry_results_flag": false
+    },
+    "NCT02333799": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NA",
+      "status": "COMPLETED",
+      "last_posted": "2025-09-08",
+      "registry_results_flag": true
+    },
+    "NCT01918397": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2023-05-24",
+      "registry_results_flag": true
+    },
+    "NCT07477119": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "RECRUITING",
+      "last_posted": "2026-05-13",
+      "registry_results_flag": false
+    },
+    "NCT05306223": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "UNKNOWN",
+      "last_posted": "2023-01-18",
+      "registry_results_flag": false
+    },
+    "NCT06701136": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "NOT_YET_RECRUITING",
+      "last_posted": "2025-02-12",
+      "registry_results_flag": false
+    },
+    "NCT05278988": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2024-12-03",
+      "registry_results_flag": false
+    },
+    "NCT00685360": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2021-12-01",
+      "registry_results_flag": true
+    },
+    "NCT00664313": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2026-07-06",
+      "registry_results_flag": true
+    },
+    "NCT03604848": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "UNKNOWN",
+      "last_posted": "2018-07-30",
+      "registry_results_flag": false
+    },
+    "NCT04150224": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2020-02-28",
+      "registry_results_flag": true
+    },
+    "NCT02365623": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NA",
+      "status": "COMPLETED",
+      "last_posted": "2025-02-03",
+      "registry_results_flag": false
+    },
+    "NCT02573350": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2021-11-01",
+      "registry_results_flag": true
+    },
+    "NCT03830671": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NA",
+      "status": "COMPLETED",
+      "last_posted": "2022-10-12",
+      "registry_results_flag": false
+    },
+    "NCT02129244": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2026-10-06",
+      "registry_results_flag": true
+    },
+    "NCT07135622": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2025-08-22",
+      "registry_results_flag": false
+    },
+    "NCT05007821": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2026-10-02",
+      "registry_results_flag": true
+    },
+    "NCT02236078": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NA",
+      "status": "COMPLETED",
+      "last_posted": "2020-10-19",
+      "registry_results_flag": false
+    },
+    "NCT03568383": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2026-12-09",
+      "registry_results_flag": false
+    },
+    "NCT04124055": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NA",
+      "status": "COMPLETED",
+      "last_posted": "2020-10-30",
+      "registry_results_flag": false
+    },
+    "NCT04032730": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2023-02-08",
+      "registry_results_flag": false
+    },
+    "NCT04179500": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NA",
+      "status": "COMPLETED",
+      "last_posted": "2025-01-17",
+      "registry_results_flag": true
+    },
+    "NCT02193776": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2019-07-26",
+      "registry_results_flag": true
+    },
+    "NCT01521364": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NA",
+      "status": "COMPLETED",
+      "last_posted": "2013-07-01",
+      "registry_results_flag": true
+    },
+    "NCT00449644": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2014-04-29",
+      "registry_results_flag": true
+    },
+    "NCT01994460": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "UNKNOWN",
+      "last_posted": "2014-12-30",
+      "registry_results_flag": false
+    },
+    "NCT00513396": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2007-08-08",
+      "registry_results_flag": false
+    },
+    "NCT05555303": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NA",
+      "status": "UNKNOWN",
+      "last_posted": "2023-03-29",
+      "registry_results_flag": false
+    },
+    "NCT06441006": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "RECRUITING",
+      "last_posted": "2026-09-02",
+      "registry_results_flag": false
+    },
+    "NCT07198685": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NON_RANDOMIZED",
+      "status": "NOT_YET_RECRUITING",
+      "last_posted": "2025-09-30",
+      "registry_results_flag": false
+    },
+    "NCT01977768": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2019-07-25",
+      "registry_results_flag": false
+    },
+    "NCT02619994": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2025-01-03",
+      "registry_results_flag": true
+    },
+    "NCT00495339": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NON_RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2009-03-04",
+      "registry_results_flag": false
+    },
+    "NCT02454205": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2021-09-29",
+      "registry_results_flag": false
+    },
+    "NCT07486024": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "RECRUITING",
+      "last_posted": "2026-09-16",
+      "registry_results_flag": false
+    },
+    "NCT02354014": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NA",
+      "status": "SUSPENDED",
+      "last_posted": "2026-12-01",
+      "registry_results_flag": false
+    },
+    "NCT04207112": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2024-04-22",
+      "registry_results_flag": false
+    },
+    "NCT02503839": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2022-04-08",
+      "registry_results_flag": false
+    },
+    "NCT02906007": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NON_RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2026-07-10",
+      "registry_results_flag": true
+    },
+    "NCT02583048": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2022-01-27",
+      "registry_results_flag": true
+    },
+    "NCT03338621": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2026-08-27",
+      "registry_results_flag": true
+    },
+    "NCT04260477": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "RECRUITING",
+      "last_posted": "2025-04-13",
+      "registry_results_flag": false
+    },
+    "NCT01859923": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NON_RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2020-11-23",
+      "registry_results_flag": true
+    },
+    "NCT07675954": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "NOT_YET_RECRUITING",
+      "last_posted": "2026-06-30",
+      "registry_results_flag": false
+    },
+    "NCT07268664": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NA",
+      "status": "NOT_YET_RECRUITING",
+      "last_posted": "2025-12-08",
+      "registry_results_flag": false
+    },
+    "NCT03174184": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2023-07-19",
+      "registry_results_flag": true
+    },
+    "NCT02342886": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2019-03-26",
+      "registry_results_flag": true
+    },
+    "NCT06081361": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2026-12-14",
+      "registry_results_flag": false
+    },
+    "NCT02231229": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2020-03-18",
+      "registry_results_flag": false
+    },
+    "NCT05017324": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "UNKNOWN",
+      "last_posted": "2021-10-15",
+      "registry_results_flag": false
+    },
+    "NCT03266003": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2026-07-02",
+      "registry_results_flag": true
+    },
+    "NCT02711735": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "TERMINATED",
+      "last_posted": "2022-07-05",
+      "registry_results_flag": false
+    },
+    "NCT03896685": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2025-02-10",
+      "registry_results_flag": false
+    },
+    "NCT01600963": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "WITHDRAWN",
+      "last_posted": "2015-12-02",
+      "registry_results_flag": false
+    },
+    "NCT05077813": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "UNKNOWN",
+      "last_posted": "2021-10-14",
+      "registry_results_flag": false
+    },
+    "NCT01055145": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "TERMINATED",
+      "last_posted": "2012-11-27",
+      "registry_results_flag": false
+    },
+    "NCT02975570": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "WITHDRAWN",
+      "last_posted": "2017-09-11",
+      "registry_results_flag": false
+    },
+    "NCT04568954": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2025-04-04",
+      "registry_results_flag": false
+    },
+    "NCT03069534": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "UNKNOWN",
+      "last_posted": "2017-03-03",
+      "registry_results_flag": false
+    },
+    "NCT02234908": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NON_RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2021-01-08",
+      "registry_results_flag": false
+    },
+    "NCT03086486": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2023-06-29",
+      "registry_results_flag": true
+    },
+    "NCT06526039": {
+      "type": "INTERVENTIONAL",
+      "allocation": "NA",
+      "status": "NOT_YET_RECRUITING",
+      "last_posted": "2024-07-29",
+      "registry_results_flag": false
+    },
+    "NCT04062201": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2024-08-28",
+      "registry_results_flag": false
+    },
+    "NCT04493671": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2025-06-04",
+      "registry_results_flag": false
+    },
+    "NCT02781909": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2019-12-17",
+      "registry_results_flag": false
+    },
+    "NCT02607449": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2022-05-24",
+      "registry_results_flag": false
+    },
+    "NCT01222338": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "COMPLETED",
+      "last_posted": "2012-08-03",
+      "registry_results_flag": false
+    },
+    "NCT05824871": {
+      "type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "status": "UNKNOWN",
+      "last_posted": "2025-06-29",
+      "registry_results_flag": false
+    }
+  },
+  "missing_current_ids": [],
+  "scope": "No eligibility decision, report-family count, human review, or claim that all eligible studies were retrieved. Classification is by native registry metadata field and never an exclusion."
+}
