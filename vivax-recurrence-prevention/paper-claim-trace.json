@@ -1,0 +1,35 @@
+{
+  "status": "author working draft only",
+  "claims": [
+    {
+      "id": "S1",
+      "statement": "244 PubMed / 72 ClinicalTrials.gov focused accessions; no human screening claim",
+      "source": "focused-search.html",
+      "status": "search receipt"
+    },
+    {
+      "id": "E1",
+      "statement": "960 randomized, 901 day-15 analysis; 25/15/19 losses",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13215974.1/PMC13215974.1.pdf#page=5",
+      "status": "clinical trial flow, pending independent verification"
+    },
+    {
+      "id": "E2",
+      "statement": "EFFORT HR .66 and .64; 97.55% intervals; neither meets adjusted .0245",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13215974.1/PMC13215974.1.pdf#page=7",
+      "status": "published values, no adjudication"
+    },
+    {
+      "id": "I1",
+      "statement": "INSPECTOR primary HR .444 [.285,.693]; separate post-hoc active odds ratio 4.57 [1.75,11.97]",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10533414.1/PMC10533414.1.pdf#page=6",
+      "status": "different outcomes/scales, no pooling"
+    },
+    {
+      "id": "L1",
+      "statement": "Risk of bias and GRADE verification remain outstanding",
+      "source": "risk-of-bias.html",
+      "status": "no human judgment"
+    }
+  ]
+}
