@@ -1,0 +1,41 @@
+{
+  "status": "provisional author working draft",
+  "claims": [
+    {
+      "id": "S1",
+      "statement": "205 PubMed / 117 ClinicalTrials.gov focused records; screening remains incomplete",
+      "source": "focused-search.html",
+      "status": "search inventory only"
+    },
+    {
+      "id": "E1",
+      "statement": "Week-72 unfavourable clinical outcome: BPaLM 16/137 vs standard care 56/137; RD −29.2 pp (96.6% CI −39.8 to −18.6)",
+      "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+      "status": "paper Table 2; independent verification pending"
+    },
+    {
+      "id": "E2",
+      "statement": "Six standard-care participants switched after recruitment stopped and were excluded from main mITT; one BPaLM outcome non-assessable",
+      "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=6",
+      "status": "paper Results p.6 and Table 2 p.7"
+    },
+    {
+      "id": "H1",
+      "statement": "Week-72 serious or grade ≥3 adverse event: BPaLM 34/151 vs standard care 72/151; descriptive RD −25.2 pp (96.6% CI −36.4 to −13.9)",
+      "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=9",
+      "status": "paper Table 3; treated groups, not assignment effect"
+    },
+    {
+      "id": "H2",
+      "statement": "Safety groups reflect regimen received; events after crossover excluded",
+      "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=4",
+      "status": "paper Methods"
+    },
+    {
+      "id": "L1",
+      "statement": "Independent risk-of-bias and certainty judgments not complete",
+      "source": "risk-of-bias.html",
+      "status": "not adjudicated"
+    }
+  ]
+}
