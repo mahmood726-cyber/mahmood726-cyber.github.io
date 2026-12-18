@@ -1,0 +1,66 @@
+{
+  "status": "Source-prepared; no pooling or independent human judgments",
+  "ocean": [
+    {
+      "id": "clinical",
+      "label": "Clinical stroke or systemic embolism",
+      "n1": 641,
+      "n0": 643,
+      "e1": 5,
+      "e0": 7,
+      "rr": 0.72,
+      "lo": 0.23,
+      "hi": 2.25,
+      "img": "ocean-clinical.webp",
+      "label2": "Secondary clinical result; nominal interval."
+    },
+    {
+      "id": "primary",
+      "label": "Primary composite including covert MRI stroke",
+      "n1": 641,
+      "n0": 643,
+      "e1": 5,
+      "e0": 9,
+      "rr": 0.56,
+      "lo": 0.19,
+      "hi": 1.65,
+      "img": "ocean-primary.webp",
+      "label2": "Two additional covert MRI events in the aspirin group."
+    }
+  ],
+  "odin": {
+    "continued": [
+      2,
+      86,
+      13,
+      99
+    ],
+    "withdrawal": [
+      0,
+      90,
+      11,
+      101
+    ],
+    "key": [
+      "cases",
+      "available scans",
+      "no scan",
+      "randomized"
+    ]
+  },
+  "cheng": {
+    "fig2_ocean": [
+      5,
+      641,
+      9,
+      643
+    ],
+    "table2_clinical_stroke": [
+      5,
+      641,
+      7,
+      643
+    ],
+    "source_pdf_sha256": "c9b63bdc31719aee69ae4283e4e3d390dfad3e910659d0e2b6c1e97c4a9a1bce"
+  }
+}
