@@ -1,0 +1,67 @@
+{
+  "status": "Proposals only, human judgments outstanding",
+  "odin": {
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11269394.1/PMC11269394.1.pdf",
+    "license": "CC BY 4.0; marked crops",
+    "pdf_sha256": "0cbcf0d85ad757700629c5e49d59f8f8d80a7414227a1ee27db1eeeb93c1e93a",
+    "crops": [
+      {
+        "asset": "odin-readers.webp",
+        "page": 4,
+        "clip": [
+          49,
+          328,
+          295,
+          408
+        ],
+        "marks": [
+          [
+            50,
+            329,
+            293,
+            370
+          ],
+          [
+            50,
+            367,
+            293,
+            407
+          ]
+        ],
+        "sha256": "25e590175a4e1ae06fc6d8eb46d3d79d4ea252f3a73463b5f99448489d522510"
+      },
+      {
+        "asset": "odin-missing-mri.webp",
+        "page": 8,
+        "clip": [
+          303,
+          294,
+          551,
+          386
+        ],
+        "marks": [
+          [
+            304,
+            296,
+            549,
+            336
+          ],
+          [
+            304,
+            346,
+            549,
+            385
+          ]
+        ],
+        "sha256": "db9d604ac43514eca5c4e2962055972eb1b39cf6c69304201798eaa3890ea047"
+      }
+    ]
+  },
+  "ocean": {
+    "source": "https://orbi.uliege.be/bitstream/2268/338069/1/_OCEAN%20NEJM%2008NOV2025.pdf",
+    "native": "https://clinicaltrials.gov/api/v2/studies/NCT02168829",
+    "native_last_post": "2025-10-06",
+    "native_sha256": "7d623e0bdd5a8c4b2fd50a546df8d86a138789632258250e21a3249c493c68d0",
+    "native_design_path": "protocolSection.designModule.designInfo"
+  }
+}
