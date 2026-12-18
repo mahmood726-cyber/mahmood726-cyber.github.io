@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practise checking M-TEER evidence | Synthesis Medicine</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f7f5;color:#17342e;font:1rem/1.55 system-ui,sans-serif}
+main{width:min(100% - 1.5rem,44rem);margin:1.4rem auto 3rem}h1,h2{line-height:1.2}
+h1{font:700 clamp(1.85rem,7vw,3.05rem)/1.08 Georgia,serif;margin:.3rem 0 .75rem}h2{font-size:1.19rem;margin:0 0 .65rem}
+p{margin:.6rem 0}a{color:#075855;overflow-wrap:anywhere;text-underline-offset:.18em}
+a:focus-visible,summary:focus-visible{outline:3px solid #8b4100;outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:.15rem 1rem;margin:1rem 0}nav a{display:inline-flex;align-items:center;min-height:44px}
+section{background:#fff;border:1px solid #b4c9be;border-radius:.65rem;padding:1rem;margin:.8rem 0;scroll-margin-top:1rem}
+.marker{font-weight:700;color:#075855}summary{cursor:pointer;min-height:44px;padding:.6rem 0;font-weight:700;color:#075855}
+.answer{border-left:.2rem solid #147b73;padding:0 .75rem;overflow-wrap:anywhere}ul{padding-left:1.15rem}
+</style></head>
+<body><main id="top">
+<header><p class="marker">Synthesis Medicine · Practice only</p>
+<h1>Practise checking M-TEER evidence</h1>
+<p>Try each question, then reveal the answer. <strong>Nothing is saved or submitted.</strong> This does not count as screening, data verification, or sign-off.</p></header>
+<nav aria-label="Review resources"><a href="./">Review home</a><a href="visual-source-review.html#coapt-01-1-title">Try a marked screenshot</a><a href="paper-studio.html">Paper Studio</a></nav>
+<section id="comparator"><h2>1. Check the comparison</h2>
+<p>This review asks whether catheter-based mitral repair (M-TEER) plus medical treatment helps compared with medical treatment alone. Does MATTERHORN answer that question?</p>
+<details><summary>Reveal answer: MATTERHORN</summary><div class="answer">
+<p><strong>No.</strong> MATTERHORN compared catheter-based repair with mitral-valve surgery. It can inform a different question, but it does not belong in the comparison against medical treatment alone.</p>
+<p><a href="visual-source-review.html#matterhorn">See marked MATTERHORN source thumbnails</a> · <a href="extraction.html#MTE-192">Open the extraction record</a> · <a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2408739">Open Baldus et al., Methods</a></p></div></details></section>
+<section id="endpoints"><h2>2. Match the exact outcome</h2>
+<p>Two RESHAPE-HF2 rows give the same hazard ratio (HR), 0.65. Which row answers the question about <strong>death from any cause or first heart-failure admission</strong>?</p>
+<details><summary>Reveal answer: RESHAPE-HF2</summary><div class="answer">
+<ul><li><strong>Matches:</strong> first heart-failure admission or death from any cause, HR 0.65 (95% CI 0.50 to 0.85).</li>
+<li><strong>Does not match:</strong> first heart-failure admission or cardiovascular death, HR 0.65 (95% CI 0.49 to 0.85). It does not count deaths from other causes as events in that outcome.</li></ul>
+<p>Both rows are in <a href="https://www.sciencedirect.com/science/article/pii/S0735109724082330#tbl3">Ponikowski et al., JACC Table 3</a>. Read the row label and the confidence interval, not just the HR. <a href="extraction.html#MTE-018">Open the all-cause composite record</a>. The published number does not verify the exact event-free curve.</p></div></details></section>
+<section id="forest"><h2>3. Read the forest plot</h2>
+<p>The working pooled mortality estimate is HR 0.75 (95% CI 0.40 to 1.43). Does that establish lower mortality, or that both treatments have equal effects?</p>
+<details><summary>Reveal answer: the interval crosses 1</summary><div class="answer">
+<p><strong>Neither.</strong> The dot is the estimate, the horizontal line is its confidence interval, and the vertical line at 1 marks equal hazards. This interval spans both lower and higher hazards. It establishes neither lower mortality nor equivalence.</p>
+<p><a href="analysis.html#plot0">Open the working mortality forest plot</a>. The pooled estimate is calculated, not copied from a source image. Independent human review is pending.</p></div></details></section>
+<footer><p>Next: <a href="visual-source-review.html#coapt-01-1-title">match 01A to the marked COAPT source</a>. If you cannot see the source in context, choose <strong>Unsure</strong> and give a reason. Any exported decisions from the public visual page are for practice only.</p><a href="#top">Back to top</a></footer>
+</main></body></html>
