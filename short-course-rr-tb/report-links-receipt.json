@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-18",
+  "counts": {
+    "pubmed_focused": 205,
+    "registry_focused": 117,
+    "pmids_with_typed_NCT": 48,
+    "distinct_typed_NCT": 38,
+    "typed_NCT_in_focused_registry": 26,
+    "typed_NCT_in_protected_registry": 29
+  },
+  "raw_batch_sha256": {
+    "native-0.xml": "a91194c27dea4a9c2ffb4cab127540694424ac3dd9a942e494e1eb52617179ec",
+    "native-140.xml": "0e3f6b169dd3c07a97bb37701a28b526c580bbabd09af04bc7d5fcb25d7134ad",
+    "native-70.xml": "07f9a047526a5bcc6783f81687883d48d34b6d3f202a9d1837f5617128bec932"
+  },
+  "family_map": [
+    [
+      "TB-PRACTECAL",
+      "NCT02589782",
+      [
+        [
+          "36546625",
+          "interim primary report"
+        ],
+        [
+          "37980911",
+          "final trial report"
+        ],
+        [
+          "35698158",
+          "protocol"
+        ],
+        [
+          "38842323",
+          "secondary ECG report"
+        ]
+      ],
+      "One multiarm trial; track the report stage and overlapping participants."
+    ],
+    [
+      "BEAT Tuberculosis",
+      "NCT04062201",
+      [
+        [
+          "42341301",
+          "main trial report"
+        ]
+      ],
+      "South Africa. Preserve the exact registration, not just the acronym."
+    ],
+    [
+      "NExT",
+      "NCT02454205",
+      [
+        [
+          "35175905",
+          "main trial report"
+        ]
+      ],
+      "The final Abstract Methods describes about six months against historical injectable-based usual care of at least nine months. Registry text gives six to nine months. The extension rule and actual duration are not resolved."
+    ],
+    [
+      "STREAM stage 2",
+      "ISRCTN18148631-stage2",
+      [
+        [
+          "36368336",
+          "original trial report"
+        ],
+        [
+          "39366400",
+          "extended follow-up"
+        ],
+        [
+          "35672833",
+          "design changes"
+        ],
+        [
+          "36565704",
+          "economic analysis"
+        ],
+        [
+          "41666130",
+          "secondary safety analysis"
+        ]
+      ],
+      "The original and extended reports use ISRCTN18148631, not a ClinicalTrials.gov identifier. One stage-2 cohort, not a new study per paper; no NCT assumed."
+    ],
+    [
+      "endTB-Q",
+      "NCT03896685",
+      [
+        [
+          "40683298",
+          "main trial report"
+        ],
+        [
+          "38037119",
+          "protocol"
+        ]
+      ],
+      "One randomized, duration-tailored strategy versus usual care. Do not treat six- and nine-month groups as a separately randomized comparison."
+    ]
+  ],
+  "next_unadjudicated": [
+    [
+      "SMARTT",
+      "NCT05017324",
+      [
+        [
+          "42026006",
+          "main trial report"
+        ],
+        [
+          "36209235",
+          "protocol"
+        ],
+        [
+          "43192592",
+          "within-trial economic analysis"
+        ]
+      ],
+      "A strategy comparison: verify what was assigned and the duration in each group."
+    ],
+    [
+      "China RR-TB comparison",
+      "NCT05306223",
+      [
+        [
+          "41925982",
+          "main trial report"
+        ]
+      ],
+      "Confirm duration and the assigned control from the original methods before deciding."
+    ]
+  ],
+  "protected_only_pubmed": [
+    "39879593",
+    "36522208"
+  ],
+  "limits": "Report roles and accession cross-check only; no human eligibility decisions, analysis or assumption of complete detection."
+}
