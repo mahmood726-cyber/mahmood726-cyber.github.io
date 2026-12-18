@@ -1,0 +1,228 @@
+{
+  "metadata_retrieval": {
+    "accessed_utc": "2026-12-18T15:01:54.664946+00:00",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=12687838%2C17998456%2C18268419%2C19659630%2C20053426%2C20082132%2C20170810%2C20700678%2C21211624%2C21476087%2C21885540%2C22156699%2C22395336%2C22840300%2C22920479%2C23121681%2C23577826%2C23600918%2C23954918%2C24026710%2C24081373%2C24101149%2C24446510%2C24744272%2C25187724%2C25368205%2C25389647%2C25974377%2C26306127%2C26447666%2C26502500%2C26511221%2C26766541%2C26836793%2C26939956%2C27001171%2C27020439%2C27146837%2C27260643%2C27406602%2C27555569%2C27909473%2C27917710%2C27957133%2C28130378%2C28243592%2C28317415%2C28625512%2C29312960%2C29368193%2C29533476%2C29606512%2C29701167%2C29786530%2C29798783%2C29971964%2C29982562%2C30047574%2C30192009%2C30376051%2C30460702%2C30590600%2C30840130%2C31002317%2C31029455%2C31139286%2C31701593%2C31909431%2C32232617%2C32264806%2C32361948%2C32571567%2C32720353%2C32794584%2C32987707%2C33400774%2C33441001%2C33509678%2C33861494%2C34055502%2C34166470%2C34333631%2C34674223%2C34879226%2C35092226%2C35407480%2C35924410%2C36447720%2C36518725%2C37547280%2C37861532%2C37921923%2C38743242%2C39817007%2C39979454%2C40116829%2C40176712%2C40237856%2C40287088%2C40398548%2C40707050%2C40738682%2C40886309%2C41211931%2C41513055%2C41569130%2C41787721%2C41827161%2C41866181%2C41889075%2C41930400%2C42035938%2C42038682%2C42098992%2C42099467%2C42148709%2C42268559%2C42282058%2C42297072%2C42315246%2C42398953%2C42414231%2C42522434%2C42550078%2C42717288%2C42811050%2C42887624%2C42905909%2C42908057%2C42923769%2C42968621%2C42971252%2C42989917%2C43144559%2C43146024%2C43175253%2C43180945%2C8873513%2C9284039%2C9672497%2C39247263%2C26514352%2C29447772",
+    "response_sha256": "1dfe8f0bc75a7e72a189fe7d782440a20e7f677637fe8357db7a894254539829",
+    "requested": 143,
+    "received": 143
+  },
+  "scope": "140 frozen focused PMIDs plus three separately named historic examples; no full-text eligibility inferred",
+  "field": "PubmedArticle/MedlineCitation/Article/DataBankList/DataBank[DataBankName='ClinicalTrials.gov']/AccessionNumberList/AccessionNumber",
+  "focused_counts": {
+    "pmids": 140,
+    "ncts": 75,
+    "pmids_with_structured_fields": 11,
+    "distinct_ncts_in_structured_fields": 9,
+    "ncts_also_in_focused_registry": 4
+  },
+  "structured_records": [
+    {
+      "pmid": "24744272",
+      "title": "Periprocedural stroke and bleeding complications in patients undergoing catheter ablation of atrial fibrillation with different anticoagulation management: results from the Role of Coumadin in Preventing Thromboembolism in Atrial Fibrillation (AF) Patients Undergoing Catheter Ablation (COMPARE) randomized trial.",
+      "registry_fields": [
+        {
+          "database": "ClinicalTrials.gov",
+          "id": "NCT01006876"
+        }
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial"
+      ]
+    },
+    {
+      "pmid": "26511221",
+      "title": "Targeted Anticoagulation for Atrial Fibrillation Guided by Continuous Rhythm Assessment With an Insertable Cardiac Monitor: The Rhythm Evaluation for Anticoagulation With Continuous Monitoring (REACT.COM) Pilot Study.",
+      "registry_fields": [
+        {
+          "database": "ClinicalTrials.gov",
+          "id": "NCT01706146"
+        }
+      ],
+      "publication_types": [
+        "Clinical Trial",
+        "Journal Article",
+        "Multicenter Study"
+      ]
+    },
+    {
+      "pmid": "26836793",
+      "title": "Safety of novel oral anticoagulants in catheter ablation of atrial fibrillation.",
+      "registry_fields": [
+        {
+          "database": "ClinicalTrials.gov",
+          "id": "NCT01569255"
+        }
+      ],
+      "publication_types": [
+        "Clinical Trial",
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "27406602",
+      "title": "Left Atrial Appendage Electrical Isolation and Concomitant Device Occlusion to Treat Persistent Atrial Fibrillation: A First-in-Human Safety, Feasibility, and Efficacy Study.",
+      "registry_fields": [
+        {
+          "database": "ClinicalTrials.gov",
+          "id": "NCT02028130"
+        }
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    },
+    {
+      "pmid": "28243592",
+      "title": "Loop Recorder Detected High Rate of Atrial Fibrillation Recurrence after a Single Balloon- or Basket-Based Ablation of Paroxysmal Atrial Fibrillation: Results of the MACPAF Study.",
+      "registry_fields": [
+        {
+          "database": "ClinicalTrials.gov",
+          "id": "NCT01061931"
+        }
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "28317415",
+      "title": "Uninterrupted Dabigatran versus Warfarin for Ablation in Atrial Fibrillation.",
+      "registry_fields": [
+        {
+          "database": "ClinicalTrials.gov",
+          "id": "NCT02348723"
+        },
+        {
+          "database": "ClinicalTrials.gov",
+          "id": "NCT02348723"
+        }
+      ],
+      "publication_types": [
+        "Comparative Study",
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial"
+      ]
+    },
+    {
+      "pmid": "29798783",
+      "title": "A Prospective Randomized Trial of Apixaban Dosing During Atrial Fibrillation Ablation: The AEIOU Trial.",
+      "registry_fields": [
+        {
+          "database": "ClinicalTrials.gov",
+          "id": "NCT02608099"
+        }
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    },
+    {
+      "pmid": "33509678",
+      "title": "Optimal interruption time of dabigatran oral administration to ablation (O-A time) in patients with atrial fibrillation: Integrated analysis of 2 randomized controlled clinical trials.",
+      "registry_fields": [
+        {
+          "database": "ClinicalTrials.gov",
+          "id": "NCT02348723"
+        }
+      ],
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "34674223",
+      "title": "Interrupted versus uninterrupted anticoagulation therapy for catheter ablation in adults with arrhythmias.",
+      "registry_fields": [
+        {
+          "database": "ClinicalTrials.gov",
+          "id": "NCT01006876"
+        },
+        {
+          "database": "ClinicalTrials.gov",
+          "id": "NCT02608099"
+        }
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Research Support, Non-U.S. Gov't",
+        "Systematic Review"
+      ]
+    },
+    {
+      "pmid": "40886309",
+      "title": "Long-Term Anticoagulation Discontinuation After Catheter Ablation for Atrial Fibrillation: The ALONE-AF Randomized Clinical Trial.",
+      "registry_fields": [
+        {
+          "database": "ClinicalTrials.gov",
+          "id": "NCT04432220"
+        }
+      ],
+      "publication_types": [
+        "Clinical Trial, Phase IV",
+        "Equivalence Trial",
+        "Journal Article",
+        "Multicenter Study"
+      ]
+    },
+    {
+      "pmid": "41211931",
+      "title": "Antithrombotic Therapy after Successful Catheter Ablation for Atrial Fibrillation.",
+      "registry_fields": [
+        {
+          "database": "ClinicalTrials.gov",
+          "id": "NCT02168829"
+        }
+      ],
+      "publication_types": [
+        "Clinical Trial, Phase IV",
+        "Equivalence Trial",
+        "Journal Article",
+        "Multicenter Study"
+      ]
+    }
+  ],
+  "known_families": [
+    {
+      "label": "ALONE-AF",
+      "result": "40886309",
+      "result_locator": "PubMed structured registry accession",
+      "protocol": "39247263",
+      "protocol_locator": "Protocol, Methods and trial registration",
+      "protocol_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11379993/",
+      "nct": "NCT04432220",
+      "protocol_search_status": "outside focused PubMed queue; present in earlier protected archive"
+    },
+    {
+      "label": "ODIn-AF",
+      "result": "37921923",
+      "result_locator": "Published report, Methods, PDF page 3",
+      "protocol": "26514352",
+      "protocol_locator": "Protocol, PubMed structured registry accession",
+      "protocol_url": "https://pubmed.ncbi.nlm.nih.gov/26514352/",
+      "nct": "NCT02067182",
+      "protocol_search_status": "outside focused PubMed queue; present in earlier protected archive"
+    },
+    {
+      "label": "OCEAN",
+      "result": "41211931",
+      "result_locator": "PubMed structured registry accession",
+      "protocol": "29447772",
+      "protocol_locator": "Design report, PubMed abstract Methods",
+      "protocol_url": "https://pubmed.ncbi.nlm.nih.gov/29447772/",
+      "nct": "NCT02168829",
+      "protocol_search_status": "outside focused PubMed queue; present in earlier protected archive"
+    }
+  ],
+  "provenance_cautions": {
+    "28317415": "Same NCT appears twice in raw metadata; show once in this view.",
+    "33509678": "Integrated analysis of two trials; one typed registry pointer does not imply only one contributing trial.",
+    "34674223": "Evidence synthesis, not a parent trial; two named registry entries are not the full trial set."
+  }
+}
