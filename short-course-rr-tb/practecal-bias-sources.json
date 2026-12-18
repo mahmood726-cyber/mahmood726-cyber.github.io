@@ -1,0 +1,65 @@
+{
+  "doi": "10.1016/S2213-2600(23)00389-2",
+  "license": "CC BY 4.0; cropped and annotated",
+  "source_pdf": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf",
+  "source_pdf_sha256": "dbc0888b5e75ff985435fb2599ab771654a345d0193941d90d3e75a2542e597a",
+  "assets": [
+    {
+      "asset": "practecal-allocation.webp",
+      "sha256": "6e96c196b7a65589a2e56c0049e513e837e554a5942caf8cbc9dc175ff66eba7",
+      "page": 3,
+      "coordinates": [
+        34,
+        531,
+        255,
+        622
+      ],
+      "marks": [
+        [
+          35,
+          544,
+          254,
+          578
+        ]
+      ]
+    },
+    {
+      "asset": "practecal-crossovers.webp",
+      "sha256": "06853de687d031a2f30f10c29bcc69ae04d512f6baaca65fb43a1397c35a45e3",
+      "page": 6,
+      "coordinates": [
+        343,
+        675,
+        563,
+        722
+      ],
+      "marks": [
+        [
+          344,
+          676,
+          562,
+          721
+        ]
+      ]
+    },
+    {
+      "asset": "practecal-adjudication.webp",
+      "sha256": "d3305eaad9e174f3c6ffc8efa200b13416898a3f7cfb38d8ad84e3216550108e",
+      "page": 11,
+      "coordinates": [
+        260,
+        334,
+        480,
+        381
+      ],
+      "marks": [
+        [
+          261,
+          335,
+          479,
+          380
+        ]
+      ]
+    }
+  ]
+}
