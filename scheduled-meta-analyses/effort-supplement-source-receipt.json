@@ -1,0 +1,28 @@
+{
+  "status": "presentation only, historical proposal ledger unchanged; not independent verification",
+  "documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13215974.1/PMC13215974.1.pdf",
+      "sha256": "d25f051d9db36fff690a163b49cdc02766d67083602cd293acea14b3e01bb616",
+      "license": "CC BY 4.0",
+      "role": "published EFFORT report"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13215974.1/mmc1.pdf",
+      "sha256": "b69a84d4596a5e97493747392086ee6e20b8bb85baa1811ebeb691ff390b22ff",
+      "role": "appendix 1 distributed with the published EFFORT report; selected results rows only"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12763851.1/PMC12763851.1.pdf",
+      "sha256": "6e256702376e9d6ca25bd735db09bc52a7f37f60457ed587924924175bf68a0c",
+      "license": "CC BY 4.0",
+      "role": "earlier Cambodia meeting report"
+    }
+  ],
+  "limitations": [
+    "No full verified preprint crop",
+    "No combined chloroquine subgroup",
+    "Sample denominators remain unresolved",
+    "No new clinical or human sign-off"
+  ]
+}
