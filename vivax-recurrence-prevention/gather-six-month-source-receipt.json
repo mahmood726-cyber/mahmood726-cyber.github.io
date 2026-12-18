@@ -1,0 +1,60 @@
+{
+  "title": "GATHER only: six-month freedom from recurrence",
+  "nct": "NCT02216123",
+  "fda_study_id": "TAF116564",
+  "reported_role": "secondary clinical outcome in GATHER",
+  "population_as_fda_labels": "micro-ITT",
+  "journal_label": "intention-to-treat for corroborating KM percentages",
+  "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf#page=100",
+  "journal": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537",
+  "locator": "FDA Table 40, PDF page 100/printed 99; journal Efficacy, Supplement Table S18 and Fig S6",
+  "source_pdf_sha256": "65ae8bfbaf7a889640835ac720e95d4cf5dbff99c9c61b53e5c53f57c2f368d9",
+  "marked_image_sha256": "b106da0b50315f0afb3d0a6f3f7a51f5a9c027239b3f8ce77181002d96cef998",
+  "image": "gather-table40-marked.webp",
+  "crop_pdf_render_108dpi_pixel_rects": [
+    [
+      99,
+      499,
+      791,
+      558
+    ],
+    [
+      99,
+      689,
+      791,
+      805
+    ]
+  ],
+  "arms": [
+    {
+      "id": "G-A",
+      "label": "Tafenoquine group",
+      "n": 166,
+      "km_percent": 72.7,
+      "ci95": [
+        64.8,
+        79.2
+      ]
+    },
+    {
+      "id": "G-B",
+      "label": "Primaquine group",
+      "n": 85,
+      "km_percent": 75.1,
+      "ci95": [
+        64.2,
+        83.2
+      ]
+    }
+  ],
+  "reported_recurrence_hr": {
+    "id": "G-C",
+    "direction": "tafenoquine vs primaquine",
+    "value": 0.984,
+    "ci95": [
+      0.577,
+      1.678
+    ]
+  },
+  "coverage": "Trial-only; the GATHER + DETECTIVE Part 2 report is overlapping, not a new trial; no pooling or independent human check."
+}
