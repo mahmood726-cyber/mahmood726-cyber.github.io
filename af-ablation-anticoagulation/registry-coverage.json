@@ -1,0 +1,953 @@
+{
+  "scope": "75 records already in the focused ClinicalTrials.gov inventory; no new search hits or eligibility decisions",
+  "date": "2026-12-18",
+  "source": "ClinicalTrials.gov API v2 native ID filter, five exact batches of 15",
+  "batch_sha256": {
+    "native-60.json": "e1a92c789354595089bd17c847fe2dae6f615dba4ce563e6e3b78846036a57ae",
+    "native-45.json": "59f792f2069c172b1bbdec2dd66789806ae6ed240aeb3ec59aef2cc0badc4df8",
+    "native-30.json": "b90d2598154beaec67e401ca5c3a0509bd24c1f691e550d5538a9188fb072bf9",
+    "native-0.json": "d3390e18e5268d2a0a6373dbb955ac3f48f79f4dfbbc803bc3db6cc722959e83",
+    "native-15.json": "3329ff725dcd91fec8ea03583f7aac6b306fbe35dc5b571bda5d9f6b0a859784"
+  },
+  "records": [
+    {
+      "nct": "NCT00000556",
+      "title": "Atrial Fibrillation Follow-up Investigation of Rhythm Management (AFFIRM)",
+      "registry_last_update": "2016-03-25",
+      "status": "COMPLETED",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": []
+    },
+    {
+      "nct": "NCT00209274",
+      "title": "Pivotal Study of a Percutaneous Mitral Valve Repair System",
+      "registry_last_update": "2018-11-07",
+      "status": "COMPLETED",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": true,
+      "arm_labels": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "nct": "NCT00247780",
+      "title": "Cavotricuspid Isthmusblock and Circumferential Pulmonary Vein Isolation in Patients With Atrial Fibrillation",
+      "registry_last_update": "2008-02-18",
+      "status": "COMPLETED",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": []
+    },
+    {
+      "nct": "NCT00540787",
+      "title": "A Comparison of Antiarrhythmic Drug Therapy and Radio Frequency Catheter Ablation in Patients With Paroxysmal Atrial Fibrillation",
+      "registry_last_update": "2025-02-28",
+      "status": "COMPLETED",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Drug Treatment",
+        "ThermoCool Radiofrequency Catheter"
+      ]
+    },
+    {
+      "nct": "NCT00643188",
+      "title": "Catheter Ablation vs. Standard Conventional Treatment in Patients With LV Dysfunction and AF",
+      "registry_last_update": "2017-05-18",
+      "status": "COMPLETED",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "nct": "NCT01006876",
+      "title": "Role of Coumadin in Preventing Thromboembolism in Atrial Fibrillation (AF) Patients Undergoing Catheter Ablation",
+      "registry_last_update": "2015-05-20",
+      "status": "COMPLETED",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Study Arm",
+        "Control Arm"
+      ]
+    },
+    {
+      "nct": "NCT01176617",
+      "title": "Assessing Arrhythmias After Ablation Using Implantable Recorders",
+      "registry_last_update": "2018-04-05",
+      "status": "COMPLETED",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": true,
+      "arm_labels": [
+        "Conventional Monitoring Strategy",
+        "Reveal XT"
+      ]
+    },
+    {
+      "nct": "NCT01298986",
+      "title": "Atrial Fibrillation Ablation The Hybrid Approach Versus Traditional Management",
+      "registry_last_update": "2015-03-27",
+      "status": "WITHDRAWN",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Pulmonary Vein Isolation",
+        "Hybrid procedure for patients with a left atrium < /= 5.0 cm",
+        "Cox Maze Procedure",
+        "Hybrid Procedure"
+      ]
+    },
+    {
+      "nct": "NCT01363895",
+      "title": "Interventional Strategies in Treatment of Atrial Fibrillation: Percutaneous Closure of the Left Atrial Appendage Versus Catheter Ablation",
+      "registry_last_update": "2017-04-11",
+      "status": "COMPLETED",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Percutaneous closure of LAA",
+        "Catheter ablation of AF"
+      ]
+    },
+    {
+      "nct": "NCT01695824",
+      "title": "Left Atrial Appendage (LAA) Occluders After Catheter Ablation of Atrial Fibrillation",
+      "registry_last_update": "2015-07-08",
+      "status": "COMPLETED",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "LAA occluder",
+        "Warfarin"
+      ]
+    },
+    {
+      "nct": "NCT01710150",
+      "title": "Pulmonary Vein Isolation To Reduce Future Risk Of Atrial Fibrillation In Patients Undergoing Typical Flutter",
+      "registry_last_update": "2017-05-02",
+      "status": "WITHDRAWN",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "CTI ablation only",
+        "CTI ablation and PVI."
+      ]
+    },
+    {
+      "nct": "NCT01713270",
+      "title": "Renal Sympathetic Denervation in Patients With Drug-resistant Hypertension and Symptomatic Atrial Fibrillation",
+      "registry_last_update": "2013-07-08",
+      "status": "UNKNOWN",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "renal sympathetic denervation",
+        "drug therapy"
+      ]
+    },
+    {
+      "nct": "NCT01729871",
+      "title": "A Study Exploring Two Treatment Strategies in Patients With Atrial Fibrillation Who Undergo Catheter Ablation Therapy",
+      "registry_last_update": "2017-03-06",
+      "status": "COMPLETED",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": true,
+      "arm_labels": [
+        "rivaroxaban",
+        "vitamin K antagonist (VKA)"
+      ]
+    },
+    {
+      "nct": "NCT01873352",
+      "title": "Renal Artery Denervation In Addition to Catheter Ablation To Eliminate Atrial Fibrillation",
+      "registry_last_update": "2019-09-04",
+      "status": "COMPLETED",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "CA+RD",
+        "CA (control)"
+      ]
+    },
+    {
+      "nct": "NCT01935557",
+      "title": "Randomized Comparison of Continuous and Intermittent Heparin Infusion During Catheter Ablation of Atrial Fibrillation",
+      "registry_last_update": "2016-04-14",
+      "status": "COMPLETED",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Continuous heparin infusion group",
+        "Intermittent heparin infusion group"
+      ]
+    },
+    {
+      "nct": "NCT01959425",
+      "title": "Oral Anticoagulation Therapy Pilot Study",
+      "registry_last_update": "2025-02-04",
+      "status": "TERMINATED",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": true,
+      "arm_labels": [
+        "Off OAT Group (Test)",
+        "On OAT Group (Control)"
+      ]
+    },
+    {
+      "nct": "NCT01959997",
+      "title": "Comparison of Redo PVI With vs. Without Renal Denervation for Recurrent AF After Initial PVI",
+      "registry_last_update": "2015-09-23",
+      "status": "UNKNOWN",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Redo PVI",
+        "PVI + RDN"
+      ]
+    },
+    {
+      "nct": "NCT01991951",
+      "title": "Short Term Warfarin Therapy for Radiofrequency Catheter Ablation of Atrial Fibrillation",
+      "registry_last_update": "2013-11-25",
+      "status": "UNKNOWN",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Short term warfarin group",
+        "Conventional therapy arm"
+      ]
+    },
+    {
+      "nct": "NCT02028143",
+      "title": "ICE: Intracardiac Ultrasound Within the Left Atrium During Radiofrequency Ablation of Nonvalvular Atrial Fibrillation",
+      "registry_last_update": "2018-04-24",
+      "status": "COMPLETED",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Study arm",
+        "Control arm"
+      ]
+    },
+    {
+      "nct": "NCT02067182",
+      "title": "Prevention of Silent Cerebral Thromboembolism by Oral Anticoagulation With Dabigatran After Pulmonary Vein Isolation for Atrial Fibrillation",
+      "registry_last_update": "2022-11-07",
+      "status": "COMPLETED",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Oral Anticoagulation with Dabigatran",
+        "No Oral Anticoagulation"
+      ]
+    },
+    {
+      "nct": "NCT02168829",
+      "title": "Optimal Anticoagulation for Higher Risk Patients Post-Catheter Ablation for Atrial Fibrillation Trial",
+      "registry_last_update": "2025-10-06",
+      "status": "COMPLETED",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Rivaroxaban",
+        "Acetylsalicylic acid (ASA)"
+      ]
+    },
+    {
+      "nct": "NCT02227550",
+      "title": "Apixaban During Atrial Fibrillation Catheter Ablation: Comparison to Vitamin K Antagonist Therapy",
+      "registry_last_update": "2017-10-20",
+      "status": "COMPLETED",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Apixaban",
+        "Vitamin K antagonist"
+      ]
+    },
+    {
+      "nct": "NCT02285387",
+      "title": "Rhythm Control of AF in Patients With Acute Stroke",
+      "registry_last_update": "2019-03-26",
+      "status": "UNKNOWN",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Rhythm control group",
+        "Rate control group"
+      ]
+    },
+    {
+      "nct": "NCT02294955",
+      "title": "Catheter Ablation Compared With Pharmacological Therapy for Atrial Fibrillation (CAPTAF Trial)",
+      "registry_last_update": "2017-05-09",
+      "status": "UNKNOWN",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Catheterablation",
+        "Antiarrhythmic drug Class IC or III."
+      ]
+    },
+    {
+      "nct": "NCT02313584",
+      "title": "Investigation on Appropriate Duration of Dabigatran Use After Catheter Ablation for Paroxysmal Atrial Fibrillation in Patients With Low Thromboembolic Risk",
+      "registry_last_update": "2014-12-10",
+      "status": "UNKNOWN",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Short Group",
+        "Conventional Group"
+      ]
+    },
+    {
+      "nct": "NCT02392338",
+      "title": "Hybrid Procedure in Patients With Persistent Atrial Fibrillation",
+      "registry_last_update": "2017-02-03",
+      "status": "COMPLETED",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Thoracoscopic ablation group",
+        "Hybrid procedure"
+      ]
+    },
+    {
+      "nct": "NCT02502110",
+      "title": "Study of Statin for Reduction of Postoperative Paroxysmal Atrial Fibrillation",
+      "registry_last_update": "2015-07-21",
+      "status": "UNKNOWN",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "rosuvastatin 20mg/day",
+        "blank control"
+      ]
+    },
+    {
+      "nct": "NCT02504177",
+      "title": "Clinical Trial for Optimal Novel Oral Anticoagulant (NOAC) Schedule Immediate Before Catheter Ablation for Atrial Fibrillation",
+      "registry_last_update": "2019-02-15",
+      "status": "UNKNOWN",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "The group of keep medication NOAC",
+        "The group of stop medication NOAC 1 day"
+      ]
+    },
+    {
+      "nct": "NCT02509754",
+      "title": "Atrial Fibrillation Ablation Compared to Rate Control Strategy in Patients With Impaired Left Ventricular Function",
+      "registry_last_update": "2015-12-03",
+      "status": "UNKNOWN",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Atrial fibrillation catheter ablation",
+        "Rate control arm"
+      ]
+    },
+    {
+      "nct": "NCT02608099",
+      "title": "Apixaban Evaluation of Interrupted Or Uninterrupted Anticoagulation for Ablation of Atrial Fibrillation",
+      "registry_last_update": "2020-03-17",
+      "status": "COMPLETED",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": true,
+      "arm_labels": [
+        "Interrupted apixaban",
+        "Uninterrupted apixaban"
+      ]
+    },
+    {
+      "nct": "NCT02913014",
+      "title": "Comparison of Recurrence of Atrial Fibrillation Post Cryoballon Ablation During the 90-day Blanking Period-with and Without Anti-arrhythmic Drug Therapy",
+      "registry_last_update": "2024-10-31",
+      "status": "COMPLETED",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Arm 1- No AAD post Ablation",
+        "Arm 2-Resume AAD post Ablation"
+      ]
+    },
+    {
+      "nct": "NCT02942576",
+      "title": "Edoxaban Treatment Versus Vitamin K Antagonist (VKA) in Patients With Atrial Fibrillation (AF) Undergoing Catheter Ablation",
+      "registry_last_update": "2019-09-23",
+      "status": "COMPLETED",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": true,
+      "arm_labels": [
+        "Edoxaban-based regimen",
+        "VKA-based regimen"
+      ]
+    },
+    {
+      "nct": "NCT03073850",
+      "title": "Antithrombotic Treatment in Patients With Effectively Maintained Sinus Rhythm After Atrial Fibrillation Ablation",
+      "registry_last_update": "2020-09-09",
+      "status": "TERMINATED",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Antiplatelet therapy",
+        "Low-dose OAC therapy",
+        "Standard-dose OAC therapy"
+      ]
+    },
+    {
+      "nct": "NCT03140631",
+      "title": "Use of Protamine for Heparin Reversal After Catheter Ablation of Atrial Fibrillation",
+      "registry_last_update": "2018-10-23",
+      "status": "COMPLETED",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": true,
+      "arm_labels": [
+        "Control",
+        "Protamine"
+      ]
+    },
+    {
+      "nct": "NCT03573037",
+      "title": "Anticoagulation After RFCA",
+      "registry_last_update": "2018-07-27",
+      "status": "UNKNOWN",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "1-month anticoagulation group",
+        "2-month anticoagulation group"
+      ]
+    },
+    {
+      "nct": "NCT03777631",
+      "title": "STroke Secondary Prevention With Catheter ABLation and EDoxaban for Patients With Non-valvular Atrial Fibrillation: STABLED Study",
+      "registry_last_update": "2023-11-15",
+      "status": "UNKNOWN",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Standard medical therapy group",
+        "Catheter ablation group"
+      ]
+    },
+    {
+      "nct": "NCT03795298",
+      "title": "Comparison of Anticoagulation With Left Atrial Appendage Closure After AF Ablation",
+      "registry_last_update": "2025-09-18",
+      "status": "COMPLETED",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": true,
+      "arm_labels": [
+        "WATCHMAN FLX",
+        "Market-approved OAC"
+      ]
+    },
+    {
+      "nct": "NCT03912324",
+      "title": "Computed Tomogram Myocardial Thickness Map Guided pulmOnary Vein iSolaTion vs. Empirical Pulmonary Vein Isolation in Cryoballoon Ablation for Paroxysmal Atrial Fibrillation (UTMOST AF II)",
+      "registry_last_update": "2024-06-13",
+      "status": "UNKNOWN",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Unipolar voltage subtraction map guided PV isolation group",
+        "CT myocardial thickness map guided PV isolation group",
+        "Empirical PV isolation group"
+      ]
+    },
+    {
+      "nct": "NCT04045665",
+      "title": "Anticoagulation for New-Onset Post-Operative Atrial Fibrillation After CABG",
+      "registry_last_update": "2026-12-08",
+      "status": "RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Antiplatelet Therapy",
+        "Oral Anticoagulant"
+      ]
+    },
+    {
+      "nct": "NCT04306978",
+      "title": "Impact of the CareLink Express Remote Monitoring System on Early Detection of Atrial Fibrillation",
+      "registry_last_update": "2021-03-10",
+      "status": "UNKNOWN",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "CareLink Express RM system",
+        "Standard follow-up"
+      ]
+    },
+    {
+      "nct": "NCT04432220",
+      "title": "AnticoaguLation ONE Year After Ablation of Atrial Fibrillation in Patients With Atrial Fibrillation (ALONE AF Study)",
+      "registry_last_update": "2023-02-06",
+      "status": "RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Anticoagulation group(Apixaban group)",
+        "Nonanticoagulation group"
+      ]
+    },
+    {
+      "nct": "NCT04632550",
+      "title": "Giant Left Atrium Atrial fibrillatioN CathEter Ablation, Posterior Box Isolation vs. Dallas Lesion Set",
+      "registry_last_update": "2020-11-17",
+      "status": "UNKNOWN",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Circumferential pulmonary vein isolation(CPVI) group",
+        "Posterior box isolation(POBI) group",
+        "POBI+Anterior linear ablation(AL) group"
+      ]
+    },
+    {
+      "nct": "NCT04997824",
+      "title": "Artificial Intelligence Guided Patient Selection for Atrial Fibrillation Catheter Ablation: Randomized Clinical Trial (AI-PAFA Trial)",
+      "registry_last_update": "2023-05-24",
+      "status": "RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Artificial Intelligence-based atrial fibrillation catheter ablation",
+        "Medical Therapy"
+      ]
+    },
+    {
+      "nct": "NCT05007847",
+      "title": "Improving AF Detection in Cryptogenic Stroke",
+      "registry_last_update": "2025-03-25",
+      "status": "COMPLETED",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Active",
+        "Control"
+      ]
+    },
+    {
+      "nct": "NCT05119231",
+      "title": "Pulmonary Vein Isolation vs SHAM-pulmonary Vein Isolation for Symptomatic Relief in Patients With AF",
+      "registry_last_update": "2026-08-28",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Pulmonary Vein Isolation",
+        "Sham Control Arm"
+      ]
+    },
+    {
+      "nct": "NCT05130268",
+      "title": "Early Dronedarone Versus Usual Care to Improve Outcomes in Persons With Newly Diagnosed Atrial Fibrillation",
+      "registry_last_update": "2025-01-28",
+      "status": "COMPLETED",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Dronedarone",
+        "Usual care"
+      ]
+    },
+    {
+      "nct": "NCT05508256",
+      "title": "CAtheter-Based Ablation of Atrial Fibrillation Compared to Conventional Treatment in Patients With Heart Failure With Preserved Ejection Fraction",
+      "registry_last_update": "2023-03-06",
+      "status": "RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Catheter Ablation",
+        "Usual Medical Care"
+      ]
+    },
+    {
+      "nct": "NCT05824923",
+      "title": "A Trial to Evaluate the Safety and Efficacy of Pulmonary Artery Denervation for the Treatment of Pulmonary Hypertension Associated With Left Heart Failure",
+      "registry_last_update": "2026-07-21",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Pulmonary Artery Denervation (PADN)",
+        "Guideline-directed medical therapy (GDMT) for heart failure"
+      ]
+    },
+    {
+      "nct": "NCT05939076",
+      "title": "First-line Cryoablation for Early Treatment of Persistent Atrial Fibrillation",
+      "registry_last_update": "2023-07-11",
+      "status": "NOT_YET_RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Cryoballoon pulmonary vein isolation",
+        "Antiarrhythmic drug"
+      ]
+    },
+    {
+      "nct": "NCT06212674",
+      "title": "Single-stage Pulmonary Vein Isolation Combined With Percutaneous Left Atrial Appendage Occluder Implantation in Patients With Recent Onset Ischemic Stroke and Atrial Fibrillation",
+      "registry_last_update": "2026-04-13",
+      "status": "RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "PVI+LAAO",
+        "LAAO",
+        "NOAC"
+      ]
+    },
+    {
+      "nct": "NCT06216769",
+      "title": "Pill-in-the-POCKET Oral Anticoagulation Strategy After AF Catheter Ablation",
+      "registry_last_update": "2026-05-04",
+      "status": "RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "non-interrupted group",
+        "PIP anticoagulation group"
+      ]
+    },
+    {
+      "nct": "NCT06337838",
+      "title": "Bleeding Reduction in Acute and Chronic Kidney Patients Having Surgery (BRACKETS) Pilot Trial",
+      "registry_last_update": "2026-05-22",
+      "status": "RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Prophylactic intravenous tranexamic acid and prophylactic intravenous desmopressin.",
+        "Prophylactic intravenous tranexamic acid and placebo.",
+        "Prophylactic intravenous desmopressin and placebo.",
+        "Placebo and placebo."
+      ]
+    },
+    {
+      "nct": "NCT06598280",
+      "title": "Same-Day Discharge Versus Overnight Stay Following Pulmonary Vein Isolation for Atrial Fibrillation",
+      "registry_last_update": "2026-11-30",
+      "status": "RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "SDD Group",
+        "ONS Group"
+      ]
+    },
+    {
+      "nct": "NCT06615596",
+      "title": "Discontinuation of Anticoagulations After Successful Catheter Ablation of Atrial Fibrillation",
+      "registry_last_update": "2026-06-04",
+      "status": "RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "on-OAC",
+        "off-OAC"
+      ]
+    },
+    {
+      "nct": "NCT06699342",
+      "title": "Pacing of Left Bundle Branch Area and Atroventricular Node ablatIon in Patients With Symptomatic Atrial Fibrillation",
+      "registry_last_update": "2026-08-20",
+      "status": "RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "LBBAP+AVNA arm",
+        "Control arm"
+      ]
+    },
+    {
+      "nct": "NCT06832033",
+      "title": "Concurrent Training in Patients Undergoing Atrial Fibrillation Ablation.",
+      "registry_last_update": "2025-02-18",
+      "status": "RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Control group",
+        "Training group"
+      ]
+    },
+    {
+      "nct": "NCT06871228",
+      "title": "Discontinuation of Anticoagulation With Intensive Rhythm Monitoring in Post-ablation Patients With Atrial Fibrillation",
+      "registry_last_update": "2026-03-04",
+      "status": "RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Discontinuation of NOACs",
+        "Continuation of NOACs"
+      ]
+    },
+    {
+      "nct": "NCT06883864",
+      "title": "Efficacy and Safety of Catheter abLation in patiEnts With seVere mitrAl regurgiTation and pErsistent Atrial Fibrillation: a Randomized Controlled Trial",
+      "registry_last_update": "2026-03-13",
+      "status": "RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Catheter ablation plus medication group",
+        "Medication group"
+      ]
+    },
+    {
+      "nct": "NCT06929897",
+      "title": "PVI Alone vs PVI With Posterior Wall Isolation for Pulse-Field Ablation in Persistent AF",
+      "registry_last_update": "2026-07-16",
+      "status": "ENROLLING_BY_INVITATION",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Additional Left Atrial Posterior Wall Ablation Group",
+        "Pulmonary Vein Isolation (PVI) only Group"
+      ]
+    },
+    {
+      "nct": "NCT07119528",
+      "title": "Application-Based Integrated Care in Patients After Pulse Field Ablation",
+      "registry_last_update": "2025-11-28",
+      "status": "RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "App education group",
+        "No-App education group"
+      ]
+    },
+    {
+      "nct": "NCT07316270",
+      "title": "SAfety and eFfectiveness of cathetER Ablation for Atrial Fibrillation With Intracranial Hemorrhage (SAFER-AF)",
+      "registry_last_update": "2026-08-07",
+      "status": "RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Usual care Group",
+        "Catheter Ablation Group"
+      ]
+    },
+    {
+      "nct": "NCT07320768",
+      "title": "Renal Denervation Combined With Pulsed Field Ablation to Prevent Recurrence in Persistent Atrial Fibrillation",
+      "registry_last_update": "2026-05-29",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "pulsed-field ablation alone",
+        "renal denervation combined with pulsed-field ablation"
+      ]
+    },
+    {
+      "nct": "NCT07441382",
+      "title": "Catheter Ablation Plus LAAO Versus Anticoagulation in Frail Elderly Patients With Atrial Fibrillation",
+      "registry_last_update": "2026-06-08",
+      "status": "RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "catheter ablation combined with LAAO",
+        "Atrial Fibrillation Radiofrequency Ablation Only"
+      ]
+    },
+    {
+      "nct": "NCT07486739",
+      "title": "Functional And STructural Assesment of the Heart by Artificial Intelligence-enabled Electrocardiogram for the Management of Atrial Fibrillation",
+      "registry_last_update": "2026-07-23",
+      "status": "NOT_YET_RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Transthoracic Echocardiography-Guided Assessment Group (TTE group)",
+        "AI-ECG-Guided Assessment Group (AI-ECG group)"
+      ]
+    },
+    {
+      "nct": "NCT07487532",
+      "title": "Acupuncture for Preventing Atrial Arrhythmia Recurrence After Ablation",
+      "registry_last_update": "2026-04-01",
+      "status": "NOT_YET_RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Acupuncture Plus Standard Therapy",
+        "Standard Therapy Alone"
+      ]
+    },
+    {
+      "nct": "NCT07492901",
+      "title": "Impact of Ligament of Marshall Resection on Atrial Fibrillation Occurrence in Patients Undergoing Coronary Artery Bypass Grafting: A Randomized Controlled Trial",
+      "registry_last_update": "2026-03-25",
+      "status": "COMPLETED",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "standard CABG alone",
+        "adjunctive LoM resection"
+      ]
+    },
+    {
+      "nct": "NCT07496281",
+      "title": "OPTIA-AF Trial: Rhythm-Guided Antithrombotic Strategy After AF Ablation",
+      "registry_last_update": "2026-03-27",
+      "status": "NOT_YET_RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Rhythm-guided antithrombotic strategy",
+        "Continuous oral anticoagulation"
+      ]
+    },
+    {
+      "nct": "NCT07508618",
+      "title": "Study on the Prevention of Atrial Fibrillation Recurrence After Ablation by Qidong Yixin Granule",
+      "registry_last_update": "2026-04-02",
+      "status": "RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Intervention Group",
+        "Control Group"
+      ]
+    },
+    {
+      "nct": "NCT07512037",
+      "title": "Burden-Evaluated Active Therapy for AF Using Continuous Wearables BEAT-AF Trial",
+      "registry_last_update": "2026-04-06",
+      "status": "NOT_YET_RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "5D-AF Burden-Guided Active Management",
+        "Usual Care"
+      ]
+    },
+    {
+      "nct": "NCT07621432",
+      "title": "Deep Sedation vs. General Anesthesia for Pulsed Field Ablation in Atrial Fibrillation",
+      "registry_last_update": "2026-06-02",
+      "status": "NOT_YET_RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Deep Sedation Group",
+        "General Anesthesia Group"
+      ]
+    },
+    {
+      "nct": "NCT07630454",
+      "title": "Tirzepatide on Atrial Fibrillation Recurrence After Catheter Ablation in Patients With Obesity and HFpEF",
+      "registry_last_update": "2026-06-05",
+      "status": "NOT_YET_RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Tirzepatide + Lifestyle Intervention",
+        "Lifestyle Intervention"
+      ]
+    },
+    {
+      "nct": "NCT07705282",
+      "title": "Standalone Thoracoscopic Left Atrial Appendage Closure Versus Medical Therapy in Atrial Fibrillation",
+      "registry_last_update": "2026-07-15",
+      "status": "NOT_YET_RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Standard of care including best medical treatment",
+        "Video-assisted thoracoscopic closure of the left atrial appendage using a closure device"
+      ]
+    },
+    {
+      "nct": "NCT07715929",
+      "title": "Effect of Tirzepatide on Recurrence of Atrial Fibrillation After Catheter Ablation in Obese Patients",
+      "registry_last_update": "2026-07-21",
+      "status": "NOT_YET_RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Tirzepatide + Lifestyle Intervention",
+        "Lifestyle Intervention"
+      ]
+    },
+    {
+      "nct": "NCT07752758",
+      "title": "Ezetimibe for Arrhythmia Recurrence After AF Ablation",
+      "registry_last_update": "2026-08-07",
+      "status": "NOT_YET_RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Ezetimibe Intervention Arm",
+        "Control Arm"
+      ]
+    },
+    {
+      "nct": "NCT07982143",
+      "title": "Dapagliflozin Combined With Spironolactone for Reducing Recurrence After Atrial Fibrillation Catheter Ablation",
+      "registry_last_update": "2026-12-09",
+      "status": "NOT_YET_RECRUITING",
+      "allocation": "RANDOMIZED",
+      "has_registry_results": false,
+      "arm_labels": [
+        "Dapagliflozin plus Spironolactone Treatment Group",
+        "Placebo Control Group"
+      ]
+    }
+  ],
+  "priority_records": {
+    "NCT06615596": {
+      "display_name": "DESTINATION",
+      "route_observation": "Stop vs continue; recruiting, no registry results",
+      "needs_review": "The eligibility section requires no recurrence during the first 3 months. The summaries describe a recurrence-free period of 6 months to 1 year. These could be different clocks; verify the randomization window and replacement/restart rules in the protocol."
+    },
+    "NCT06871228": {
+      "display_name": "DIAMOND-AF",
+      "route_observation": "Stop vs continue with monitoring in both groups; recruiting, no registry results",
+      "needs_review": "The eligibility section allows AF or atrial flutter ablation and includes a window around 60–365 days. Check the AF-only population and recurrence/restart rules before deciding whether it answers the main question."
+    },
+    "NCT07496281": {
+      "display_name": "OPTIA-AF",
+      "route_observation": "Antiplatelet substitution after coronary stenting; not yet recruiting",
+      "needs_review": "The eligibility section says ablation in the previous 3–6 months; the description says sinus rhythm for at least 12 months. Keep this apparent conflict visible and do not resolve it by assumption."
+    },
+    "NCT03073850": {
+      "display_name": "Antithrombotic treatment study",
+      "route_observation": "Aspirin/clopidogrel vs two edoxaban regimens; terminated, no registry results",
+      "needs_review": "No untreated arm is described. No posted registry results does not rule out a published report."
+    },
+    "NCT01991951": {
+      "display_name": "Warfarin duration study",
+      "route_observation": "Two weeks after ablation vs warfarin before and after ablation",
+      "needs_review": "This compares peri-procedural regimens, not stopping vs continuing after recovery."
+    },
+    "NCT02313584": {
+      "display_name": "Dabigatran duration study",
+      "route_observation": "One vs two months of post-procedure dabigatran",
+      "needs_review": "Both groups have finite treatment; this is not indefinite continuation."
+    },
+    "NCT03573037": {
+      "display_name": "Anticoagulation after RFCA",
+      "route_observation": "One vs two months, then both groups stop",
+      "needs_review": "Different treatment lengths, not a group assigned to continue."
+    }
+  }
+}
