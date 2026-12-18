@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-18",
+  "focused_pubmed": 92,
+  "focused_registry": 31,
+  "pmids_with_typed_nct": 39,
+  "unique_typed_nct": 16,
+  "typed_nct_in_focus": 8,
+  "typed_nct_in_protected": 11,
+  "parents": [
+    {
+      "family": "FIDELIO-DKD",
+      "nct": "NCT02540993",
+      "pmid": "33264825",
+      "population": "Diabetic kidney disease",
+      "in_focused_pubmed": true,
+      "in_focused_registry": true
+    },
+    {
+      "family": "FIGARO-DKD",
+      "nct": "NCT02545049",
+      "pmid": "34449181",
+      "population": "Diabetic kidney disease",
+      "in_focused_pubmed": true,
+      "in_focused_registry": true
+    },
+    {
+      "family": "FINEARTS-HF",
+      "nct": "NCT04435626",
+      "pmid": "39225278",
+      "population": "Heart failure",
+      "in_focused_pubmed": false,
+      "in_focused_registry": false
+    },
+    {
+      "family": "FIND-CKD",
+      "nct": "NCT05047263",
+      "pmid": "42246672",
+      "population": "Kidney disease without diabetes",
+      "in_focused_pubmed": true,
+      "in_focused_registry": true
+    }
+  ],
+  "pooled": [
+    {
+      "report": "FIDELITY",
+      "pmid": "35023547",
+      "parents": [
+        "NCT02540993",
+        "NCT02545049"
+      ],
+      "in_focused_pubmed": true
+    },
+    {
+      "report": "FINE-HEART",
+      "pmid": "39218030",
+      "parents": [
+        "NCT02540993",
+        "NCT02545049",
+        "NCT04435626"
+      ],
+      "in_focused_pubmed": false
+    },
+    {
+      "report": "INFINITY",
+      "pmid": "42248158",
+      "parents": [
+        "NCT02540993",
+        "NCT02545049",
+        "NCT05047263"
+      ],
+      "in_focused_pubmed": false
+    }
+  ],
+  "multiple_accessions_case": {
+    "pmid": "41196655",
+    "title": "Baseline Kidney Function, Albuminuria, and Urine Albumin-Creatinine Ratio Reduction with Finerenone, Empagliflozin, or Both: Post Hoc Analyses of CONFIDENCE Trial.",
+    "typed_nct_ids": [
+      "NCT01032629",
+      "NCT02065791",
+      "NCT02540993",
+      "NCT03594110",
+      "NCT05254002",
+      "NCT05348733"
+    ],
+    "abstract_nct_ids": [
+      "NCT05254002"
+    ],
+    "publication_types": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ]
+  },
+  "separate_id_add_on": {
+    "nct": "NCT05013008",
+    "parent": "NCT02545049",
+    "source": "protocolSection.descriptionModule.briefSummary; existing FIGARO-DKD blood samples, no new study intervention"
+  },
+  "raw_batch_sha256": {
+    "native-0.xml": "07b62f322636443cb58d541f1ca9fe149e2140dc65886cf90d690e35e0dae4e5",
+    "native-70.xml": "1606da88cc947acdce703b750d6b83c011d8b96233d7e9cf367650a9ba431bd0",
+    "reg-native-0.json": "021d4adb5aada0944aaa61f7576fa4da84042c68f1ff5fd867a4fcf6f3627af2",
+    "reg-native-15.json": "6c73ff091e250afff0b40b76cb10a823cd1407aa11121adebe0ffb0e8b2536a3",
+    "reg-native-30.json": "566311c9f3436441a57d103cf48a574b0d5f5248ab0e3acbed894e8f020862e1"
+  },
+  "limits": "Current native metadata corroborates inventory; no clinical extraction or eligibility decisions; no claim of complete search sensitivity."
+}
