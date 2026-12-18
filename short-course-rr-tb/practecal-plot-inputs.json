@@ -1,0 +1,64 @@
+{
+  "study": "TB-PRACTECAL final report",
+  "doi": "10.1016/S2213-2600(23)00389-2",
+  "original_pdf_sha256": "dbc0888b5e75ff985435fb2599ab771654a345d0193941d90d3e75a2542e597a",
+  "verification": "AI-prepared; independent human source checks pending. Not pooled.",
+  "rows": [
+    {
+      "id": "efficacy",
+      "title": "Unfavourable clinical outcome",
+      "clock": "Within 72 weeks after randomization",
+      "intervention": [
+        16,
+        137
+      ],
+      "control": [
+        56,
+        137
+      ],
+      "rd": -29.2,
+      "ci": [
+        -39.8,
+        -18.6
+      ],
+      "level": 96.6,
+      "table": "Table 2",
+      "page": 7,
+      "asset": "practecal-table2.webp",
+      "population": "Outcome-assessable modified intention-to-treat. One of 138 BPaLM participants was not assessable; the report also excluded control-group crossovers from this analysis. This is not a full intention-to-treat estimate.",
+      "code": "E",
+      "estimate": "Unadjusted between-group point estimate. The interval is source-reported, not recalculated from the counts.",
+      "original": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+      "asset_sha256": "5aac76299c0e163ca5101cdeaffbd71c9107907123f27cdc4159de8a90ee9b14",
+      "count_rd": -29.1970802919708
+    },
+    {
+      "id": "safety",
+      "title": "At least one grade ≥3 or serious adverse event",
+      "clock": "Within 72 weeks after randomization",
+      "intervention": [
+        34,
+        151
+      ],
+      "control": [
+        72,
+        151
+      ],
+      "rd": -25.2,
+      "ci": [
+        -36.4,
+        -13.9
+      ],
+      "level": 96.6,
+      "table": "Table 3",
+      "page": 9,
+      "asset": "practecal-safety72.webp",
+      "population": "Grouped by regimen received; events after crossover were excluded. These are people, not episodes. This comparison is descriptive, not a randomized safety effect.",
+      "code": "S",
+      "estimate": "The grade ≥3 and serious categories can overlap. This is neither serious events alone nor the 108-week row.",
+      "original": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=9",
+      "asset_sha256": "c7e8b74c717d01d2e4f7d269bb8b9506e1a18bf5798b68d3bb8e2a79c096fe03",
+      "count_rd": -25.16556291390728
+    }
+  ]
+}
