@@ -1,0 +1,55 @@
+{
+  "scope": "First CV composite; source preparation only; no judgments",
+  "studies": [
+    {
+      "trial": "FIGARO",
+      "nct": "NCT02545049",
+      "registry_version": "2022-04-15",
+      "registry_snapshot_sha256": "69531466b3d65deb0d2556622cbe3351734dba83ec6b6305c1427b0b15a4ee0c",
+      "SAP_date": "2021-02-15",
+      "SAP_sha256": "68e32eb5ee07a032034d0028a8f54a328d87b2e5506c69fbbbc5fbf29ba286ba",
+      "randomized": [
+        3723,
+        3714
+      ],
+      "full_analysis": [
+        3686,
+        3666
+      ],
+      "registry_completed": [
+        3681,
+        3653
+      ],
+      "exclusions": [
+        37,
+        48
+      ],
+      "outcome_index": 0
+    },
+    {
+      "trial": "FIDELIO",
+      "nct": "NCT02540993",
+      "registry_version": "2023-07-24",
+      "registry_snapshot_sha256": "071aeb3ee54f63744048444f400eb2f5fb1ffb1ba6f4ec428f4192271ecc623c",
+      "SAP_date": "2020-02-14",
+      "SAP_sha256": "b01f339f494f8cf410ab9673f7e58e915ee1dd1d15fbb72fe60de3ca6af4a066",
+      "randomized": [
+        2866,
+        2868
+      ],
+      "full_analysis": [
+        2833,
+        2841
+      ],
+      "registry_completed": [
+        2824,
+        2832
+      ],
+      "exclusions": [
+        33,
+        27
+      ],
+      "outcome_index": 1
+    }
+  ]
+}
