@@ -1,0 +1,72 @@
+{
+  "scope": "Registry plans and outcomes, no study results, dates as estimated",
+  "source": "ClinicalTrials.gov native API archived snapshots, verified 18 December 2026",
+  "records": [
+    {
+      "name": "DESTINATION",
+      "nct": "NCT06615596",
+      "posted": "2026-06-04",
+      "n": 3160,
+      "primary": "2029-01-01",
+      "complete": "2029-12-31",
+      "sha": "d747afa8d096e72286b4dbac996fbc8eacd6b14eb49e7ad28185034cd61bfeb7",
+      "rows": [
+        [
+          "D1",
+          "Planned primary endpoint",
+          "Clinical thromboembolism or clinically significant bleeding, 24 months; the outcome description specifies post-ablation and counts events.",
+          "outcomesModule.primaryOutcomes[0]"
+        ],
+        [
+          "D2",
+          "Comparison and recurrence",
+          "Stop vs continue. A secondary outcome mentions resumption in the stop arm after recurrence; an automatic restart or censoring rule has not been established here.",
+          "armsInterventionsModule.armGroups; outcomesModule.secondaryOutcomes[3]"
+        ],
+        [
+          "D3",
+          "Development status",
+          "Recruiting in the checked version; estimated target 3,160 and primary completion 1 January 2029.",
+          "statusModule; designModule.enrollmentInfo; hasResults=false"
+        ]
+      ],
+      "note": "The three-month eligibility criterion and six-to-twelve-month recurrence-free description are not treated as the same clock. Do not relabel the endpoint as 24-month participant risk from randomization."
+    },
+    {
+      "name": "DIAMOND-AF",
+      "nct": "NCT06871228",
+      "posted": "2026-03-04",
+      "n": 4100,
+      "primary": "2029-12-31",
+      "complete": "2029-12-31",
+      "sha": "a0b407e5e0218ea5f88173fb2c0e91e796242b3beccfaeaf051c292179cf0a4d",
+      "rows": [
+        [
+          "A1",
+          "Planned 48-month effectiveness",
+          "Death from any cause, ischemic stroke or systemic embolism; noninferiority aim.",
+          "outcomesModule.primaryOutcomes[0]"
+        ],
+        [
+          "A2",
+          "Planned 48-month bleeding",
+          "Major or clinically relevant nonmajor bleeding; superiority aim.",
+          "outcomesModule.primaryOutcomes[1]"
+        ],
+        [
+          "A3",
+          "What happens at confirmed recurrence?",
+          "The description says follow-up ends and the participant is censored. Both groups receive intensive monitoring. The record includes AF and atrial flutter.",
+          "descriptionModule.detailedDescription; armsInterventionsModule.armGroups; eligibilityModule.eligibilityCriteria"
+        ],
+        [
+          "A4",
+          "Development status",
+          "Recruiting in the checked version; estimated target 4,100 and primary completion 31 December 2029.",
+          "statusModule; designModule.enrollmentInfo; hasResults=false"
+        ]
+      ],
+      "note": "Confirm the handling of recurrence and availability of AF-only results before pooling. The planned rule is not evidence of mandatory restart or observed follow-up."
+    }
+  ]
+}
