@@ -1,0 +1,47 @@
+{
+  "status": "working draft, no clinical recommendation or pooled estimate",
+  "claims": [
+    {
+      "id": "S1",
+      "statement": "140 PubMed and 75 ClinicalTrials.gov focused accessions; 200 not linked to prepared cards",
+      "source": "screening.html",
+      "status": "not screened or excluded"
+    },
+    {
+      "id": "O1",
+      "statement": "OCEAN clinical stroke/systemic embolism 5/641 vs 7/643; RR 0.72 (0.23\u20132.25)",
+      "source": "https://orbi.uliege.be/bitstream/2268/338069/1/_OCEAN%20NEJM%2008NOV2025.pdf#page=7",
+      "status": "secondary and provisional"
+    },
+    {
+      "id": "O2",
+      "statement": "OCEAN primary composite including covert MRI 5/641 vs 9/643; RR 0.56 (0.19\u20131.65)",
+      "source": "https://orbi.uliege.be/bitstream/2268/338069/1/_OCEAN%20NEJM%2008NOV2025.pdf#page=7",
+      "status": "same trial; distinct event definition"
+    },
+    {
+      "id": "D1",
+      "statement": "ODIn-AF 2/86 continuation versus 0/90 withdrawal among available 12-month MRI scans",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11269394.1/PMC11269394.1.pdf#page=9",
+      "status": "13/11 without scans; not assigning absent events"
+    },
+    {
+      "id": "D2",
+      "statement": "ODIn serious adverse event people 34/107 vs 18/93",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11269394.1/PMC11269394.1.pdf#page=11",
+      "status": "treatment received; not causal assignment effect"
+    },
+    {
+      "id": "B1",
+      "statement": "Cheng Figure 2 OCEAN input 5/641 vs 9/643 matches MRI-inclusive row, not clinical only",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13552201.1/PMC13552201.1.pdf#page=6",
+      "status": "published evidence-derived inference; no author intent or correction"
+    },
+    {
+      "id": "L1",
+      "statement": "Independent endpoint risk and certainty judgments remain open",
+      "source": "risk-of-bias.html",
+      "status": "unadjudicated"
+    }
+  ]
+}
