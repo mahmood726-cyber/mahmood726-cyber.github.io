@@ -1,0 +1,30 @@
+{
+  "status": "source discrepancy only; independent eligibility decisions are not changed",
+  "registry": {
+    "source": "https://clinicaltrials.gov/api/v2/studies/NCT04411836",
+    "last_update_posted": "2024-10-08",
+    "snapshot_sha256": "650bdc73112542ccb5aff5cfaeee11825191f8922b792a1e7c711b2861a9768e",
+    "paths": [
+      "/protocolSection/eligibilityModule/minimumAge",
+      "/protocolSection/eligibilityModule/eligibilityCriteria"
+    ],
+    "age": "18 Years"
+  },
+  "final_report": {
+    "doi": "10.1016/S1473-3099(25)00729-7",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13215974.1/PMC13215974.1.pdf#page=3",
+    "pdf_sha256": "d25f051d9db36fff690a163b49cdc02766d67083602cd293acea14b3e01bb616",
+    "locator": "Participants, PDF p.3",
+    "age": "18 years overall; 16 years in Indonesia",
+    "license": "CC BY 4.0; extracted and outlined age clause",
+    "image": "effort-participants-age.webp",
+    "clip": [
+      342,
+      324,
+      563,
+      347.4
+    ],
+    "image_sha256": "5ca1f5213cea29f983d17068a7d3c4b91d81039e8409609629dc3aff0824f568"
+  },
+  "observed_age_distribution": "Unknown from these two sources; no inference of enrollment aged 16\u201317"
+}
