@@ -1,0 +1,81 @@
+{
+  "status": "Provisional clinical outcome evidence; no pooled estimate or independent human approval",
+  "trial": "NCT04411836",
+  "doi": "10.1016/S1473-3099(25)00729-7",
+  "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13215974.1/PMC13215974.1.pdf",
+  "license": "CC BY 4.0; three crops marked",
+  "pdf_sha256": "5830ba1a027151f360e2e7ac9b9a715788c92a00051c55faa73cb6cd210ee221",
+  "pdf_page": 9,
+  "arm_order": [
+    "Higher-dose primaquine",
+    "Tafenoquine",
+    "Lower-dose primaquine"
+  ],
+  "treated_n": [
+    320,
+    320,
+    320
+  ],
+  "serious": {
+    "events": [
+      3,
+      0,
+      1
+    ],
+    "fatal": [
+      0,
+      0,
+      1
+    ],
+    "fatal_time": "month 4; Results, not part of day-42 claim",
+    "crop": "effort-safety-serious.webp",
+    "rect": [
+      266,
+      131,
+      557,
+      208
+    ]
+  },
+  "episodes": {
+    "events": [
+      56,
+      72,
+      38
+    ],
+    "cross_arm_total_episodes": 166,
+    "cross_arm_total_people": 109,
+    "window": "until day 42 (Table 3 label)",
+    "crop": "effort-safety-episodes.webp",
+    "rect": [
+      266,
+      209,
+      557,
+      221
+    ]
+  },
+  "symptoms": {
+    "people": [
+      183,
+      194,
+      187
+    ],
+    "assessed": [
+      242,
+      239,
+      249
+    ],
+    "percents": [
+      75.6,
+      81.2,
+      75.1
+    ],
+    "window": "reported at day-3 visit since enrolment",
+    "crop": "effort-safety-symptoms.webp",
+    "rect": [
+      266,
+      454,
+      557,
+      488
+    ]
+  }
+}
