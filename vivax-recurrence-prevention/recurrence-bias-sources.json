@@ -1,0 +1,99 @@
+{
+  "status": "Original screenshots visually checked; no human judgments",
+  "license": "CC BY 4.0; cropped with highlights",
+  "crops": [
+    {
+      "pmcid": "13215974",
+      "page": 5,
+      "pdf_sha256": "d25f051d9db36fff690a163b49cdc02766d67083602cd293acea14b3e01bb616",
+      "rect": [
+        120,
+        658,
+        550,
+        716
+      ],
+      "marks": [
+        [
+          197,
+          662,
+          288,
+          681
+        ],
+        [
+          324,
+          663,
+          415,
+          681
+        ],
+        [
+          452,
+          662,
+          548,
+          681
+        ],
+        [
+          127,
+          696,
+          226,
+          714
+        ],
+        [
+          257,
+          696,
+          356,
+          714
+        ],
+        [
+          381,
+          696,
+          478,
+          714
+        ]
+      ],
+      "asset": "effort-day15.webp",
+      "asset_sha256": "e7a7f23bf55a3bbd9cc3e16faec93688d06973c4791542fb6db7e36b0e2e71c9"
+    },
+    {
+      "pmcid": "13215974",
+      "page": 1,
+      "pdf_sha256": "d25f051d9db36fff690a163b49cdc02766d67083602cd293acea14b3e01bb616",
+      "rect": [
+        59,
+        394,
+        560,
+        428
+      ],
+      "marks": [
+        [
+          212,
+          401,
+          310,
+          413
+        ]
+      ],
+      "asset": "effort-open-label.webp",
+      "asset_sha256": "43d8118cd3bc4699490078ede5e6b07ad33c1ead143a83f23078db6e6356d32c"
+    },
+    {
+      "pmcid": "10533414",
+      "page": 1,
+      "pdf_sha256": "0ff6d9662829214d9ef9a344bc0dfc450689b2c67e542279db2512df02209839",
+      "rect": [
+        56,
+        331,
+        560,
+        348
+      ],
+      "marks": [
+        [
+          105,
+          335,
+          218,
+          347
+        ]
+      ],
+      "asset": "inspector-masking.webp",
+      "asset_sha256": "bf311a2392b1217930d5c6281f2567d7b2d90fa40ec70bd07c0d228c17fee08b"
+    }
+  ]
+}
