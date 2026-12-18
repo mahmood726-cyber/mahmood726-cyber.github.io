@@ -52,6 +52,12 @@
       "status": "treated groups and unequal windows; no pooling"
     },
     {
+      "id": "R6",
+      "claim": "PMDA grouped affected participants, finerenone vs placebo: FIDELIO 516 vs 255 any, 64 vs 25 permanent discontinuation, 44 vs 12 serious (N=2827 vs 2831); FIGARO 396 vs 193 any, 46 vs 13 permanent discontinuation, 25 vs 4 serious (N=3683 vs 3658).",
+      "source": "hyperkalaemia-coding-receipt.json",
+      "status": "overlapping grouped categories; separate treated safety populations; no pooling or human sign-off"
+    },
+    {
       "id": "L1",
       "claim": "Formal screening, independent verification, RoB 2 and GRADE not completed",
       "source": "risk-of-bias.html",
