@@ -1,0 +1,55 @@
+{
+  "status": "Provisional; no pooled component estimate or independent human verification.",
+  "endpoint": "Time to first heart-failure hospitalisation as a standalone component, not the first event of the composite or recurrent admission count.",
+  "trials": [
+    {
+      "trial": "FIDELIO-DKD",
+      "nct": "NCT02540993",
+      "full_analysis_n": [
+        2833,
+        2841
+      ],
+      "participants_with_event": [
+        139,
+        162
+      ],
+      "hr_ci95": [
+        0.857,
+        0.683,
+        1.076
+      ],
+      "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215341Orig1s000IntegratedR.pdf#page=51",
+      "original_pdf_sha256": "7653153a0a736f2dd272258cb24051ee6eca20dbc2425c8dff06387901dccbc8",
+      "locator": "Table 19, Individual components (all events)",
+      "image": "fin-hfh-f-source.webp",
+      "discrepancy": {
+        "printed_finerenone_percent": 1.9,
+        "recomputed_percent_to_one_decimal": 4.9,
+        "corroboration": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215341Orig1s000RiskR.pdf#page=10",
+        "not_confirmed_as_formally_corrected": true
+      }
+    },
+    {
+      "trial": "FIGARO-DKD",
+      "nct": "NCT02545049",
+      "full_analysis_n": [
+        3686,
+        3666
+      ],
+      "participants_with_event": [
+        117,
+        163
+      ],
+      "hr_ci95": [
+        0.71,
+        0.56,
+        0.9
+      ],
+      "source": "https://www.ema.europa.eu/en/documents/variation-report/kerendia-h-c-5200-ii-0001-g-epar-assessment-report-variation_en.pdf#page=74",
+      "original_pdf_sha256": "b14aff2f4617a9104d4cf2db7d28bdb2c0172fc0c6a320979ae5fdedbf098978",
+      "locator": "Assessment report EMA/41550/2023 Table 19, HF hospitalization and footnote",
+      "image": "fin-hfh-g-source.webp"
+    }
+  ],
+  "related_not_independent": "FIDELITY DOI 10.1093/eurheartj/ehab777 pools parent-trial participants; do not treat as a third study."
+}
