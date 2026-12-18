@@ -1657,9 +1657,9 @@
       "unit": "Published arm pair: 128 vs 151 people; KM 49.0% vs 58.4%",
       "source": "Stone Table 1",
       "url": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2300213",
-      "notes": "Cause-specific outcome; not all-cause mortality.",
+      "notes": "Published five-year cardiovascular death, kept as a source-specific observation only. Journal KM 49.0% vs 58.4%; registry reports 51.2% vs 42.8% freedom from CV death, equivalent to 48.8% vs 57.2% after complementing the rounded percentages. No harmonized estimate; keep out of pooled release pending reconciliation. Not all-cause mortality.",
       "source_mode": "linked original",
-      "status": "candidate",
+      "status": "hold",
       "img": null
     },
     {
