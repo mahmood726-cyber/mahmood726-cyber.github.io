@@ -6,8 +6,8 @@ const reg={COAPT:'NCT01626079','MITRA-FR':'NCT01920698','RESHAPE-HF2':'NCT024443
 const FDA='https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S028B.pdf', JACC='https://ddd.uab.cat/pub/artpub/2024/309360/309360.pdf#page=7';
 const outs={
 death:{label:'All-cause death · 24 months',ids:['MTE-004','MTE-005','MTE-034'],summary:'Three trial families. Random-effects HR 0.75 (95% CI 0.40–1.43). The interval spans important benefit and harm.',plot:'analysis.html#plot0'},
-first:{label:'First HF admission · 24 months',ids:['MTE-006','MTE-011','MTE-014'],summary:'Three trial families. Trial-level effects are retained because admission and censoring rules differ.',plot:'analysis.html#plot0'},
-composite:{label:'Death or first HF admission · 24 months',ids:['MTE-193','MTE-012','MTE-018'],summary:'Three trial families. Exploratory HR 0.72 (95% CI 0.34–1.50). Pooling is conditional on comparable estimands.',plot:'analysis.html#plot0'},
+first:{label:'First HF admission · 24 months',ids:['MTE-006','MTE-011','MTE-014'],summary:'Three trial families. Trial-level effects are retained because admission and censoring rules differ.',plot:'analysis.html#plot2'},
+composite:{label:'Death or first HF admission · 24 months',ids:['MTE-193','MTE-012','MTE-018'],summary:'Three trial families. Exploratory HR 0.72 (95% CI 0.34–1.50). Pooling is conditional on comparable estimands.',plot:'analysis.html#plot1'},
 recurrent:{label:'Recurrent HF admissions · 24 months',ids:['MTE-007','MTE-013','MTE-022'],summary:'Repeat events and patients admitted are different. Rate models and handling of death need comparison before pooling.',plot:'paper-studio.html#results'},
 kccq:{label:'KCCQ overall score · 12 months',ids:[null,null,'MTE-115'],summary:'Compare outcome definitions, available data, handling of death, and missingness rather than pooling available contrasts indiscriminately.',plot:'paper-studio.html#results'},
 stroke:{label:'Stroke · through 24 months',ids:['MTE-008','MTE-055','MTE-042'],summary:'Few events and differing ascertainment. Describe study-level counts; no claim of safety equivalence.',plot:'paper-studio.html#results'},
@@ -107,11 +107,15 @@ for(const o of Object.keys(outs))for(const m of ['rob','grade','robme']){
 function validDecision(x){
  if(!x||typeof x!=='object'||Array.isArray(x)||x.status!=='reviewer draft; not adjudicated'||typeof x.reason!=='string'||x.reason.length>1000||typeof x.recorded_at!=='string'||!Number.isFinite(Date.parse(x.recorded_at))||!['masked','suggestion-visible'].includes(x.mode))throw Error('Invalid decision details.');
  const q=[...dictionary.values()].find(d=>x.framework===d.framework&&x.outcome===d.z.label&&x.trial===(d.isR?d.t:null)&&x.domain===d.name);
- if(!q||!q.choices.includes(x.decision)||x.source!==q.url||x.extraction_id!==q.id)throw Error('Decision does not match this release or source.');
+ const oldAnchor=q&&(
+  (q.url==='extraction.html#rob2'&&x.source==='extraction.html#certainty')||
+  (['analysis.html#plot1','analysis.html#plot2'].includes(q.url)&&x.source==='analysis.html#plot0')
+ );
+ if(!q||!q.choices.includes(x.decision)||(!oldAnchor&&x.source!==q.url)||x.extraction_id!==q.id)throw Error('Decision does not match this release or source.');
  if((q.overallRow||x.mode==='masked'||x.decision!==q.hint)&&!x.reason.trim())throw Error('A required rationale is missing.');
  if(x.entry_method!==undefined&&!['manual','used-ai-suggestion'].includes(x.entry_method))throw Error('Invalid decision provenance.');
  if(x.entry_method==='used-ai-suggestion'&&(x.mode!=='suggestion-visible'||x.decision!==q.hint||q.isM||q.overallRow))throw Error('AI suggestion provenance does not match this decision.');
- return [q.k,{framework:q.framework,outcome:q.z.label,trial:q.isR?q.t:null,domain:q.name,decision:x.decision,reason:x.reason,source:q.url,extraction_id:q.id,mode:x.mode,recorded_at:x.recorded_at,status:'reviewer draft; not adjudicated',...(x.entry_method?{entry_method:x.entry_method}:{})}];
+ return [q.k,{framework:q.framework,outcome:q.z.label,trial:q.isR?q.t:null,domain:q.name,decision:x.decision,reason:x.reason,source:oldAnchor?x.source:q.url,extraction_id:q.id,mode:x.mode,recorded_at:x.recorded_at,status:'reviewer draft; not adjudicated',...(x.entry_method?{entry_method:x.entry_method}:{})}];
 }
 function validPending(k,x){
  const q=dictionary.get(k);
@@ -178,7 +182,7 @@ function render(){
   function show(){
    const edit=pending[k], saved=book[k];clear.hidden=!(edit||saved);
    if(edit)note.textContent='Unfinished edit. '+(saved?'Last valid judgement kept: '+saved.decision+'. ':'')+(edit.decision?'Add a reason to save.':'Choose a judgement to save, or explicitly clear this draft.');
-   else note.textContent=saved?'Draft saved'+(saved.mode==='suggestion-visible'?' · AI suggestions visible.': ' · independent view.'):'';
+   else note.textContent=saved?'Draft saved'+(saved.mode==='suggestion-visible'?' · AI suggestions visible.': ' · independent view.')+(saved.source!==url?' Source route updated; recheck the linked evidence.':''):'';
   }
   const persist=(method='manual')=>{
    const value=sel.value, text=why.value.trim(), prior=pending[k]??book[k];
