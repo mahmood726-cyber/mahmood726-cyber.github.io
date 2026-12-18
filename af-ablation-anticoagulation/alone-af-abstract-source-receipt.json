@@ -1,0 +1,45 @@
+{
+  "status": "indexed abstract-level preparation only; no independent human decision",
+  "pubmed": {
+    "pmid": "40886309",
+    "doi": "10.1001/jama.2025.14679",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40886309/#abstract",
+    "xml_sha256": "1f1debe25269966841ae8d4da34e193807249f971d5507331229f65e1b113ac3",
+    "outcome": "two-year first stroke, systemic embolism, or major bleeding",
+    "abstract_sections": [
+      "INTERVENTIONS",
+      "MAIN OUTCOMES AND MEASURES",
+      "RESULTS"
+    ],
+    "assigned": {
+      "discontinue": 417,
+      "continue": 423
+    },
+    "events": {
+      "discontinue": 1,
+      "continue": 8
+    },
+    "reported_percent": {
+      "discontinue": 0.3,
+      "continue": 2.2
+    },
+    "reported_difference_pp": -1.9,
+    "reported_ci95_pp": [
+      -3.5,
+      -0.3
+    ]
+  },
+  "registry": {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT04432220",
+    "last_update_posted": "2023-02-06",
+    "overall_status_as_recorded": "RECRUITING",
+    "planned_enrollment": {
+      "count": 840,
+      "type": "ESTIMATED"
+    },
+    "results_posted": false,
+    "primary_24m_locator": "/protocolSection/outcomesModule/primaryOutcomes/5/timeFrame",
+    "sha256": "7716e7cba70f56e485a85bd47dababb977453bccfa5bfcc2c8ce21de240c04bf"
+  },
+  "hold": "Primary underlying Table 2, exact censoring and clinical-only combined counts require authorized independent manual review. No JAMA full-text processing, no rehosting and no pooling."
+}
