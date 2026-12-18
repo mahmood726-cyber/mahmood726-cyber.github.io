@@ -1,0 +1,59 @@
+{
+  "status": "Coverage/estimand comparison only; no pooled estimate or human adjudication.",
+  "benchmark": {
+    "citation": "Rodrigo et al., Cochrane 2020",
+    "doi": "10.1002/14651858.CD010458.pub3",
+    "pmid": 32892362,
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8094590/",
+    "source_locator": "Included studies; Summary of findings 2; Analysis 2.1 and Figure 4",
+    "search_cutoff": "2020-06-03",
+    "background": "chloroquine in all three cohorts",
+    "active_comparison": {
+      "outcome": "recurrence by six months",
+      "effect_measure": "risk ratio",
+      "reported": [
+        1.04,
+        0.8,
+        1.34
+      ],
+      "confidence_level": 95,
+      "studies": 3,
+      "participants": 747,
+      "certainty_as_reported": "moderate; not transferred to this workspace",
+      "not_a_plot_input": true
+    }
+  },
+  "cohorts": [
+    {
+      "id": "DETECTIVE part 1",
+      "pmid": 24360369,
+      "nct": "NCT01376167",
+      "randomization": "separate phase 2b"
+    },
+    {
+      "id": "DETECTIVE part 2",
+      "pmid": 30650322,
+      "nct": "NCT01376167",
+      "randomization": "separate phase 3"
+    },
+    {
+      "id": "GATHER",
+      "pmid": 30650326,
+      "nct": "NCT02216123",
+      "randomization": "GATHER only; pooled comparison with DETECTIVE part 2 adds no cohort"
+    }
+  ],
+  "newer": {
+    "EFFORT": {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13215974.1/PMC13215974.1.pdf#page=7",
+      "locator": "Table 2 and multiplicity note; risk set from day 15",
+      "measure": "HR, active comparison, differing background by site"
+    },
+    "INSPECTOR": {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10533414.1/PMC10533414.1.pdf#page=6",
+      "locator": "Table 2 and Figure 2",
+      "measure": "Shared-background HRs and separate adjusted head-to-head OR after proportional hazards issue"
+    }
+  },
+  "next": "independently verify parent-trial comparator and denominators, with differing estimands retained; no superiority claim"
+}
