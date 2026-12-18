@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-18",
+  "focus": {
+    "pubmed": 244,
+    "registry": 72
+  },
+  "protected_registry": 97,
+  "metadata": {
+    "records_with_typed_nct": 75,
+    "distinct_typed_nct": 56,
+    "distinct_typed_nct_in_focus": 34,
+    "distinct_typed_nct_in_protected": 41,
+    "records_with_abstract_nct": 73,
+    "distinct_abstract_nct": 54,
+    "sha256_raw_pubmed_batches": {
+      "native-0.xml": "cd69f3b23f6e976a11eba4a9c3b18f19625f5ff016d3dcc6122e0e3c109caa7a",
+      "native-140.xml": "6217cc6a31db528500ae5613c8b57a1f9f5c4a87dab1135a2c86ccd7373a4788",
+      "native-210.xml": "e48d8e792e1575d3c360c9f3a7e8129590f2c38fba0d4171dfec75ea31d5398f",
+      "native-70.xml": "c9d31e4f811fc5399142278dd7f9f6f410ee4533702857fcf496b3fc410e5c68"
+    }
+  },
+  "roles": [
+    {
+      "family": "EFFORT",
+      "nct": "NCT04411836",
+      "reports": [
+        {
+          "pmid": "41690325",
+          "role": "Original randomized trial",
+          "link_type": "typed"
+        },
+        {
+          "pmid": "42204711",
+          "role": "Indonesia dissemination meeting",
+          "link_type": "title"
+        },
+        {
+          "pmid": "41484619",
+          "role": "Cambodia dissemination meeting",
+          "link_type": "title"
+        },
+        {
+          "pmid": "41219866",
+          "role": "Pakistan dissemination meeting",
+          "link_type": "title"
+        }
+      ],
+      "note": "Related meeting reports do not add participants or count as separate trials."
+    },
+    {
+      "family": "INSPECTOR",
+      "nct": "NCT02802501",
+      "reports": [
+        {
+          "pmid": "37236221",
+          "role": "Original randomized trial",
+          "link_type": "typed"
+        }
+      ],
+      "note": "The common background treatment in this trial differs from the background in DETECTIVE and GATHER."
+    },
+    {
+      "family": "IMPROV",
+      "nct": "NCT01814683",
+      "reports": [
+        {
+          "pmid": "31327563",
+          "role": "Original randomized trial",
+          "link_type": "typed"
+        },
+        {
+          "pmid": "26643116",
+          "role": "Trial protocol",
+          "link_type": "typed"
+        },
+        {
+          "pmid": "37667204",
+          "role": "Secondary symptom-reporting analysis",
+          "link_type": "typed"
+        },
+        {
+          "pmid": "37672548",
+          "role": "Parallel observational cohort",
+          "link_type": "typed"
+        }
+      ],
+      "note": "The protocol is not results. The parallel cohort is not another randomized arm."
+    },
+    {
+      "family": "DETECTIVE",
+      "nct": "NCT01376167",
+      "reports": [
+        {
+          "pmid": "24360369",
+          "role": "Part 1: phase 2b dose-selection trial",
+          "link_type": "typed"
+        },
+        {
+          "pmid": "30650322",
+          "role": "Part 2: confirmatory phase 3 trial",
+          "link_type": "typed"
+        }
+      ],
+      "note": "Distinct randomized cohorts share one registration. Verify each eligible contrast; do not merge the participants."
+    },
+    {
+      "family": "GATHER",
+      "nct": "NCT02216123",
+      "reports": [
+        {
+          "pmid": "30650326",
+          "role": "GATHER original trial and linked pooled analysis",
+          "link_type": "typed"
+        }
+      ],
+      "note": "The paper also pools GATHER with DETECTIVE Part 2. That pooled analysis is not another trial and cannot be combined with its own component cohorts."
+    }
+  ],
+  "unadjudicated_candidates": [
+    {
+      "trial": "CHILDPRIM",
+      "nct": "NCT05044637",
+      "pmid": "41430686",
+      "note": "Paediatric randomised comparison; check participant age and the review’s target strategies."
+    },
+    {
+      "trial": "Curavivax",
+      "nct": "NCT03208907",
+      "pmid": "42114535",
+      "note": "Blood-stage treatment and timing vary; check which contrast answers the review question."
+    },
+    {
+      "trial": "Nepal short-course trial",
+      "nct": "NCT04079621",
+      "pmid": "42033147",
+      "note": "Short and longer clinical strategies; read the assigned treatment groups and follow-up before deciding."
+    },
+    {
+      "trial": "Cambodia comparison",
+      "nct": "NCT04706130",
+      "pmid": "40112852",
+      "note": "The final paper and preprint share one registration. Verify version and cohort before counting it."
+    },
+    {
+      "trial": "ALTPRIM",
+      "nct": "NCT03529396",
+      "pmid": "39785834",
+      "note": "Separate G6PD-deficient population; check eligibility, subgroup applicability and comparator, without assuming a common effect."
+    }
+  ],
+  "limits": "No human screening performed; no eligibility conclusions, no new discovery records and no treatment recommendations in this report map."
+}
