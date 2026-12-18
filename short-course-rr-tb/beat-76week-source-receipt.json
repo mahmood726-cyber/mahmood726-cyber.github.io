@@ -1,0 +1,84 @@
+{
+  "status": "linked primary report only; no human extraction or pool",
+  "publication": {
+    "doi": "10.1056/NEJMoa2503687",
+    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2503687?query=TOC",
+    "pmid": 42341301,
+    "clock": "success at both treatment end and 76 weeks after randomization",
+    "randomized": [
+      203,
+      200
+    ],
+    "analysis": [
+      202,
+      200
+    ],
+    "success": [
+      174,
+      172
+    ],
+    "unsuccessful": [
+      28,
+      28
+    ],
+    "adjusted_rd_pp": -0.2,
+    "ci95_pp": [
+      -6.9,
+      6.5
+    ],
+    "contrast_direction": "Do not recode or pool; Figure 2 plots unsuccessful outcome counts and the unstratified sign matches trial minus control on failures. Caption describes between-group difference without stating order."
+  },
+  "crops": {
+    "table2": {
+      "original": "https://www.nejm.org/cms/10.1056/NEJMoa2503687/asset/25ae4170-f1ec-4aa8-92cb-8bc7186d84d5/assets/images/large/nejmoa2503687_t2.jpg",
+      "original_sha256": "bceaf3375c76fbd21e32c8058c59981af54ff66d4bcf378a52b857d474b6b55d",
+      "pixel_rects": [
+        [
+          1002,
+          148,
+          1135,
+          188
+        ],
+        [
+          1275,
+          148,
+          1413,
+          188
+        ],
+        [
+          993,
+          286,
+          1141,
+          330
+        ],
+        [
+          1269,
+          286,
+          1419,
+          330
+        ]
+      ],
+      "image": "beat-table2-factual.webp"
+    },
+    "figure2": {
+      "original": "https://www.nejm.org/cms/10.1056/NEJMoa2503687/asset/85e0ec72-e39e-4dd0-bb12-945e30af3eeb/assets/images/large/nejmoa2503687_f2.jpg",
+      "original_sha256": "f13ff4f509ba84c4e1abbb7cbb85b40f1d655c3a2863fd13d2c8df8617e69c55",
+      "pixel_rect": [
+        1149,
+        254,
+        1497,
+        309
+      ],
+      "image": "beat-figure2-adjusted.webp"
+    }
+  },
+  "registry": {
+    "source": "https://clinicaltrials.gov/api/v2/studies/NCT04062201",
+    "sha256": "c85fb616a365a38018dda1e650a86450a6e97b81016f3a8125239e9ed7869820",
+    "last_posted": "2024-08-28",
+    "reported_enrollment": 402,
+    "posted_results": false,
+    "clock_locator": "protocolSection.outcomesModule.primaryOutcomes[1].timeFrame",
+    "clock": "At the end of follow up at 76 weeks post treatment initiation"
+  }
+}
