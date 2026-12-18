@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-18",
+  "focused_pubmed": 140,
+  "focused_registry": 75,
+  "pre_citation_protected_pubmed": 2772,
+  "older_only_pubmed": 2632,
+  "later_citation_only_pubmed": 161,
+  "records": [
+    {
+      "pmid": "41866974",
+      "role": "REDUCIBLE original randomized finite-duration comparison",
+      "route": "older protected inventory only",
+      "nct": "NCT03573037",
+      "registry_route": "focused",
+      "nct_evidence": "PubMed abstract registration and ClinicalTrials.gov DataBank accession",
+      "timing": "One versus two months after ablation; both finite."
+    },
+    {
+      "pmid": "42204744",
+      "role": "REDUCIBLE editorial, not another randomized trial",
+      "route": "later citation-only",
+      "primary_pmid": "41866974"
+    },
+    {
+      "pmid": "40886311",
+      "role": "ALONE-AF commentary, not another randomized trial",
+      "route": "later citation-only",
+      "primary_pmid": "40886309"
+    }
+  ],
+  "limits": "No eligibility decisions, no new records added to focus, no human verification, not a sensitivity claim."
+}
