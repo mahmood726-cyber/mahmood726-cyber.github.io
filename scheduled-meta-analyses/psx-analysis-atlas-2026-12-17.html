@@ -7,17 +7,18 @@ const of=document.getElementById('off'),on=document.getElementById('on');functio
 (()=>{
 const panel=document.getElementById('atlas-proof'), content=document.getElementById('atlas-proof-content'), closeButton=panel.querySelector('.proof-close'), buttons=[...document.querySelectorAll('[data-proof]')], heat=document.querySelector('.heat');
 const scenarioButton=buttons.find(b=>b.dataset.proof==='af-1');
-let current, pinned=false, blocked;
+let current, pinned=false, blocked, suppressHover;
 function scenario(a,b){const rd=100*(a/101-(2+b)/99);return 'Assume '+a+' of 11 and '+b+' of 13 unseen MRI events. Off: '+a+'/101; on: '+(2+b)+'/99; difference '+(rd>0?'+':'')+rd.toFixed(2)+' pp. Calculated scenario, not observed data.';}
 function display(b,ab){
   if(current!==b||panel.hidden){content.replaceChildren(document.getElementById('card-'+b.dataset.proof).content.cloneNode(true));for(const t of buttons)t.setAttribute('aria-expanded',String(t===b));current=b;panel.hidden=false;}
   if(b===scenarioButton){let box=content.querySelector('.scenario-proof');if(!box){box=document.createElement('p');box.className='scenario-proof';content.prepend(box);}box.textContent=scenario(...(ab||[+of.value,+on.value]));}
 }
-function dismiss(restore=false){const before=current;panel.hidden=true;current=null;pinned=false;buttons.forEach(b=>b.setAttribute('aria-expanded','false'));if(restore&&before){blocked=before;before.focus();}}
-function toggle(b){if(pinned&&current===b){dismiss();return;}pinned=true;display(b);}
+function dismiss(restore=false){const before=current;suppressHover=before;panel.hidden=true;current=null;pinned=false;buttons.forEach(b=>b.setAttribute('aria-expanded','false'));if(restore&&before){blocked=before;before.focus();}}
+function toggle(b){if(pinned&&current===b){dismiss();return;}suppressHover=null;pinned=true;display(b);}
 buttons.forEach(b=>{
   const row=b.closest('[data-proof-row]')||b;
-  row.addEventListener('pointerenter',e=>{if(e.pointerType!=='touch'&&!pinned&&!panel.contains(document.activeElement))display(b);});
+  row.addEventListener('pointerenter',e=>{if(e.pointerType!=='touch'&&!panel.contains(document.activeElement)&&b!==suppressHover){if(current!==b)pinned=false;suppressHover=null;display(b);}});
+  row.addEventListener('pointerleave',e=>{if(suppressHover===b&&!row.contains(e.relatedTarget))suppressHover=null;});
   b.addEventListener('focus',()=>{if(blocked===b){blocked=null;return;}if(!pinned||current!==b){pinned=false;display(b);}});
   b.addEventListener('click',()=>toggle(b));
   b.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){e.preventDefault();pinned=true;display(b);closeButton.focus();}});
@@ -29,7 +30,8 @@ function tile(e){
  const t=e.target.closest('rect'), m=t&&t.querySelector('title')?.textContent.match(/^Off OAC (\d+) missing events; on OAC (\d+);/);
  return m&&[+m[1],+m[2]];
 }
-heat.addEventListener('pointerover',e=>{const ab=tile(e);if(ab&&!pinned&&e.pointerType!=='touch'&&!panel.contains(document.activeElement))display(scenarioButton,ab);});
+heat.addEventListener('pointerover',e=>{const ab=tile(e);if(ab&&e.pointerType!=='touch'&&!panel.contains(document.activeElement)&&scenarioButton!==suppressHover){if(current!==scenarioButton)pinned=false;suppressHover=null;display(scenarioButton,ab);}});
+heat.addEventListener('pointerleave',()=>{if(suppressHover===scenarioButton)suppressHover=null;});
 heat.addEventListener('click',e=>{const ab=tile(e);if(!ab)return;[of.value,on.value]=ab;render();pinned=true;display(scenarioButton,ab);});
 [of,on].forEach(slider=>{slider.addEventListener('focus',()=>{pinned=false;display(scenarioButton);});slider.addEventListener('input',()=>display(scenarioButton));});
 })();
