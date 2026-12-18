@@ -17,6 +17,12 @@
       "sha256": "6e256702376e9d6ca25bd735db09bc52a7f37f60457ed587924924175bf68a0c",
       "license": "CC BY 4.0",
       "role": "earlier Cambodia meeting report"
+    },
+    {
+      "source": "https://doi.org/10.1016/S1473-3099(25)00729-7",
+      "sha256": "5830ba1a027151f360e2e7ac9b9a715788c92a00051c55faa73cb6cd210ee221",
+      "license": "CC BY 4.0",
+      "role": "local publisher-layout PDF used to create the already-live overall Table 2 screenshot, PDF p.7; distinct byte rendition from the PMC archived PDF"
     }
   ],
   "limitations": [
@@ -24,5 +30,31 @@
     "No combined chloroquine subgroup",
     "Sample denominators remain unresolved",
     "No new clinical or human sign-off"
-  ]
+  ],
+  "asset_provenance": {
+    "/vivax-recurrence-prevention/effort-table2.png": {
+      "document_index": 3,
+      "pdf_page": 7
+    },
+    "effort-country-s13.webp": {
+      "document_index": 1,
+      "pdf_page": 55
+    },
+    "effort-counts-s17.webp": {
+      "document_index": 1,
+      "pdf_page": 59
+    },
+    "effort-counts-s19.webp": {
+      "document_index": 1,
+      "pdf_page": 62
+    },
+    "effort-cambodia-meeting.webp": {
+      "document_index": 2,
+      "pdf_page": 2
+    },
+    "effort-counts-final.webp": {
+      "document_index": 0,
+      "pdf_page": 8
+    }
+  }
 }
