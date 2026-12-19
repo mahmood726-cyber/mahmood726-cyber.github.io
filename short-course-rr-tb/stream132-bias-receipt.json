@@ -1,0 +1,31 @@
+{
+  "source": "https://discovery.ucl.ac.uk/id/eprint/10198450/1/STREAM2_long_term.pdf",
+  "license": "CC BY 4.0",
+  "pdf_sha256": "c7a221d57d7c65c20bd8e036c278d5927d6d1f05bd385f051056863e8c17965a",
+  "image": "stream132-bias-marked.webp",
+  "image_sha256": "240a8b2c0298eb73f1b54064257d1a47318f1cf98ba432f37be3be5cdaa20ec6",
+  "source_boxes_pdf_points": {
+    "W1": [
+      5,
+      260,
+      181,
+      481,
+      249
+    ],
+    "W2": [
+      3,
+      260,
+      203,
+      481,
+      237
+    ],
+    "W3": [
+      4,
+      342,
+      280,
+      563,
+      336
+    ]
+  },
+  "status": "Prepared source checks, not an assigned bias or certainty rating."
+}
