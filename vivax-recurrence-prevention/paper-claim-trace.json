@@ -20,6 +20,16 @@
       "status": "published values, no adjudication"
     },
     {
+      "id": "H1",
+      "statement": "EFFORT Table 3 serious adverse-event reports in printed order: 3, 0, 1. The fatal event in the third arm was assessed as unrelated to treatment.",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13215974.1/PMC13215974.1.pdf#page=9",
+      "source_location": "Table 3, All serious adverse events row and group headers; Results for attribution",
+      "crop": "effort-safety-serious.webp",
+      "extraction": "extraction.html#effort-safety",
+      "analysis": "analysis.html#effort-serious",
+      "status": "as treated; published counts, not rates, not day-42 all events; not pooled or independently verified"
+    },
+    {
       "id": "I1",
       "statement": "INSPECTOR primary HR .444 [.285,.693]; separate post-hoc active odds ratio 4.57 [1.75,11.97]",
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10533414.1/PMC10533414.1.pdf#page=6",
