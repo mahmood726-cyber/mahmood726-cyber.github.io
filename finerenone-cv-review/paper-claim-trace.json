@@ -58,6 +58,18 @@
       "status": "overlapping grouped categories; separate treated safety populations; no pooling or human sign-off"
     },
     {
+      "id": "R7",
+      "claim": "FIGARO-DKD on-treatment sensitivity: finerenone 358/3686 vs placebo 422/3666, reported HR 0.85 (95% CI 0.73–0.97); full analysis set, events through 30 days after last dose.",
+      "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa2110956",
+      "source_location": "Supplement Table S5, printed p. 54 / appendix PDF p. 55, header and primary cardiovascular outcome sensitivity result",
+      "crop": "figaro-s5-marked.webp",
+      "timing_source": "https://cdn.clinicaltrials.gov/large-docs/49/NCT02545049/SAP_001.pdf#page=33",
+      "timing_crop": "figaro-sap-window-number.webp",
+      "analysis": "analysis.html#figaro-window-plot",
+      "extraction": "extraction.html#figaro-s5-checks",
+      "status": "separate from primary benchmark, same participants, no pooling or human verification"
+    },
+    {
       "id": "L1",
       "claim": "Formal screening, independent verification, RoB 2 and GRADE not completed",
       "source": "risk-of-bias.html",
