@@ -5,7 +5,7 @@
     "Open gaps": 3,
     "Clinical outcomes": 28,
     "Admissions": 21,
-    "Harms": 21,
+    "Harms": 22,
     "Health status": 28,
     "Longer follow-up": 25,
     "Registry": 28,
@@ -3310,6 +3310,23 @@
       "estimate": "HR 0.59 [0.43–0.81]",
       "unit": "Intention-to-treat, 302 vs 312 randomized; death attributed to cardiovascular causes",
       "notes": "M-TEER plus GDMT vs GDMT alone. Preserves Stone Table 3 values separately from the FDA Table 8 safety cohort (MTE-154) and five-year follow-up."
+    },
+    {
+      "id": "MTE-195",
+      "group": "Harms",
+      "trial": "RESHAPE-HF2",
+      "title": "Device-specific periprocedural adverse events",
+      "time": "Periprocedural; exact interval not specified in the Safety paragraph",
+      "device": "4 people (1.6% as reported)",
+      "control": "No comparison result reported for this device-specific outcome",
+      "estimate": "—",
+      "unit": "People with a reported event; exact denominator not inferred",
+      "source": "Anker et al. NEJM 2024 · Results → Safety (PDF pp. 6–7); total also in PubMed abstract, Results (PMID 39216092)",
+      "url": "https://doi.org/10.1056/NEJMoa2314328",
+      "notes": "Two hematomas, one pericardial effusion and one right atrial perforation requiring thoracotomy were reported. Retain the reported percentage without inferring a denominator. This is not an all-arm bleeding or renal outcome, a fixed 30-day result, or a comparative effect. No pooling or independent human verification. An original image has not been cleared for this card.",
+      "source_mode": "linked original",
+      "status": "candidate",
+      "img": null
     }
   ]
 }
