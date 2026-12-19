@@ -62,6 +62,45 @@
     "native": "https://clinicaltrials.gov/api/v2/studies/NCT02168829",
     "native_last_post": "2025-10-06",
     "native_sha256": "7d623e0bdd5a8c4b2fd50a546df8d86a138789632258250e21a3249c493c68d0",
-    "native_design_path": "protocolSection.designModule.designInfo"
+    "native_design_path": "protocolSection.designModule.designInfo",
+    "m3": {
+      "card": "risk-of-bias.html#m3",
+      "doi": "10.1056/NEJMoa2509688",
+      "location": "Results, PDF page 5; secondary new cerebral infarcts under 15 mm",
+      "pdf_sha256": "eb3c5b79a06c16a3540eb461b77e44e2b8a40c8fcb9afef71ef96ea6c898aeb7",
+      "asset": "ocean-m3-numbers.webp",
+      "asset_git_blob": "8ef5e6be7fd7682841f464d7dd790f8c7d259776",
+      "asset_type": "Original numeric-only source crops; labels and connectors added",
+      "render_scale": 4,
+      "clipping_bbox_margin_pt": {
+        "x": 0.06,
+        "y": 0.2
+      },
+      "source_word_boxes_pt": [
+        {
+          "id": "M3a",
+          "arm": "rivaroxaban",
+          "number": 568,
+          "bbox": [
+            62,
+            389.83,
+            76.8147,
+            401.96
+          ]
+        },
+        {
+          "id": "M3b",
+          "arm": "aspirin",
+          "number": 590,
+          "bbox": [
+            118.8109,
+            401.83,
+            133.5716,
+            413.96
+          ]
+        }
+      ],
+      "applicability": "Not the MRI availability denominator for the primary qualifying covert-stroke component. Do not derive missing primary scans from these counts. No human judgment entered."
+    }
   }
 }
