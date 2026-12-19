@@ -57,7 +57,7 @@
       0.97
     ],
     "window": "randomization through 30 days after last dose",
-    "locator": "Pitt et al. Supplement Table S5, printed p.54; main article Results and SAP section 6.2.1.2",
+    "locator": "Pitt et al. Supplement Table S5, printed p. 54 / appendix PDF p. 55; main article Results and SAP section 6.2.1.2.",
     "report": "https://www.nejm.org/doi/full/10.1056/NEJMoa2110956",
     "sap": "https://cdn.clinicaltrials.gov/large-docs/49/NCT02545049/SAP_001.pdf#page=33",
     "sap_sha256": "68e32eb5ee07a032034d0028a8f54a328d87b2e5506c69fbbbc5fbf29ba286ba",
@@ -68,6 +68,47 @@
       374.5
     ],
     "image": "figaro-sap-window-number.webp",
-    "image_scope": "SAP factual follow-up window only; no public supplement image was retrieved. S5 counts are a numeric readout, not in this screenshot."
+    "image_scope": "Separate SAP crop supports the 30-day after last dose window only.",
+    "outcome_source_image": {
+      "asset": "figaro-s5-marked.webp",
+      "git_blob": "5c8db51bc83b83ed69c6228d72fe474c2f7137b1",
+      "publisher": "https://www.nejm.org/doi/full/10.1056/NEJMoa2110956",
+      "appendix_pdf_sha256": "d177ea1722fad7a299c942dd02757780a130b7dc571715a38cd184fdc7041b5e",
+      "pdf_page": 55,
+      "printed_page": 54,
+      "scope": "Actual numerical pixels only; annotation added. On-treatment sensitivity, not the primary analysis.",
+      "crop_pdf_pts": [
+        [
+          382.3,
+          216.6,
+          422.5,
+          230.9
+        ],
+        [
+          428.3,
+          123.5,
+          470.5,
+          138.4
+        ],
+        [
+          533.8,
+          216.6,
+          579.7,
+          230.9
+        ],
+        [
+          580.8,
+          123.5,
+          623,
+          138.4
+        ],
+        [
+          688.7,
+          216.6,
+          762.3,
+          230.9
+        ]
+      ]
+    }
   }
 }
