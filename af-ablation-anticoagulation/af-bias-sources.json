@@ -120,5 +120,38 @@
         "D5"
       ]
     }
+  },
+  "alone_protocol": {
+    "card": "risk-of-bias.html#alone-follow-up-bias",
+    "nct": "NCT04432220",
+    "pmid": "39247263",
+    "doi": "10.1016/j.heliyon.2024.e36506",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11379993.1/PMC11379993.1.pdf#page=3",
+    "source_locator": "PDF p. 3 §2.3, last paragraph on randomization and study procedures",
+    "license": "CC BY 4.0, cropped and marked",
+    "pdf_sha256": "8e7e62a562c72f2e21393ea8cb6577a911c8a7c95b67e5ccea91b9f6e4205857",
+    "crop": "alone-protocol-censoring.webp",
+    "crop_sha256": "d7f7ca7ad90c458ee3290099f6c6e6f25acff375a3cc6a529cae51fcbc6ab960",
+    "clip_pdf_pts": {
+      "A0": [
+        87.2,
+        219.6,
+        335.4,
+        229.5
+      ],
+      "A2": [
+        89.7,
+        230,
+        388.1,
+        240
+      ],
+      "A3": [
+        464.8,
+        219.6,
+        497.2,
+        229.5
+      ]
+    },
+    "status": "Planned procedure; not verification of actual restarting, censoring, or an assignment-effect estimand. No risk judgments; did not use JAMA full text."
   }
 }
