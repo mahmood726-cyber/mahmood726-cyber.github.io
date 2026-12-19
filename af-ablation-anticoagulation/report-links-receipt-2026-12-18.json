@@ -197,7 +197,21 @@
       "protocol_locator": "Protocol, Methods and trial registration",
       "protocol_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11379993/",
       "nct": "NCT04432220",
-      "protocol_search_status": "outside focused PubMed queue; present in earlier protected archive"
+      "protocol_search_status": "outside focused PubMed queue; present in earlier protected archive",
+      "related_report": {
+        "pmid": "42887624",
+        "doi": "10.1016/j.hrthm.2026.10.009",
+        "date": "2026-10-16",
+        "locator": "PubMed indexed abstract, Methods and Results",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/42887624/",
+        "role": "Exploratory post hoc ALONE-AF analysis by baseline stroke risk",
+        "search_status": "present in 140 frozen focused PMIDs",
+        "parent_link": "Abstract names ALONE-AF; parent randomized trial PMID 40886309 supplies registration, not a direct accession field from this related report.",
+        "independent_cohort": false,
+        "eligible_as_independent_effect": false,
+        "automated_jama_full_text_used": false,
+        "individual_record_card": false
+      }
     },
     {
       "label": "ODIn-AF",
