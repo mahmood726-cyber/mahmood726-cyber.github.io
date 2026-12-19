@@ -1,0 +1,105 @@
+{
+  "source": "https://clinicaltrials.gov/api/v2/studies/NCT01959425",
+  "source_sha256": "5f056b466c317b28ed4b526804e6256464ceea621bc5456b4b445d38fcab1324",
+  "last_update_posted": "2025-02-04",
+  "retrieved_utc_date": "2026-12-19",
+  "locator": "/resultsSection/participantFlowModule/periods/0",
+  "groups": [
+    {
+      "id": "FG000",
+      "title": "Off OAT Group (Test)",
+      "description": "Discontinuation of OAT Therapy"
+    },
+    {
+      "id": "FG001",
+      "title": "On OAT Group (Control)",
+      "description": "Continuation of OAT Therapy"
+    }
+  ],
+  "period": {
+    "title": "Overall Study",
+    "milestones": [
+      {
+        "type": "STARTED",
+        "achievements": [
+          {
+            "groupId": "FG000",
+            "numSubjects": "32"
+          },
+          {
+            "groupId": "FG001",
+            "numSubjects": "31"
+          }
+        ]
+      },
+      {
+        "type": "COMPLETED",
+        "achievements": [
+          {
+            "groupId": "FG000",
+            "numSubjects": "20"
+          },
+          {
+            "groupId": "FG001",
+            "numSubjects": "23"
+          }
+        ]
+      },
+      {
+        "type": "NOT COMPLETED",
+        "achievements": [
+          {
+            "groupId": "FG000",
+            "numSubjects": "12"
+          },
+          {
+            "groupId": "FG001",
+            "numSubjects": "8"
+          }
+        ]
+      }
+    ],
+    "dropWithdraws": [
+      {
+        "type": "Withdrawal by Subject",
+        "reasons": [
+          {
+            "groupId": "FG000",
+            "numSubjects": "5"
+          },
+          {
+            "groupId": "FG001",
+            "numSubjects": "4"
+          }
+        ]
+      },
+      {
+        "type": "Lost to Follow-up",
+        "reasons": [
+          {
+            "groupId": "FG000",
+            "numSubjects": "1"
+          },
+          {
+            "groupId": "FG001",
+            "numSubjects": "0"
+          }
+        ]
+      },
+      {
+        "type": "Discontinued Subjects",
+        "reasons": [
+          {
+            "groupId": "FG000",
+            "numSubjects": "6"
+          },
+          {
+            "groupId": "FG001",
+            "numSubjects": "4"
+          }
+        ]
+      }
+    ]
+  },
+  "status": "Registry flow categories, not adjudicated outcomes. Reason rows sum to recorded noncompletion, but do not establish outcome-specific capture or reasons within Discontinued Subjects."
+}
