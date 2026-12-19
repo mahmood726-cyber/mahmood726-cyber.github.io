@@ -1,0 +1,53 @@
+{
+  "source": "https://clinicaltrials.gov/api/v2/studies/NCT01959425",
+  "retrieved_utc_date": "2026-12-19",
+  "source_sha256": "5f056b466c317b28ed4b526804e6256464ceea621bc5456b4b445d38fcab1324",
+  "has_results": true,
+  "results_first_posted": "2020-12-17",
+  "last_update_posted": "2025-02-04",
+  "overall_status": "TERMINATED",
+  "enrolled": {
+    "count": 80,
+    "type": "ACTUAL"
+  },
+  "results_group_ids": [
+    "OG000",
+    "OG001"
+  ],
+  "group_order": [
+    "Off OAT Group (Test)",
+    "On OAT Group (Control)"
+  ],
+  "flow_group_ids": [
+    "FG000",
+    "FG001"
+  ],
+  "pre_assignment_summary": "This was a prospective, multicenter, randomized, controlled, two arm, 1:1 design. Enrolled subjects N=80 (subjects signed informed consent). 63 subjects underwent study procedures, 17 subjects were excluded prior to randomization. According to protocol, enrolled subjects = subjects who sign the study's informed consent form.",
+  "flow": {
+    "STARTED": [
+      32,
+      31
+    ],
+    "COMPLETED": [
+      20,
+      23
+    ],
+    "NOT COMPLETED": [
+      12,
+      8
+    ]
+  },
+  "outcome_index": 0,
+  "outcome_title": "Number of Participants With Occurrence of Any Major Thromboembolic Event",
+  "outcome_description": "Composite endpoint represented by the occurrence of any major thromboembolic event (stroke \\[i.e., ischemic, hemorrhagic or cryptogenic\\] that is an acute onset of a focal neurologic deficit of presumed vascular origin lasting for ≥24 hours or resulting in death) or major hemorrhagic complication (major bleeding) during the 12-month Evaluation Period.",
+  "outcome_time_frame": "12 months",
+  "outcome_denominators": [
+    32,
+    31
+  ],
+  "outcome_events": [
+    0,
+    0
+  ],
+  "preparer_status": "AI-prepared source check; no eligibility decision or pooled input."
+}
