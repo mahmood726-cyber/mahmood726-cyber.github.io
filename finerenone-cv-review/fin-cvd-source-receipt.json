@@ -1,0 +1,82 @@
+{
+  "outcome": "Cardiovascular death as individual component, not composite-first CV death",
+  "status": "Prepared, no independent verification or pooling",
+  "order": [
+    "finerenone",
+    "placebo"
+  ],
+  "trials": [
+    {
+      "name": "FIDELIO-DKD",
+      "loc": "FDA Integrated Review, Table 19, PDF p. 51",
+      "definition": "Lower individual-component row. Do not use the upper 98 versus 115 counts, which describe deaths that were the first composite event.",
+      "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215341Orig1s000IntegratedR.pdf#page=51",
+      "events": [
+        128,
+        150
+      ],
+      "n": [
+        2833,
+        2841
+      ],
+      "hr": "0.855",
+      "ci95": [
+        "0.675",
+        "1.083"
+      ],
+      "pdf_sha256": "7653153a0a736f2dd272258cb24051ee6eca20dbc2425c8dff06387901dccbc8",
+      "image": "fin-cvd-f-marked.webp",
+      "image_sha256": "3b2d7e129940da25da9915c7129d2ae69127401ca012ccece67fc62b2d0fcd73",
+      "source_pdf_points": {
+        "header": [
+          72,
+          430,
+          490,
+          466
+        ],
+        "row": [
+          72,
+          523,
+          490,
+          547
+        ]
+      }
+    },
+    {
+      "name": "FIGARO-DKD",
+      "loc": "EMA assessment, Table 19, PDF p. 74",
+      "definition": "Adjudicated cardiovascular-death component in the full analysis set.",
+      "source": "https://www.ema.europa.eu/en/documents/variation-report/kerendia-h-c-5200-ii-0001-g-epar-assessment-report-variation_en.pdf#page=74",
+      "events": [
+        194,
+        214
+      ],
+      "n": [
+        3686,
+        3666
+      ],
+      "hr": "0.90",
+      "ci95": [
+        "0.74",
+        "1.09"
+      ],
+      "pdf_sha256": "b14aff2f4617a9104d4cf2db7d28bdb2c0172fc0c6a320979ae5fdedbf098978",
+      "image": "fin-cvd-g-marked.webp",
+      "image_sha256": "6a2721736fc7f61d72b546ff6f7878d1fef436d5051fc2b4217e2b7fc7a135f3",
+      "source_pdf_points": {
+        "header": [
+          57,
+          101,
+          456,
+          141
+        ],
+        "row": [
+          57,
+          174,
+          456,
+          199
+        ]
+      }
+    }
+  ]
+}
