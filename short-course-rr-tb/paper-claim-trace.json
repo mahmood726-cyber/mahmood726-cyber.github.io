@@ -38,6 +38,16 @@
       "status": "as reported; direction not inferred from footnote; separate serious-event control count held; no pooling or human sign-off"
     },
     {
+      "id": "H4",
+      "statement": "BEAT-TB deaths during treatment or follow-up: 10/202 trial strategy vs 10/200 standard care; Table 3 printed risk difference 0.0 percentage points (95% CI −4.2 to +4.3).",
+      "source": "https://www.nejm.org/cms/10.1056/NEJMoa2503687/asset/9d0a6f1e-3987-482c-9faa-ef671c2bd60d/assets/images/large/nejmoa2503687_t3.jpg",
+      "source_location": "Table 3, Death at any time row, two group headers, and reported difference column",
+      "crop": "beat-mortality-marked.webp",
+      "extraction": "extraction.html#beat-mortality",
+      "analysis": "analysis.html#beat-mortality",
+      "status": "as reported; separate from grade ≥3; not exact week-76 timing, treatment attribution, equivalence or pooled result; independent human verification pending"
+    },
+    {
       "id": "L1",
       "statement": "Independent risk-of-bias and certainty judgments not complete",
       "source": "risk-of-bias.html",
