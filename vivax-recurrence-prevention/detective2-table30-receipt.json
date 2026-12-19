@@ -1,0 +1,81 @@
+{
+  "status": "Provisional fields; no independently adjudicated decision or new estimate.",
+  "nct": "NCT01376167",
+  "cohort": "DETECTIVE Part 2 (separate phase 3 cohort; not Part 1)",
+  "pmid": "30650322",
+  "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf#page=89",
+  "source_locator": "FDA NDA 210795 Table 30 PDF p. 89, printed p. 88; active-arm columns; Kaplan–Meier footnote a",
+  "pdf_sha256": "65ae8bfbaf7a889640835ac720e95d4cf5dbff99c9c61b53e5c53f57c2f368d9",
+  "image": "detective2-table30-marked.webp",
+  "image_sha256": "c318f9534a4a01b9033f527a7f8b4d556190eeef31244a186e29d27a1417576b",
+  "render_dpi": 108,
+  "source_crop_pixels": {
+    "D0": [
+      514,
+      350,
+      741,
+      386
+    ],
+    "D1": [
+      514,
+      426,
+      741,
+      444
+    ],
+    "D2": [
+      514,
+      445,
+      741,
+      463
+    ],
+    "D3": [
+      514,
+      594,
+      741,
+      632
+    ]
+  },
+  "arm_order": [
+    "tafenoquine plus chloroquine",
+    "primaquine plus chloroquine"
+  ],
+  "population_as_fda_labels": "micro-ITT",
+  "fields": {
+    "D0": {
+      "n": [
+        260,
+        129
+      ]
+    },
+    "D1": {
+      "recurrence_by_six_months": [
+        85,
+        36
+      ]
+    },
+    "D2": {
+      "classified_censored_prior_to_six_month_assessment": [
+        20,
+        10
+      ]
+    },
+    "D3": {
+      "recurrence_free_KM_percent": [
+        62.4,
+        69.6
+      ],
+      "ci95_percent": [
+        [
+          54.9,
+          69
+        ],
+        [
+          60.2,
+          77.1
+        ]
+      ]
+    }
+  },
+  "overlap": "Combined GATHER plus DETECTIVE Part 2 report is not a separate cohort.",
+  "not_a_direct_HR": true
+}
