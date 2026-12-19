@@ -1,0 +1,75 @@
+{
+  "source": "https://discovery.ucl.ac.uk/id/eprint/10198450/1/STREAM2_long_term.pdf#page=8",
+  "table": "Table 2, PDF p. 8, total modified intention-to-treat population; concurrent comparison only",
+  "license": "CC BY 4.0",
+  "pdf_sha256": "c7a221d57d7c65c20bd8e036c278d5927d6d1f05bd385f051056863e8c17965a",
+  "image": "stream132-marked.webp",
+  "image_sha256": "655dd1ae67450bf6aef7428a301a662f8ceeeed55bb59ecd482be10de793a6c4",
+  "source_boxes": {
+    "S-A": [
+      [
+        374,
+        199.4,
+        410.2,
+        210.6
+      ],
+      [
+        374,
+        230.5,
+        410.2,
+        249.2
+      ]
+    ],
+    "S-B": [
+      [
+        279,
+        199.4,
+        318.2,
+        210.6
+      ],
+      [
+        279,
+        230.5,
+        318.2,
+        249.2
+      ]
+    ],
+    "S-C": [
+      [
+        420,
+        230.5,
+        524.5,
+        240.3
+      ]
+    ]
+  },
+  "week": 132,
+  "follow_up_of": "PMID 36368336; ISRCTN18148631; NCT02409290 family",
+  "fields": {
+    "S-A": {
+      "n": 134,
+      "estimate_percent": 9.8,
+      "ci95_percent": [
+        4.6,
+        14.9
+      ]
+    },
+    "S-B": {
+      "n": 127,
+      "estimate_percent": 32.5,
+      "ci95_percent": [
+        23.7,
+        40.2
+      ]
+    },
+    "S-C": {
+      "direction": "control minus six-month",
+      "difference_pp": 22.8,
+      "ci95_pp": [
+        13.7,
+        32.2
+      ]
+    }
+  },
+  "status": "No independent human adjudication or pooled outcome; not crude event counts."
+}
