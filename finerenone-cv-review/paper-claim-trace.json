@@ -70,6 +70,35 @@
       "status": "separate from primary benchmark, same participants, no pooling or human verification"
     },
     {
+      "id": "R8",
+      "claim": "FIDELIO first heart-failure hospitalisation: 139/2833 vs 162/2841; reported HR 0.857 (95% CI 0.683–1.076). The Integrated Review prints 1.9%; count/denominator rounds to 4.9%, corroborated by the Risk Review. No formal correction established.",
+      "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215341Orig1s000IntegratedR.pdf#page=51",
+      "source_location": "Table 19, Individual components (all events)",
+      "crop": "fin-hfh-f-source.webp",
+      "corroboration": {
+        "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215341Orig1s000RiskR.pdf#page=10",
+        "location": "FDA Risk Review Table 5, PDF p. 10, first heart-failure hospitalisation, finerenone cell",
+        "crop": "fin-hfh-f-risk-percent.webp",
+        "pdf_sha256": "23c99b6664d977993f754f8b8dbd335c086dad5fe5925a34a95bba748d17e59a",
+        "crop_sha256": "62e2037dd44d343379c46ce46f47e3c4682fef9f108b517184af12f5bd56ea0d",
+        "clip_pdf_pts": [
+          312.1,
+          281.7,
+          353.6,
+          297.6
+        ]
+      },
+      "status": "separate endpoint; no pooling or independent human source verification"
+    },
+    {
+      "id": "R9",
+      "claim": "FIGARO first heart-failure hospitalisation: 117/3686 vs 163/3666; reported HR 0.71 (95% CI 0.56–0.90), full analysis set. FIDELITY overlaps.",
+      "source": "https://www.ema.europa.eu/en/documents/variation-report/kerendia-h-c-5200-ii-0001-g-epar-assessment-report-variation_en.pdf#page=74",
+      "source_location": "Assessment report EMA/41550/2023 Table 19, HF hospitalization and footnote",
+      "crop": "fin-hfh-g-source.webp",
+      "status": "separate endpoint; no pooling or independent human source verification"
+    },
+    {
       "id": "L1",
       "claim": "Formal screening, independent verification, RoB 2 and GRADE not completed",
       "source": "risk-of-bias.html",
