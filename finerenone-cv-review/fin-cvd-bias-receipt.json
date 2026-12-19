@@ -1,0 +1,64 @@
+{
+  "outcome": "cardiovascular death as an individual endpoint",
+  "status": "Prepared source evidence, no adjudicated risk or certainty judgment",
+  "entries": [
+    {
+      "id": "cv-fidelio-d5",
+      "name": "FIDELIO-DKD · D5: Which result was selected?",
+      "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215341Orig1s000IntegratedR.pdf#page=51",
+      "description": "The FDA states that individual components were not prospectively planned for multiplicity adjustment. That is not evidence that this component was post hoc or selectively reported. Match the standalone cardiovascular-death model, analysis window, censoring and report versions to a dated pre-unblinding analysis plan.",
+      "loc": "FDA Integrated Review, Table 19 footnote, PDF p. 51",
+      "alt": "FDA statistical reviewer note on no prospective multiplicity adjustment for components.",
+      "code": "CV-F5",
+      "page": 51,
+      "crop_points": [
+        66,
+        580,
+        546,
+        603
+      ],
+      "marked_points": [
+        70,
+        582,
+        542,
+        602
+      ],
+      "asset": "cv-f5-marked.webp",
+      "dimensions": [
+        885,
+        96
+      ],
+      "pdf_sha256": "7653153a0a736f2dd272258cb24051ee6eca20dbc2425c8dff06387901dccbc8",
+      "image_sha256": "104c8a2a171531e91e4a19016b91abc7d7f7de6bc7230c57fa00d24f354c039a"
+    },
+    {
+      "id": "cv-figaro-d4",
+      "name": "FIGARO-DKD · D4: How were deaths classified?",
+      "source": "https://www.ema.europa.eu/en/documents/variation-report/kerendia-h-c-5200-ii-0001-g-epar-assessment-report-variation_en.pdf#page=56",
+      "description": "The EMA describes an independent committee blinded to assignment that adjudicated potential cardiovascular endpoints and fatal events. This supports masked adjudication of cases received. It does not establish complete or equally sensitive case-finding. Check how deaths and uncertain causes were captured in each arm, including after treatment stopped.",
+      "loc": "EMA FIGARO assessment, Clinical Event Committee, PDF p. 56",
+      "alt": "EMA excerpt indicating the independent committee was blinded to drug assignment and adjudicated cardiovascular outcomes and fatal events.",
+      "code": "CV-G4",
+      "page": 56,
+      "crop_points": [
+        51,
+        489,
+        533,
+        519
+      ],
+      "marked_points": [
+        54,
+        491,
+        529,
+        518
+      ],
+      "asset": "cv-g4-marked.webp",
+      "dimensions": [
+        889,
+        109
+      ],
+      "pdf_sha256": "b14aff2f4617a9104d4cf2db7d28bdb2c0172fc0c6a320979ae5fdedbf098978",
+      "image_sha256": "8b5897fa56bbe1cdc75bb5a5caf46e79620c7623fb2b0abd73617aef974a4ec3"
+    }
+  ]
+}
