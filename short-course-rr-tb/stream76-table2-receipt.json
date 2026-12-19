@@ -1,0 +1,46 @@
+{
+  "source": "https://eprints.nirt.res.in/1943/1/202265.pdf#page=6",
+  "locator": "Goodall et al., Table 2 right comparison, PDF p. 6 (Lancet p. 1863)",
+  "doi": "10.1016/S0140-6736(22)02078-5",
+  "license": "CC BY 4.0",
+  "pdf_sha256": "241960ef690ec8cb09c919f7774c527ff2c1eeef3e5553d76a5def0ae524ca65",
+  "image": "stream76-table2-marked.webp",
+  "image_sha256": "3fa5a8fb802527f065855bbf729733c7cdafd3607b462c9d9f80f339860cf38a",
+  "crop_boxes": {
+    "row_labels": [
+      43,
+      167,
+      137,
+      199
+    ],
+    "concurrent_columns": [
+      338,
+      132,
+      470,
+      199
+    ]
+  },
+  "week": 76,
+  "outcome": "Favourable status, categorical fixed time, modified intention-to-treat",
+  "estimate": {
+    "six_month": [
+      122,
+      134
+    ],
+    "concurrent_control": [
+      87,
+      127
+    ],
+    "adjusted_difference_pp": 22.2,
+    "ci95_pp": [
+      13.1,
+      31.2
+    ],
+    "direction": "six-month minus concurrent control",
+    "adjustment": [
+      "randomisation protocol",
+      "HIV status"
+    ]
+  },
+  "status": "Prepared, not independently verified or pooled; same randomized cohort as the week-132 report."
+}
