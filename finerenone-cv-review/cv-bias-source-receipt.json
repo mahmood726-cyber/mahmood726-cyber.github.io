@@ -49,7 +49,67 @@
         33,
         27
       ],
-      "outcome_index": 1
+      "outcome_index": 1,
+      "domain5_testing_provenance": {
+        "card": "risk-of-bias.html#fidelio-d5",
+        "plan": {
+          "source": "https://cdn.clinicaltrials.gov/large-docs/93/NCT02540993/SAP_001.pdf#page=20",
+          "section": "4.7",
+          "document_date": "2020-02-14",
+          "pdf_page": 20,
+          "printed_page": 19,
+          "conditions": "Final analysis after continuation rather than stopping early for success; thresholds specified at assumed interim information fraction 2/3.",
+          "kidney_first": {
+            "kidney_alpha": "0.03282695",
+            "then_cv_alpha": "0.04967388"
+          },
+          "cv_first": {
+            "cv_alpha": "0.01576184",
+            "then_kidney_alpha": "0.04967388"
+          },
+          "crop_asset": "fid-sap-alpha.webp",
+          "crop_git_blob": "692bc209ab1e0c6e5e9d4adf33f4f68a23b10010",
+          "crop_description": "Four number-only source crops, in order, labels added; standalone original plan numbers, not observed P values.",
+          "render_scale": 3.7,
+          "source_word_boxes_pdf_pt": [
+            [
+              153.5998,
+              622.521,
+              213.6218,
+              635.7961
+            ],
+            [
+              106.0798,
+              636.321,
+              163.0368,
+              649.5961
+            ],
+            [
+              181.9074,
+              669.921,
+              241.9798,
+              683.1961
+            ],
+            [
+              156.3469,
+              683.721,
+              213.3618,
+              696.9962
+            ]
+          ]
+        },
+        "documented_application": {
+          "regulator": "Taiwan Food and Drug Administration",
+          "source": "https://www.fda.gov.tw/tc/includes/getfile.ashx?cid=41446&id=f637962576674226128#page=6",
+          "kidney_p": "0.0014",
+          "kidney_alpha": "0.03282695",
+          "cv_p": "0.0339",
+          "cv_alpha": "0.04967388",
+          "continuation_source": "https://www.pmda.go.jp/drugs/2022/P20220317001/630004000_30400AMX00176_G100_1.pdf#page=37",
+          "continuation_source_type": "Bayer clinical overview hosted by PMDA, not a regulator-authored assessment"
+        },
+        "hold": "No inferred realized exact interim information fraction, later secondary endpoint stopping point, locked pre-unblinding analysis version, or completed human RoB 2 judgment."
+      }
     }
   ]
 }
