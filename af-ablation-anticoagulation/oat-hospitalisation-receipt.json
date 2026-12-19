@@ -1,0 +1,67 @@
+{
+  "source": "https://clinicaltrials.gov/api/v2/studies/NCT01959425",
+  "source_sha256": "5f056b466c317b28ed4b526804e6256464ceea621bc5456b4b445d38fcab1324",
+  "retrieved_utc_date": "2026-12-19",
+  "last_update_posted": "2025-02-04",
+  "located_at": "/resultsSection/outcomeMeasuresModule/outcomeMeasures/2",
+  "record": {
+    "type": "SECONDARY",
+    "title": "Percentage of Participants Hospitalized With Any Thromboembolic or Major Hemorrhagic Event",
+    "description": "Hospitalization due to any thromboembolic or major hemorrhagic event during the 12-month Evaluation Period.",
+    "reportingStatus": "POSTED",
+    "paramType": "NUMBER",
+    "dispersionType": "95% Confidence Interval",
+    "unitOfMeasure": "Percentage of Participants",
+    "timeFrame": "12 months",
+    "groups": [
+      {
+        "id": "OG000",
+        "title": "Off OAT Group (Test)",
+        "description": "Discontinuation of OAT Therapy"
+      },
+      {
+        "id": "OG001",
+        "title": "On OAT Group (Control)",
+        "description": "Continuation of OAT Therapy"
+      }
+    ],
+    "denoms": [
+      {
+        "units": "Participants",
+        "counts": [
+          {
+            "groupId": "OG000",
+            "value": "32"
+          },
+          {
+            "groupId": "OG001",
+            "value": "31"
+          }
+        ]
+      }
+    ],
+    "classes": [
+      {
+        "categories": [
+          {
+            "measurements": [
+              {
+                "groupId": "OG000",
+                "value": "3.1",
+                "lowerLimit": "0.1",
+                "upperLimit": "16.2"
+              },
+              {
+                "groupId": "OG001",
+                "value": "0",
+                "lowerLimit": "0",
+                "upperLimit": "0"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "interpretation": "Reported percentages, not inferred admission counts. Event subtype and consistency with the primary endpoint are unresolved. Preserve source interval fields as posted without using them as proof of certainty. No eligibility or human decision."
+}
