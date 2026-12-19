@@ -95,5 +95,57 @@
       "asset": "inspector-masking.webp",
       "asset_sha256": "bf311a2392b1217930d5c6281f2567d7b2d90fa40ec70bd07c0d228c17fee08b"
     }
-  ]
+  ],
+  "labeled_endpoint_provenance": {
+    "inspector_i4": {
+      "card": "risk-of-bias.html#i4",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10533414.1/PMC10533414.1.pdf",
+      "license": "CC BY 4.0; original pixels cropped, labels and guides added",
+      "pdf_sha256": "0ff6d9662829214d9ef9a344bc0dfc450689b2c67e542279db2512df02209839",
+      "asset": "inspector-i4.webp",
+      "git_blob": "b41b1397578075ac4f9be7036c6ce7e2cd30c362",
+      "parts": [
+        {
+          "id": "I4a",
+          "pdf_page": 2,
+          "crop_pdf_points": [
+            344.3,
+            501,
+            560.8,
+            512.1
+          ],
+          "render_scale": 2,
+          "supports": "Reported trial design masking, not role-specific verification."
+        },
+        {
+          "id": "I4b",
+          "pdf_page": 3,
+          "crop_pdf_points": [
+            315.7,
+            622,
+            433.75,
+            633.05
+          ],
+          "render_scale": 3.55,
+          "listed_follow_up_days": [
+            21,
+            28,
+            60,
+            90,
+            120,
+            150,
+            180
+          ],
+          "supports": "Listed clinical visit days, not arm-level visit attendance."
+        }
+      ],
+      "hold": "Check actual assessor masking, ascertainment and follow-up completeness by arm before rating."
+    },
+    "gather_d5": {
+      "card": "risk-of-bias.html#gather-d5",
+      "receipt": "gather-six-month-source-receipt.json",
+      "provenance": "Reuses an annotated numeric result crop from the original FDA review; this is a separate evidence type from the licensed INSPECTOR journal crops.",
+      "hold": "The FDA table supports what was reported. A dated analysis plan, version history, censoring/missingness and pre-unblinding decision history remain unverified."
+    }
+  }
 }
