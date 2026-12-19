@@ -1,0 +1,50 @@
+{
+  "source": "https://www.ema.europa.eu/en/documents/variation-report/kerendia-h-c-5200-ii-0001-g-epar-assessment-report-variation_en.pdf#page=138",
+  "locator": "EMA/41550/2023 Table 50 PDF p. 138, PT Acute kidney injury, safety analysis populations",
+  "pdf_sha256": "b14aff2f4617a9104d4cf2db7d28bdb2c0172fc0c6a320979ae5fdedbf098978",
+  "image": "fin-aki-table50-marked.webp",
+  "image_sha256": "696c352280ac4d8e44f381edaa1b6794070fc7185dcd7a5b1f01d8db4ff9e552",
+  "crop_header": [
+    198,
+    121,
+    446,
+    171
+  ],
+  "crop_row": [
+    72,
+    346,
+    446,
+    358
+  ],
+  "source_render_size": [
+    708,
+    1000
+  ],
+  "arm_order": [
+    "finerenone",
+    "placebo"
+  ],
+  "figaro": {
+    "people": [
+      91,
+      98
+    ],
+    "n": [
+      3683,
+      3658
+    ]
+  },
+  "fidelio": {
+    "people": [
+      129,
+      136
+    ],
+    "n": [
+      2827,
+      2831
+    ]
+  },
+  "fidelio_separate_source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215341Orig1s000IntegratedR.pdf#page=68",
+  "fidelio_pdf_sha256": "7653153a0a736f2dd272258cb24051ee6eca20dbc2425c8dff06387901dccbc8",
+  "status": "Candidate, preferred-term treatment-emergent reports, no harmonized exposure clock or independent adjudication."
+}
