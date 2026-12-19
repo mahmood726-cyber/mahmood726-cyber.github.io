@@ -20,6 +20,16 @@
       "status": "same trial; distinct event definition"
     },
     {
+      "id": "O3",
+      "statement": "OCEAN primary fatal or major bleeding over three years: 10/641 assigned rivaroxaban vs 4/643 assigned active aspirin; reported HR 2.51 (nominal 95% CI 0.79–7.95).",
+      "source": "https://orbi.uliege.be/bitstream/2268/338069/1/_OCEAN%20NEJM%2008NOV2025.pdf#page=8",
+      "source_location": "Table 3 PDF p. 8, primary composite safety outcome row, randomized arm headers and confidence-interval note",
+      "crop": "ocean-primary-bleed-itt.webp",
+      "extraction": "extraction.html#ocean-primary-bleeding",
+      "analysis": "analysis.html#ocean-bleeding",
+      "status": "same parent trial; separate safety endpoint; no pooling or independent human verification"
+    },
+    {
       "id": "D1",
       "statement": "ODIn-AF 2/86 continuation versus 0/90 withdrawal among available 12-month MRI scans",
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11269394.1/PMC11269394.1.pdf#page=9",
