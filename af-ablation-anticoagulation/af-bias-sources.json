@@ -101,6 +101,24 @@
         }
       ],
       "applicability": "Not the MRI availability denominator for the primary qualifying covert-stroke component. Do not derive missing primary scans from these counts. No human judgment entered."
+    },
+    "bleeding": {
+      "card": "risk-of-bias.html#ocean-bleeding-bias",
+      "source": "https://orbi.uliege.be/bitstream/2268/338069/1/_OCEAN%20NEJM%2008NOV2025.pdf#page=8",
+      "location": "Table 3 PDF p. 8, primary composite safety outcome row, randomized arm headers and confidence-interval note",
+      "asset": "ocean-primary-bleed-itt.webp",
+      "linkedFields": [
+        "OX-A",
+        "OX-B",
+        "OX-C"
+      ],
+      "coverage": "Marked reported result only. No independently checked endpoint-specific retention, ascertainment or dated analysis plan. No risk-of-bias or certainty judgment assigned.",
+      "domainsHeld": [
+        "D2",
+        "D3",
+        "D4",
+        "D5"
+      ]
     }
   }
 }
