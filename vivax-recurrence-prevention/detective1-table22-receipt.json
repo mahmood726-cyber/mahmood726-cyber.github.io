@@ -1,0 +1,53 @@
+{
+  "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf#page=79",
+  "locator": "NDA 210795 Table 22 continuation, PDF p. 79 (printed p. 78)",
+  "pdf_sha256": "65ae8bfbaf7a889640835ac720e95d4cf5dbff99c9c61b53e5c53f57c2f368d9",
+  "image": "detective1-table22-marked.webp",
+  "image_sha256": "7feff6e12ef9b49b2b22d033f79d9bca2f3dfef258f41e6788ae06c5129565ad",
+  "source_render_dimensions": [
+    928,
+    1200
+  ],
+  "source_crop_rectangles": {
+    "label": [
+      102,
+      164,
+      306,
+      205
+    ],
+    "P1-A": [
+      573,
+      148,
+      662,
+      205
+    ],
+    "P1-B": [
+      744,
+      141,
+      826,
+      205
+    ]
+  },
+  "cohort": "DETECTIVE Part 1, TAF112582 Part 1; PMID 24360369; shares NCT01376167 with distinct Part 2",
+  "population": "Intention-to-treat analysis groups",
+  "measure": "Kaplan\u2013Meier probability of remaining recurrence-free at six months",
+  "fields": {
+    "P1-A": {
+      "n": 57,
+      "estimate_percent": 89.2,
+      "ci95_percent": [
+        77,
+        95
+      ]
+    },
+    "P1-B": {
+      "n": 50,
+      "estimate_percent": 77.3,
+      "ci95_percent": [
+        63,
+        87
+      ]
+    }
+  },
+  "status": "Candidate source extraction, no independent human verification or direct treatment contrast."
+}
