@@ -16,6 +16,43 @@
       "status": "paper Table 2; independent verification pending"
     },
     {
+      "id": "E1-DEF",
+      "paper": "paper-studio.html#practecal-week72-composite",
+      "statement": "At 72 weeks after randomization, the trial's unfavourable composite comprised treatment failure, death, treatment discontinuation, disease recurrence or loss to follow-up. This is not the same as a non-assessable outcome in Table 2.",
+      "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=1",
+      "source_location": "Final report Summary/Methods, PDF p. 1; loss-to-follow-up rationale in Discussion, PDF p. 11",
+      "pdf_sha256": "dbc0888b5e75ff985435fb2599ab771654a345d0193941d90d3e75a2542e597a",
+      "source_labels": [
+        "A · treatment failure",
+        "B · death",
+        "C · treatment discontinuation",
+        "D · disease recurrence",
+        "E · loss to follow-up"
+      ],
+      "source_crop_points": [
+        [
+          125,
+          415,
+          220,
+          424
+        ],
+        [
+          220,
+          415,
+          399,
+          424
+        ],
+        [
+          410,
+          415,
+          475,
+          424
+        ]
+      ],
+      "source_crop_coordinate_system": "PDF points, upper left; render scale 2",
+      "status": "Trial definition only. No change to clinical estimates or human verification."
+    },
+    {
       "id": "E2",
       "paper": "paper-studio.html#analysis-population-e2a",
       "statement": "Six standard-care participants switched to BPaLM after enrolment stopped and were excluded from the primary mITT analysis.",
