@@ -69,6 +69,20 @@
       "statement": "Independent endpoint risk and certainty judgments remain open",
       "source": "risk-of-bias.html",
       "status": "unadjudicated"
+    },
+    {
+      "id": "B2",
+      "statement": "Karthikeyan included ODIn-AF, ALONE-AF and OCEAN; OCEAN changes to aspirin, and the indexed abstract does not establish the per-arm CRNM inputs or harmonized definition. The efficacy outcome includes cerebral emboli, not only clinical stroke or systemic embolism.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42717288/#abstract",
+      "paper": "paper-studio.html#published-comparison-scope",
+      "status": "Context only. Reuses parent trials, no pooled result imported; linked indexed abstract."
+    },
+    {
+      "id": "B3",
+      "statement": "Gorog and colleagues' net clinical benefit meta-analysis explicitly includes RCTs and observational cohorts, so its headline sample is not a randomized count.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42971252/#abstract",
+      "paper": "paper-studio.html#published-comparison-scope",
+      "status": "Context only. The indexed abstract does not establish a matched no-replacement RCT effect; original not rehosted."
     }
   ]
 }
