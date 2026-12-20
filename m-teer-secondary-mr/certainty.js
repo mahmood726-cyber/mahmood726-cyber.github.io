@@ -70,17 +70,18 @@ function gradeEvidence(o,i){
  ][i];
 }
 const mode=()=>root.querySelector('input[name=certmode]:checked').value;
-const pendingKey=key+':pending';
+const pendingKey=key+':pending', exposureKey=key+':suggestions-shown';
+const exposureVersion='rendered-card-v1', shown=new Set();
 let pending={}, undo=null;
 try{const p=JSON.parse(localStorage.getItem(pendingKey)||'{}');if(p&&typeof p==='object'&&!Array.isArray(p))pending=p;}catch{blocked=true}
 if(!book||typeof book!=='object'||Array.isArray(book))book={};
 const panel=document.createElement('div');panel.className='psx-box';
-panel.innerHTML='<p><strong>Protect your draft:</strong> Export before switching devices. Restore a portable backup here. Existing decisions will not be overwritten.</p><label>Restore from JSON <input type="file" accept=".json,application/json"></label> <button type="button" class="certRestore" disabled>Restore previewed decisions</button> <button type="button" class="certUndo" hidden>Undo last clear</button><p class="certRestoreStatus" role="status"></p>';
+panel.innerHTML='<p><strong>Protect your draft:</strong> Use one active review tab and export before switching devices. Restore a portable backup here. Existing decisions will not be overwritten. Hiding suggestions again does not erase recorded exposure. This worksheet records what it showed, not whether a review was independent; older hidden-mode drafts have unknown prior exposure.</p><label>Restore from JSON <input type="file" accept=".json,application/json"></label> <button type="button" class="certRestore" disabled>Restore previewed decisions</button> <button type="button" class="certUndo" hidden>Undo last clear</button><p class="certRestoreStatus" role="status"></p>';
 el('certExport').after(panel);
 const input=panel.querySelector('input'), restore=panel.querySelector('.certRestore'), undoBtn=panel.querySelector('.certUndo'), restoreNote=panel.querySelector('.certRestoreStatus');
 let importPlan=null, importEpoch=0;
 function flush(){
- try{localStorage.setItem(key,JSON.stringify(book));localStorage.setItem(pendingKey,JSON.stringify(pending));blocked=false}catch{blocked=true}
+ try{const stored=readShown();for(const k of stored)shown.add(k);localStorage.setItem(exposureKey,JSON.stringify([...shown].sort()));localStorage.setItem(key,JSON.stringify(book));localStorage.setItem(pendingKey,JSON.stringify(pending));blocked=false}catch{blocked=true}
  report();
 }
 function report(){
@@ -104,6 +105,18 @@ for(const o of Object.keys(outs))for(const m of ['rob','grade','robme']){
   const r=spec(m,o,t,i);dictionary.set(r.k,r);
  }
 }
+function parseShown(v){
+ if(!Array.isArray(v)||v.length>dictionary.size||v.some(k=>typeof k!=='string'||!dictionary.has(k))||new Set(v).size!==v.length)throw Error('Invalid recorded suggestion exposure.');
+ return v;
+}
+function readShown(){return parseShown(JSON.parse(localStorage.getItem(exposureKey)||'[]'));}
+function mergeShown(){try{for(const k of readShown())shown.add(k);}catch{blocked=true}}
+function recordedMode(k){
+ mergeShown();
+ return shown.has(k)||book[k]?.mode==='suggestion-visible'||pending[k]?.mode==='suggestion-visible'||!mask.checked?'suggestion-visible':'masked';
+}
+mergeShown();
+for(const k of dictionary.keys())if(book[k]?.mode==='suggestion-visible'||pending[k]?.mode==='suggestion-visible')shown.add(k);
 function validDecision(x){
  if(!x||typeof x!=='object'||Array.isArray(x)||x.status!=='reviewer draft; not adjudicated'||typeof x.reason!=='string'||x.reason.length>1000||typeof x.recorded_at!=='string'||!Number.isFinite(Date.parse(x.recorded_at))||!['masked','suggestion-visible'].includes(x.mode))throw Error('Invalid decision details.');
  const q=[...dictionary.values()].find(d=>x.framework===d.framework&&x.outcome===d.z.label&&x.trial===(d.isR?d.t:null)&&x.domain===d.name);
@@ -113,14 +126,16 @@ function validDecision(x){
  );
  if(!q||!q.choices.includes(x.decision)||(!oldAnchor&&x.source!==q.url)||x.extraction_id!==q.id)throw Error('Decision does not match this release or source.');
  if((q.overallRow||x.mode==='masked'||x.decision!==q.hint)&&!x.reason.trim())throw Error('A required rationale is missing.');
+ if(x.exposure_tracking!==undefined&&x.exposure_tracking!==exposureVersion)throw Error('Invalid suggestion exposure provenance.');
  if(x.entry_method!==undefined&&!['manual','used-ai-suggestion'].includes(x.entry_method))throw Error('Invalid decision provenance.');
  if(x.entry_method==='used-ai-suggestion'&&(x.mode!=='suggestion-visible'||x.decision!==q.hint||q.isM||q.overallRow))throw Error('AI suggestion provenance does not match this decision.');
- return [q.k,{framework:q.framework,outcome:q.z.label,trial:q.isR?q.t:null,domain:q.name,decision:x.decision,reason:x.reason,source:oldAnchor?x.source:q.url,extraction_id:q.id,mode:x.mode,recorded_at:x.recorded_at,status:'reviewer draft; not adjudicated',...(x.entry_method?{entry_method:x.entry_method}:{})}];
+ return [q.k,{framework:q.framework,outcome:q.z.label,trial:q.isR?q.t:null,domain:q.name,decision:x.decision,reason:x.reason,source:oldAnchor?x.source:q.url,extraction_id:q.id,mode:x.mode,recorded_at:x.recorded_at,status:'reviewer draft; not adjudicated',...(x.entry_method?{entry_method:x.entry_method}:{}),...(x.exposure_tracking?{exposure_tracking:x.exposure_tracking}:{})}];
 }
 function validPending(k,x){
  const q=dictionary.get(k);
  if(!q||!x||typeof x!=='object'||Array.isArray(x)||typeof x.decision!=='string'||(x.decision&&!q.choices.includes(x.decision))||typeof x.reason!=='string'||x.reason.length>1000||!['masked','suggestion-visible'].includes(x.mode))throw Error('Unfinished edit does not match this release.');
- return {decision:x.decision,reason:x.reason,mode:x.mode};
+ if(x.exposure_tracking!==undefined&&x.exposure_tracking!==exposureVersion)throw Error('Unfinished edit has invalid exposure provenance.');
+ return {decision:x.decision,reason:x.reason,mode:x.mode,...(x.exposure_tracking?{exposure_tracking:x.exposure_tracking}:{})};
 }
 input.addEventListener('change',async()=>{
  const ordinal=++importEpoch;importPlan=null;restore.disabled=true;restoreNote.textContent='';
@@ -138,9 +153,12 @@ input.addEventListener('change',async()=>{
   const occupied=k=>Boolean(book[k]||pending[k]);
   const add=[...decoded].filter(([k])=>!occupied(k)), edit=[...edits].filter(([k])=>!occupied(k));
   const skipped=new Set([...decoded.keys(),...edits.keys()].filter(occupied)).size;
-  importPlan={add,edit};
-  restore.disabled=!add.length&&!edit.length;
-  restoreNote.textContent='Preview: '+add.length+' saved decisions and '+edit.length+' unfinished edits can be restored. '+skipped+' existing entries will be kept unchanged.';
+  const importedShown=new Set(data.suggestions_shown===undefined?[]:parseShown(data.suggestions_shown));
+  for(const [k,v] of [...decoded,...edits])if(v.mode==='suggestion-visible')importedShown.add(k);
+  const exposure=[...importedShown].filter(k=>!shown.has(k));
+  importPlan={add,edit,exposure};
+  restore.disabled=!add.length&&!edit.length&&!exposure.length;
+  restoreNote.textContent='Preview: '+add.length+' saved decisions and '+edit.length+' unfinished edits can be restored. '+skipped+' existing entries will be kept unchanged.'+(exposure.length?' Recorded suggestion exposure is available for '+exposure.length+' additional card(s).':'');
  }catch(e){if(ordinal===importEpoch)restoreNote.textContent='Nothing imported. '+(e instanceof SyntaxError?'The file is not valid JSON.':e.message)}
 });
 restore.addEventListener('click',()=>{
@@ -148,8 +166,10 @@ restore.addEventListener('click',()=>{
  const occupied=new Set([...Object.keys(book),...Object.keys(pending)]);let n=0,p=0;
  for(const [k,v] of importPlan.add)if(!occupied.has(k)){book[k]=v;n++}
  for(const [k,v] of importPlan.edit)if(!occupied.has(k)){pending[k]=v;p++}
+ for(const k of importPlan.exposure)shown.add(k);
+ const addedExposure=importPlan.exposure.length;
  importPlan=null;restore.disabled=true;input.value='';flush();render();
- restoreNote.textContent='Restored '+n+' saved decisions and '+p+' unfinished edits. No existing entry was overwritten.';
+ restoreNote.textContent='Restored '+n+' saved decisions and '+p+' unfinished edits. No existing entry was overwritten.'+(addedExposure?' Restored recorded suggestion exposure for '+addedExposure+' additional card(s).':'');
 });
 undoBtn.addEventListener('click',()=>{
  if(!undo)return;
@@ -171,28 +191,34 @@ function render(){
  el('certTrialWrap').hidden=!isR;
  el('certSummary').textContent=isM?(isPooled(o)?'ROB-ME: review missing evidence for this quantitative synthesis. '+z.summary:'ROB-ME is not implemented for this trial-only outcome in this workspace.'):((isR?t+' · effect of assignment. ':'Across the eligible randomized evidence. ')+z.summary);
  el('certRows').replaceChildren();
+ mergeShown();
+ let exposureChanged=false;
  if(isM&&!isPooled(o)){report();return;}
  (isR?rn:isM?meDomains:gn).forEach((name,i)=>{
   const q=dictionary.get([m,o,isR?t:'all',i].join('|')), {k,code,hint,reason,url,lab,id,choices,overallRow}=q;
   const previous=book[k], draft=pending[k];
+  if(!mask.checked&&!shown.has(k)){shown.add(k);exposureChanged=true;}
+  const proof=isR&&t==='COAPT'&&i===0?"<figure style=\"margin:.6rem 0\"><figcaption><strong>R1a · Marked original FDA screenshot, page 6</strong></figcaption><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"311\" height=\"66\" style=\"display:block;max-width:100%;height:auto\" viewBox=\"0 0 311 66\" role=\"img\" aria-label=\"Prospective randomized one to one. Marked original FDA crop, page 6.\"><text x=\"4\" y=\"13\" fill=\"#245169\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"700\">R1a · 1:1 randomization</text><image href=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAbEAAAAnCAIAAAAO+uEMAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAUUUlEQVR4nO1da1hVRRc+loqZlzSLvKGIFUphRt7SQAUzlepJs1JL08pL3gjxgmmPSqFYWiqEPVlkloX3SjGNx9SSFC0kFLFAw6xUvIdapJ7v/c76XMw3+3LO3ufgAdvvL87M2rPXzKx5Z625bGx2CxYsWLBwBTZvK2DBggUL5QgWJ1qwYMFCKSxOtGDBgoVSWJxowYIFC6WwONGCBQsWSmFxogULFiyUwuJECxYsWCiFxYleQ3Z2dkxMzMqVK72tyDWLo0ePJicn79+/39uKaKI824CnWu/w4cP6ApcuXdq9e7ebb/FgmRYnegfFxcV16tSxOfDVV195W51rB5cvX87KykpISAgNDb3uuuvKc/OWQxvwbOudP39+9OjRI0eO1HldampqixYt7r//ftNv8XiZFid6BwcPHrRdQWJiorfVuXZw6NCh6Ojonj17cvOWE7pRohzagAdbr6CgIDg4+LXXXlPNBXOtWLHirrvuord4hBM9VabFiV7Ds88+i56D3Rw/ftzbulyDaNq0aTnnRHs5tgE3Ww+EWL9+/fj4eNXcVatWRUREhIeHV65c2VOc6MEyLU4sWyQlJf39999auRcuXLiayvyr0KFDh/LPifbyagPutB6cTT8/v8jISC2B9PT0S5cu4Y9XXnnFU5zowTItTixD/PDDD1WqVPnzzz+9rci/ERgSFYITyydMt94///wTEhJSrVq1gwcPOhX+9NNPPRg7e6pMixPLCqdOnWrevDn6xuJEr8DiRHdguvXITYuLi3NFePny5R7nRPfLtDixTFBSUtK9e3fqG4sTvQKLE92Budbbu3fv9ddfX7VqVTgErshXDE7Mzs7+5JNP6O/Tp09/8MEHkydPnjZt2rp16+AVa5Wyf//+jz76iP4uKCiIj4+fPn36oUOHlJJ79uxJSkqKjY1FsfgDjaiv32+//YaSX3755QULFnzzzTfFxcVHjx5VZRlzmtsd/JWZmfnuu+9OnDjxjTfeQMCrrxLVNzExEfKzZs1asWIFXifm4mdkZCTv3G3dunWnA/n5+VI5Fy9e/PLLLzMyMjgFxrRTAemMGNpQzFUuSJmokSH89ddfiFB+/vlnu+MgGP6eNGlSamqqUnLfvn1LliyZMWMGBNBiP/30k06xu3btWrRoEf2NYtFxU6ZMSUhI2Lx5s1OVduzYMWfOHLzl/fffJ8VcGdVGrRH64y3885dffnnzzTfHjx8/b968P/74Q5SEya1du/bVV1/FQEhLS9NZU1baAAGtobQECRgdygJN9L651lNi0KBBeOSRRx5xUd51/sKYgoYpKSlorrIu83+cCP6aO3du69atUdaDDz6IFHDQDTfcYBOAXOn45cmTJ9H0HTt2ZA2WLVtWpUoVkr/zzjtFYVh2SEhIjRo10GRwsAcPHoy/IdamTRuQnarSr7/+eu3atUeNGrVq1SqoDs8Ls1D16tW/++47ljGnOQNdfvvttzdq1Kh9+/a+vr4k37dv3zNnzqjK//77708++SQ079atG2xuwIABkMfPCRMmcMved999UJLfXv0K8CCXAyscPXr0rbfeCgGMK7E6UVFRlSpV4sd79OgBdhB1gOHefffdlBsdHS0xstEaGQJaHt1Bp+rwIkxODzzwAKsKcmRJTFFoorp162JaglXMnj2bKjtkyBBxirp8+TLoAC0JnZF777332h3uxj333CP2YP/+/UHEqirt3r0bduXj44PXYe586qmnbrzxxjFjxqAXdEa1IWvEK0DrZGNwgpBy9uxZdB+d4CPA5DZt2kTymJtvu+02Uf+IiAjlRK5lA9Qs9CBeUb9+fT8BGBFcLCZ+qUyjvW+u9VSBoUFjX5w29OE6fxHJANCtrMv8LydiMgF/cUODWV566SWwT1hY2BNPPNGgQQPOQk/n5eXRk3FxcUFBQTx6ocHXX39900038fkgNDRbP3wESDZr1owfB44cOQITpI5PTk6WNF68eDGy3nrrLTHx+eefRyJeRD/Nac5AW9xyyy3c6zBEDF2SDwgIgEMqya9cubJWrVrQGd3PiS+88AKPW1GYB4w0GOA6hYeHw2pZN2k8AJixOTc3N9euwLfffous5557zs0auQ64SF27dr355ptZsQ0bNmAgobuJTQC4RST8/fffwxKQgmHPJaD90TVIxNjjxPT0dJAsDINKACeuX78enDtw4EDMiEOHDuWjFehrpVbQAWZWr169rKwsToRbjcqynspRbcgaUZeRI0fyPiw4ER4cyoexgShhpWBVygK7nT9/ftiwYbDJmTNnghlhvazJuHHjuEynNoAJAIkga2kmwM/AwEB6pEuXLuhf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\" x=\"4\" y=\"34\" width=\"299\" height=\"27\"/><path d=\"M75.47 17V46.12\" stroke=\"#245169\" stroke-width=\"2\"/><circle cx=\"75.47\" cy=\"46.12\" r=\"2.2\" fill=\"none\" stroke=\"#245169\" stroke-width=\"1.5\"/><path d=\"M5 62H302\" stroke=\"#245169\" stroke-width=\"1.2\"/></svg><p>Shows reported random allocation and ratio only. The sequence method, concealment and baseline balance still need checking.</p><a href=\"https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S028B.pdf#page=6\">Open original FDA page 6 ↗</a></figure>":'<p><strong>Inline evidence not yet attached for this judgement.</strong> Check the linked source; the judgement remains unverified.</p>';
   const row=document.createElement('article');row.className='certrow';
-  row.innerHTML='<div class="certcard"><span class="certchip">'+code+'</span> <strong>'+enc(name)+'</strong>'+(mask.checked?'':'<p><strong>AI suggestion:</strong> '+enc(hint)+'</p>')+'<div class="certchoice"><label>My judgement<select aria-label="My judgement: '+enc(name)+'"><option value="">Choose…</option>'+choices.map(opt).join('')+'</select></label>'+((mask.checked||isM||overallRow)?'':'<button type="button" class="certuse" aria-label="Use AI suggestion for '+enc(name)+'">Use suggestion</button>')+'</div><label class="cert-choice">Reason <span class="certReasonHelp">(required for independent, changed or overall judgements)</span><input type="text" aria-label="Reason: '+enc(name)+'" maxlength="1000"></label><button type="button" class="certclear" aria-label="Clear '+enc(name)+' draft">Clear this draft</button><p class="certedit" aria-live="polite"></p></div><div class="certwire" aria-hidden="true"></div><div class="certcard"><span class="certchip">'+code+' · EVIDENCE</span><p>'+enc(mask.checked?'Read the linked evidence before making your independent judgement.':reason)+'</p><a href="'+enc(url)+'" target="_blank" rel="noopener">'+enc(lab)+' ↗</a>'+(id?'<br><a href="extraction.html#'+id+'" target="_blank" rel="noopener">Open source field '+id+' ↗</a>':'')+'</div>';
+  row.innerHTML='<div class="certcard"><span class="certchip">'+code+'</span> <strong>'+enc(name)+'</strong>'+(mask.checked?'':'<p><strong>AI suggestion:</strong> '+enc(hint)+'</p>')+'<div class="certchoice"><label>My judgement<select aria-label="My judgement: '+enc(name)+'"><option value="">Choose…</option>'+choices.map(opt).join('')+'</select></label>'+((mask.checked||isM||overallRow)?'':'<button type="button" class="certuse" aria-label="Use AI suggestion for '+enc(name)+'">Use suggestion</button>')+'</div><label class="cert-choice">Reason <span class="certReasonHelp">(required if suggestions have not been shown, or for changed or overall judgements)</span><input type="text" aria-label="Reason: '+enc(name)+'" maxlength="1000"></label><button type="button" class="certclear" aria-label="Clear '+enc(name)+' draft">Clear this draft</button><p class="certedit" aria-live="polite"></p></div><div class="certwire" aria-hidden="true"></div><div class="certcard"><span class="certchip">'+code+' · EVIDENCE</span><p>'+enc(mask.checked?'Read the linked evidence before making your own judgement.':reason)+'</p><a href="'+enc(url)+'" target="_blank" rel="noopener">'+enc(lab)+' ↗</a>'+(id?'<br><a href="extraction.html#'+id+'" target="_blank" rel="noopener">Open source field '+id+' ↗</a>':'')+proof+'</div>';
   const sel=row.querySelector('select'),why=row.querySelector('input'),use=row.querySelector('.certuse'),clear=row.querySelector('.certclear'),note=row.querySelector('.certedit');
   sel.value=draft?.decision??previous?.decision??'';why.value=draft?.reason??previous?.reason??'';
   function show(){
    const edit=pending[k], saved=book[k];clear.hidden=!(edit||saved);
    if(edit)note.textContent='Unfinished edit. '+(saved?'Last valid judgement kept: '+saved.decision+'. ':'')+(edit.decision?'Add a reason to save.':'Choose a judgement to save, or explicitly clear this draft.');
-   else note.textContent=saved?'Draft saved'+(saved.mode==='suggestion-visible'?' · AI suggestions visible.': ' · independent view.')+(saved.source!==url?' Source route updated; recheck the linked evidence.':''):'';
+   else if(saved)note.textContent='Draft saved'+(saved.mode==='suggestion-visible'?' · AI suggestions were shown before this entry.':saved.exposure_tracking===exposureVersion?' · No prior suggestion display recorded for this entry.':' · Older draft; prior suggestion exposure unknown.')+(saved.source!==url?' Source route updated; recheck the linked evidence.':'');
+   else note.textContent=shown.has(k)?'AI suggestions have been shown for this card.':'';
   }
   const persist=(method='manual')=>{
    const value=sel.value, text=why.value.trim(), prior=pending[k]??book[k];
-   const origin=prior?.mode==='suggestion-visible'||!mask.checked?'suggestion-visible':'masked';
+   const origin=recordedMode(k);
+   const provenance=origin==='suggestion-visible'||!prior||prior.exposure_tracking===exposureVersion?{exposure_tracking:exposureVersion}:{};
    if(!value||((value!==hint||origin==='masked'||overallRow)&&!text)){
-    if(value||why.value||book[k])pending[k]={decision:value,reason:why.value,mode:origin};else delete pending[k];
+    if(value||why.value||book[k])pending[k]={decision:value,reason:why.value,mode:origin,...provenance};else delete pending[k];
     if(value)sel.setAttribute('aria-invalid','true');else sel.removeAttribute('aria-invalid');
    }else{
     sel.removeAttribute('aria-invalid'); delete pending[k];
-    book[k]={framework:q.framework,outcome:z.label,trial:isR?t:null,domain:name,decision:value,reason:text,source:url,extraction_id:id,mode:origin,entry_method:method,recorded_at:new Date().toISOString(),status:'reviewer draft; not adjudicated'};
+    book[k]={framework:q.framework,outcome:z.label,trial:isR?t:null,domain:name,decision:value,reason:text,source:url,extraction_id:id,mode:origin,...provenance,entry_method:method,recorded_at:new Date().toISOString(),status:'reviewer draft; not adjudicated'};
    }
    flush();show();
   };
@@ -200,13 +226,14 @@ function render(){
   if(use)use.addEventListener('click',()=>{sel.value=hint;why.value=reason;persist('used-ai-suggestion')});
   clear.addEventListener('click',()=>{undo={k,previous:book[k],draft:pending[k]};delete book[k];delete pending[k];flush();sel.value='';why.value='';sel.removeAttribute('aria-invalid');show();sel.focus()});
   show();el('certRows').append(row);
- });report();
+ });if(exposureChanged)flush();else report();
 }
 root.querySelectorAll('input[name=certmode]').forEach(x=>x.addEventListener('change',render));
 [outcome,trial,mask].forEach(x=>x.addEventListener('change',render));
 window.addEventListener('hashchange',()=>{if(['#rob2','#grade','#rob-me'].includes(location.hash)){loadAnchor();render()}});
 el('certExport').addEventListener('click',()=>{
- const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([JSON.stringify({version,independent_signoff:false,decisions:Object.values(book),pending_edits:pending},null,2)],{type:'application/json'}));
+ mergeShown();
+ const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([JSON.stringify({version,independent_signoff:false,suggestion_exposure_tracking:exposureVersion,suggestions_shown:[...shown].sort(),decisions:Object.values(book),pending_edits:pending},null,2)],{type:'application/json'}));
  a.download='mteer-draft-bias-certainty.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
 });
 loadAnchor();render();
