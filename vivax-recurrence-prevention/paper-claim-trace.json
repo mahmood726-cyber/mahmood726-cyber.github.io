@@ -58,6 +58,28 @@
       "statement": "Risk of bias and GRADE verification remain outstanding",
       "source": "risk-of-bias.html",
       "status": "no human judgment"
+    },
+    {
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/pdf/#page=8",
+      "source_location": "Results, haemoglobin paragraph",
+      "extraction": "extraction.html#effort-haemoglobin",
+      "paper": "paper-studio.html#effort-hb-result",
+      "status": "published descriptive numbers; independent verification pending; no comparison or pooling",
+      "id": "HB1",
+      "statement": "771/960 baseline and day 3; 779/960 baseline and day 28. Study-wide assessment coverage, not arm-specific event denominators.",
+      "crop": "effort-hb-assessments.png"
+    },
+    {
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/pdf/#page=8",
+      "source_location": "Results, haemoglobin paragraph",
+      "extraction": "extraction.html#effort-haemoglobin",
+      "paper": "paper-studio.html#effort-hb-result",
+      "status": "published descriptive numbers; independent verification pending; no comparison or pooling",
+      "id": "HB2",
+      "statement": "Three participants with a haemoglobin decrease strictly greater than 5 g/dL from baseline, by day 3: two tafenoquine, one lower-dose primaquine.",
+      "crop": "effort-hb-large-falls.png",
+      "timing_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+      "timing_location": "Appendix 1, Table S20, printed p. 65"
     }
   ]
 }
