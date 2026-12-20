@@ -25,19 +25,57 @@
       "id": "R1",
       "claim": "FIDELIO 367/2833 vs 420/2841; HR 0.860 (0.747–0.989)",
       "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215341Orig1s000IntegratedR.pdf#page=51",
-      "status": "marked FDA Table 19 and extraction worksheet; human check pending"
+      "status": "marked FDA Table 19 and extraction worksheet; human check pending",
+      "paper": "paper-studio.html#main-fidelio-source",
+      "sourceLabels": [
+        "FD-A",
+        "FD-B",
+        "FD-C"
+      ],
+      "crop": "table19-cv.png",
+      "source_location": "FDA Integrated Review PDF p. 51, Table 19 key-secondary endpoint row and efficacy group headers",
+      "image_sha256": "ae189b281eec755490dc4bc12cff10ca93dc02bb7277e9c06b976dddd7ff9f47"
     },
     {
       "id": "R2",
       "claim": "FIGARO 458/3686 vs 519/3666; HR 0.87 (0.76–0.98)",
       "source": "https://clinicaltrials.gov/api/v2/studies/NCT02545049",
-      "status": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0]; human check pending"
+      "status": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0]; human check pending",
+      "paper": "paper-studio.html#main-figaro-source",
+      "sourceLabels": [
+        "FG-A",
+        "FG-B",
+        "FG-C"
+      ],
+      "registry": {
+        "panel": "paper-studio.html#main-figaro-registry",
+        "locations": [
+          "/resultsSection/outcomeMeasuresModule/outcomeMeasures/0/groups",
+          "/resultsSection/outcomeMeasuresModule/outcomeMeasures/0/denoms",
+          "/resultsSection/outcomeMeasuresModule/outcomeMeasures/0/classes/0/categories/0/measurements",
+          "/resultsSection/outcomeMeasuresModule/outcomeMeasures/0/analyses/0"
+        ],
+        "updated": "2022-04-15",
+        "verified_payload_sha256": "69531466b3d65deb0d2556622cbe3351734dba83ec6b6305c1427b0b15a4ee0c"
+      },
+      "pmda_crop": {
+        "asset": "figaro-primary-number-cells.webp",
+        "source": "https://www.pmda.go.jp/drugs/2025/P20251219001/630004000_30400AMX00176_B100_1.pdf#page=53",
+        "scope": "Event counts and published HR/CI; cropped pixels do not show registry denominators.",
+        "image_sha256": "875035e93f25306fbe3cb7b93e306289cc5534d4b5aadf7ffc2b960cabf13311"
+      },
+      "receipt": "figaro-window-source-receipt.json"
     },
     {
       "id": "R3",
       "claim": "Two-parent common-effect benchmark 0.865 (0.788–0.951); assumed tau=.10 sensitivity 0.865 (0.732–1.023)",
       "source": "cv-benchmark-output.json",
-      "status": "deterministic approximate aggregate-data reproduction"
+      "status": "deterministic approximate aggregate-data reproduction",
+      "paper": "paper-studio.html#results",
+      "inputs": "cv-benchmark-inputs.json",
+      "analysis": "analysis.html#forest",
+      "replay": "replay-cv.py",
+      "scale": "Assumed between-trial SD is fixed on log hazard ratio scale; not estimated."
     },
     {
       "id": "R4",
