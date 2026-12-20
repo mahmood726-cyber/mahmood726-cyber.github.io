@@ -87,7 +87,26 @@
       "id": "R5",
       "claim": "Serious hyperkalaemia 42/2827 vs 12/2831 and 23/3683 vs 4/3658",
       "source": "hyperkalaemia-source-receipt.json",
-      "status": "treated groups and unequal windows; no pooling"
+      "status": "treated groups and unequal windows; no pooling",
+      "paper": "paper-studio.html#serious-hyperkalaemia-results",
+      "source_receipt": "hyperkalaemia-source-receipt.json",
+      "marked_fields": [
+        "42",
+        "2,827",
+        "12",
+        "2,831",
+        "23",
+        "3,683",
+        "4",
+        "3,658"
+      ],
+      "marked_labels": [
+        "R5-A",
+        "R5-B",
+        "R5-C",
+        "R5-D"
+      ],
+      "companion_prompt": "paper-studio.html#d3"
     },
     {
       "id": "R6",
