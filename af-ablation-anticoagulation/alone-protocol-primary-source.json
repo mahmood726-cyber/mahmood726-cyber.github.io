@@ -1,0 +1,59 @@
+{
+  "trial": "ALONE-AF",
+  "nct": "NCT04432220",
+  "status": "document comparison only; no ROB-ME rating",
+  "source": {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11379993.1/PMC11379993.1.pdf#page=3",
+    "doi": "10.1016/j.heliyon.2024.e36506",
+    "locator": "§2.4, PDF p. 3",
+    "pdfSha256": "8e7e62a562c72f2e21393ea8cb6577a911c8a7c95b67e5ccea91b9f6e4205857",
+    "license": "CC BY 4.0",
+    "cropCoordinates": {
+      "t": [
+        183,
+        279,
+        232,
+        290
+      ],
+      "s": [
+        447,
+        279,
+        475,
+        290
+      ],
+      "s1": [
+        474,
+        279,
+        506,
+        290
+      ],
+      "s2": [
+        38,
+        290,
+        77,
+        301
+      ],
+      "b": [
+        92,
+        290,
+        149,
+        301
+      ]
+    },
+    "coordinates": "PDF points, origin top-left"
+  },
+  "published": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40886309/#abstract",
+    "pmid": "40886309",
+    "section": "Main Outcomes and Measures (indexed abstract only)"
+  },
+  "timeline": {
+    "protocolOnline": "2024-08-16",
+    "lastEnrollment": "2023-03",
+    "resultsOnline": "2025-08-31"
+  },
+  "limits": [
+    "Indexed abstract only, no automated JAMA full-text handling.",
+    "Outcome-components and horizon match only; no prespecification chronology or completed missing-evidence assessment."
+  ]
+}
