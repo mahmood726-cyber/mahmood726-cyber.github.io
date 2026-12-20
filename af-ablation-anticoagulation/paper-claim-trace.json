@@ -16,13 +16,23 @@
       "id": "O1",
       "statement": "OCEAN clinical stroke/systemic embolism 5/641 vs 7/643; RR 0.72 (0.23–2.25)",
       "source": "https://orbi.uliege.be/bitstream/2268/338069/1/_OCEAN%20NEJM%2008NOV2025.pdf#page=7",
-      "status": "secondary and provisional"
+      "status": "secondary and provisional",
+      "paper": "paper-studio.html#ocean-clinical-result",
+      "analysis": "analysis.html#clinical-proof",
+      "crop": "ocean-clinical.webp",
+      "crop_git_blob": "df6f4cf4d6087e977d582ed771ac61828da7e2e1",
+      "original_numeric_cells": "https://orbi.uliege.be/bitstream/2268/338069/1/_OCEAN%20NEJM%2008NOV2025.pdf#page=7"
     },
     {
       "id": "O2",
       "statement": "OCEAN primary composite including covert MRI 5/641 vs 9/643; RR 0.56 (0.19–1.65)",
       "source": "https://orbi.uliege.be/bitstream/2268/338069/1/_OCEAN%20NEJM%2008NOV2025.pdf#page=7",
-      "status": "same trial; distinct event definition"
+      "status": "same trial; distinct event definition",
+      "paper": "paper-studio.html#ocean-mri-result",
+      "analysis": "analysis.html#primary-proof",
+      "crop": "ocean-primary.webp",
+      "crop_git_blob": "7d24ed162bd34e7d945ea624f3c6453624050a24",
+      "original_numeric_cells": "https://orbi.uliege.be/bitstream/2268/338069/1/_OCEAN%20NEJM%2008NOV2025.pdf#page=7"
     },
     {
       "id": "O3",
