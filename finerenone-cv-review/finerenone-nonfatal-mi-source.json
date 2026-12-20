@@ -1,0 +1,210 @@
+{
+  "version": "2026-12-20-v1",
+  "trial": "FIDELIO-DKD and FIGARO-DKD",
+  "endpoint": "First nonfatal myocardial infarction, reported separately",
+  "status": "candidate; not pooled; no independent human verification",
+  "rights": "Narrow original regulatory numerical excerpts with source attribution and added labels; no whole regulator or sponsor table reproduced.",
+  "interpretation_boundary": "These are the standalone outcome rows, not the earlier composite-trigger components. Counts are from randomized-trial analysis populations, not full follow-up denominators. Different trial follow-up durations. Each reported interval includes 1; that does not establish equivalent effects. The FDA review says multiplicity adjustment for individual components was not prospectively planned. Two parent trials only; no pooled estimate.",
+  "fields": [
+    {
+      "label": "F1",
+      "field": "Finerenone · first nonfatal MI",
+      "reported_display": "70 (2.5%)",
+      "source": {
+        "locator": "FIDELIO FDA · Table 19 lower standalone row, PDF p. 51",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215341Orig1s000IntegratedR.pdf#page=51",
+        "pdf_page": 51,
+        "pdf_sha256": "7653153a0a736f2dd272258cb24051ee6eca20dbc2425c8dff06387901dccbc8"
+      },
+      "crop_points": [
+        [
+          258,
+          548,
+          308,
+          559
+        ]
+      ],
+      "status": "candidate; no independent human verification"
+    },
+    {
+      "label": "F2",
+      "field": "Finerenone · full analysis set N",
+      "reported_display": "2,833",
+      "source": {
+        "locator": "FIDELIO FDA · Table 19 lower standalone row, PDF p. 51",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215341Orig1s000IntegratedR.pdf#page=51",
+        "pdf_page": 51,
+        "pdf_sha256": "7653153a0a736f2dd272258cb24051ee6eca20dbc2425c8dff06387901dccbc8"
+      },
+      "crop_points": [
+        [
+          257,
+          444,
+          296,
+          455
+        ]
+      ],
+      "status": "candidate; no independent human verification"
+    },
+    {
+      "label": "F3",
+      "field": "Placebo · first nonfatal MI",
+      "reported_display": "87 (3.1%)",
+      "source": {
+        "locator": "FIDELIO FDA · Table 19 lower standalone row, PDF p. 51",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215341Orig1s000IntegratedR.pdf#page=51",
+        "pdf_page": 51,
+        "pdf_sha256": "7653153a0a736f2dd272258cb24051ee6eca20dbc2425c8dff06387901dccbc8"
+      },
+      "crop_points": [
+        [
+          330,
+          548,
+          379,
+          559
+        ]
+      ],
+      "status": "candidate; no independent human verification"
+    },
+    {
+      "label": "F4",
+      "field": "Placebo · full analysis set N",
+      "reported_display": "2,841",
+      "source": {
+        "locator": "FIDELIO FDA · Table 19 lower standalone row, PDF p. 51",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215341Orig1s000IntegratedR.pdf#page=51",
+        "pdf_page": 51,
+        "pdf_sha256": "7653153a0a736f2dd272258cb24051ee6eca20dbc2425c8dff06387901dccbc8"
+      },
+      "crop_points": [
+        [
+          322,
+          444,
+          361,
+          455
+        ]
+      ],
+      "status": "candidate; no independent human verification"
+    },
+    {
+      "label": "F5",
+      "field": "Reported standalone HR",
+      "reported_display": "0.796; 95% CI 0.581 to 1.090",
+      "source": {
+        "locator": "FIDELIO FDA · Table 19 lower standalone row, PDF p. 51",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215341Orig1s000IntegratedR.pdf#page=51",
+        "pdf_page": 51,
+        "pdf_sha256": "7653153a0a736f2dd272258cb24051ee6eca20dbc2425c8dff06387901dccbc8"
+      },
+      "crop_points": [
+        [
+          382,
+          548,
+          478,
+          559
+        ]
+      ],
+      "status": "candidate; no independent human verification"
+    },
+    {
+      "label": "G1",
+      "field": "Finerenone · first nonfatal MI",
+      "reported_display": "103 (2.8%)",
+      "source": {
+        "locator": "FIGARO EMA · Table 19, PDF p. 74",
+        "url": "https://www.ema.europa.eu/en/documents/variation-report/kerendia-h-c-5200-ii-0001-g-epar-assessment-report-variation_en.pdf#page=74",
+        "pdf_page": 74,
+        "pdf_sha256": "b14aff2f4617a9104d4cf2db7d28bdb2c0172fc0c6a320979ae5fdedbf098978"
+      },
+      "crop_points": [
+        [
+          191,
+          198,
+          238,
+          219
+        ]
+      ],
+      "status": "candidate; no independent human verification"
+    },
+    {
+      "label": "G2",
+      "field": "Finerenone · full analysis set N",
+      "reported_display": "3,686",
+      "source": {
+        "locator": "FIGARO EMA · Table 19, PDF p. 74",
+        "url": "https://www.ema.europa.eu/en/documents/variation-report/kerendia-h-c-5200-ii-0001-g-epar-assessment-report-variation_en.pdf#page=74",
+        "pdf_page": 74,
+        "pdf_sha256": "b14aff2f4617a9104d4cf2db7d28bdb2c0172fc0c6a320979ae5fdedbf098978"
+      },
+      "crop_points": [
+        [
+          183,
+          119,
+          230,
+          128
+        ]
+      ],
+      "status": "candidate; no independent human verification"
+    },
+    {
+      "label": "G3",
+      "field": "Placebo · first nonfatal MI",
+      "reported_display": "102 (2.8%)",
+      "source": {
+        "locator": "FIGARO EMA · Table 19, PDF p. 74",
+        "url": "https://www.ema.europa.eu/en/documents/variation-report/kerendia-h-c-5200-ii-0001-g-epar-assessment-report-variation_en.pdf#page=74",
+        "pdf_page": 74,
+        "pdf_sha256": "b14aff2f4617a9104d4cf2db7d28bdb2c0172fc0c6a320979ae5fdedbf098978"
+      },
+      "crop_points": [
+        [
+          244,
+          198,
+          287,
+          219
+        ]
+      ],
+      "status": "candidate; no independent human verification"
+    },
+    {
+      "label": "G4",
+      "field": "Placebo · full analysis set N",
+      "reported_display": "3,666",
+      "source": {
+        "locator": "FIGARO EMA · Table 19, PDF p. 74",
+        "url": "https://www.ema.europa.eu/en/documents/variation-report/kerendia-h-c-5200-ii-0001-g-epar-assessment-report-variation_en.pdf#page=74",
+        "pdf_page": 74,
+        "pdf_sha256": "b14aff2f4617a9104d4cf2db7d28bdb2c0172fc0c6a320979ae5fdedbf098978"
+      },
+      "crop_points": [
+        [
+          241,
+          119,
+          286,
+          128
+        ]
+      ],
+      "status": "candidate; no independent human verification"
+    },
+    {
+      "label": "G5",
+      "field": "Reported standalone HR",
+      "reported_display": "0.99; 95% CI 0.76 to 1.31",
+      "source": {
+        "locator": "FIGARO EMA · Table 19, PDF p. 74",
+        "url": "https://www.ema.europa.eu/en/documents/variation-report/kerendia-h-c-5200-ii-0001-g-epar-assessment-report-variation_en.pdf#page=74",
+        "pdf_page": 74,
+        "pdf_sha256": "b14aff2f4617a9104d4cf2db7d28bdb2c0172fc0c6a320979ae5fdedbf098978"
+      },
+      "crop_points": [
+        [
+          397,
+          198,
+          458,
+          219
+        ]
+      ],
+      "status": "candidate; no independent human verification"
+    }
+  ]
+}

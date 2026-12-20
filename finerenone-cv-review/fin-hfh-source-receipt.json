@@ -1,5 +1,5 @@
 {
-  "status": "Provisional; no pooled component estimate or independent human verification.",
+  "status": "Provisional; scoped independent source cross-check on first-admission counts and reported estimates only. No pooled component estimate or completed adjudication.",
   "endpoint": "Time to first heart-failure hospitalisation as a standalone component, not the first event of the composite or recurrent admission count.",
   "trials": [
     {
@@ -51,5 +51,77 @@
       "image": "fin-hfh-g-source.webp"
     }
   ],
-  "related_not_independent": "FIDELITY DOI 10.1093/eurheartj/ehab777 pools parent-trial participants; do not treat as a third study."
+  "related_not_independent": "FIDELITY DOI 10.1093/eurheartj/ehab777 pools parent-trial participants; do not treat as a third study.",
+  "scoped_independent_cross_check": {
+    "reviewer": "Yousef Moradi",
+    "date": "2026-10-26",
+    "scope": "Standalone first HF hospitalization counts and trial estimates in the two eligible diabetic CKD trials; identity and attribution confirmed, no claim of full field or analysis sign-off.",
+    "trial_rows": [
+      {
+        "trial": "FIDELIO-DKD",
+        "participant_counts": [
+          139,
+          162
+        ],
+        "analysis_denominators": [
+          2833,
+          2841
+        ],
+        "rounded_hr_ci95": [
+          0.86,
+          0.68,
+          1.08
+        ],
+        "matching": "Exact counts; public FDA values agree at cross-check precision."
+      },
+      {
+        "trial": "FIGARO-DKD",
+        "participant_counts": [
+          117,
+          163
+        ],
+        "analysis_denominators": [
+          3686,
+          3666
+        ],
+        "rounded_hr_ci95": [
+          0.71,
+          0.56,
+          0.9
+        ],
+        "matching": "Exact counts and reported estimate precision."
+      }
+    ],
+    "workbook": "Original remains private.",
+    "historical_reproduction": {
+      "separate_from_current_review": true,
+      "review": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12872773/",
+      "rapidmeta_reference": "https://github.com/mahmood726-cyber/rapidmeta-kit/pull/63",
+      "published_reported_estimate_ci95": [
+        0.8,
+        0.72,
+        0.9
+      ],
+      "rounded_input_fixed_effect_numeric_replay": [
+        0.8045,
+        0.7228,
+        0.8954
+      ],
+      "published_model": "random-effects generic inverse variance",
+      "finearts_hf": {
+        "source": "https://pubmed.ncbi.nlm.nih.gov/39225278/",
+        "event_counts": [
+          842,
+          1024
+        ],
+        "measure": "rate ratio, total worsening HF events including urgent visits and recurring events",
+        "estimate_ci95": [
+          0.82,
+          0.71,
+          0.94
+        ],
+        "not_eligible_input_for_this_endpoint": true
+      }
+    }
+  }
 }
