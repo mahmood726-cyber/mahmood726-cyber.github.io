@@ -254,6 +254,57 @@
       "analysis": "analysis.html#cv-death-plots",
       "status": "provisional; no pooling, equivalence or independent human verification",
       "risk_of_bias": "risk-of-bias.html#cv-death-bias"
+    },
+    {
+      "id": "D2-ELIG",
+      "paper": "paper-studio.html#d2",
+      "claim": "Registered kidney-disease entry criteria and background ACE inhibitor or ARB for the two parent trials; retinopathy is restricted to the lower-albuminuria FIDELIO route, not generalized to FIGARO.",
+      "sources": [
+        {
+          "trial": "FIDELIO-DKD",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT02540993",
+          "field": "/protocolSection/eligibilityModule/eligibilityCriteria",
+          "update_posted": "2023-07-24",
+          "sha256": "071aeb3ee54f63744048444f400eb2f5fb1ffb1ba6f4ec428f4192271ecc623c",
+          "marked": [
+            {
+              "label": "F-A",
+              "role": "Lower-albuminuria entry route",
+              "value": "presence of diabetic retinopathy"
+            },
+            {
+              "label": "F-B",
+              "role": "Other kidney entry route",
+              "value": "persistent very high albuminuria"
+            },
+            {
+              "label": "F-C",
+              "role": "Background treatment",
+              "value": "only an ACEI or an ARB (not both)"
+            }
+          ]
+        },
+        {
+          "trial": "FIGARO-DKD",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT02545049",
+          "field": "/protocolSection/eligibilityModule/eligibilityCriteria",
+          "update_posted": "2022-04-15",
+          "sha256": "69531466b3d65deb0d2556622cbe3351734dba83ec6b6305c1427b0b15a4ee0c",
+          "marked": [
+            {
+              "label": "G-A",
+              "role": "Kidney entry route",
+              "value": "persistent high albuminuria or persistent very high albuminuria"
+            },
+            {
+              "label": "G-B",
+              "role": "Background treatment",
+              "value": "at maximal tolerated labeled dose without adjustments"
+            }
+          ]
+        }
+      ],
+      "status": "Registry-based discussion cue. Not a full eligibility inventory, outcome analysis or verified human decision."
     }
   ]
 }
