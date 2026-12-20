@@ -1,0 +1,50 @@
+{
+  "trial": "GATHER",
+  "nct": "NCT02216123",
+  "status": "availability evidence only; ROB-ME not judged",
+  "registry": {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT02216123",
+    "lastUpdatePosted": "2018-05-16",
+    "sha256": "4db53c6079f48c481ec14099aa0ae504ef1e75c3843219416e1cb3c61dd89cce",
+    "title": "Rate of Relapse-free Efficacy at Six Months Post Dose",
+    "planned": "/protocolSection/outcomesModule/secondaryOutcomes/0",
+    "posted": "/resultsSection/outcomeMeasuresModule/outcomeMeasures/2",
+    "reportingStatus": "POSTED",
+    "groups": {
+      "OG000": {
+        "label": "tafenoquine + chloroquine",
+        "n": 166,
+        "estimate": [
+          72.7,
+          64.8,
+          79.2
+        ]
+      },
+      "OG001": {
+        "label": "primaquine + chloroquine",
+        "n": 85,
+        "estimate": [
+          75.1,
+          64.2,
+          83.2
+        ]
+      }
+    },
+    "hr": [
+      0.984,
+      0.577,
+      1.678
+    ]
+  },
+  "fda": {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf#page=100",
+    "source": "FDA NDA 210795 Table 40, GATHER-only, PDF p. 100 (printed 99)",
+    "originalMarkedAsset": "gather-table40-marked.webp",
+    "originalReceipt": "gather-six-month-source-receipt.json"
+  },
+  "holds": [
+    "Current title/value match does not establish pre-unblinding methods or availability for other trial outcomes.",
+    "Separate GATHER-only secondary efficacy outcome, not cross-trial pooled GATHER/DETECTIVE.",
+    "HR is for recurrence; proportions are Kaplan–Meier, not raw event counts."
+  ]
+}
