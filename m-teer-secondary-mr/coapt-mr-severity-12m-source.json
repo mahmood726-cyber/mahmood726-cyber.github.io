@@ -1,0 +1,83 @@
+{
+  "status": "provisional source extraction; no independent human verification or pooling",
+  "trial": "COAPT",
+  "source": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S028B.pdf#page=19",
+  "locator": "FDA P100009/S028 SSED Table 7 secondary endpoint #1, printed/PDF p. 19",
+  "endpoint": "Mitral regurgitation severity 2+ or less at 12 months",
+  "randomized_arm_totals": [
+    302,
+    312
+  ],
+  "reported": [
+    {
+      "arm": "device",
+      "count": 199,
+      "endpoint_denominator": 210,
+      "percent": 94.8,
+      "arm_95_ci_percent": [
+        90.82,
+        97.36
+      ]
+    },
+    {
+      "arm": "control",
+      "count": 82,
+      "endpoint_denominator": 175,
+      "percent": 46.9,
+      "arm_95_ci_percent": [
+        39.29,
+        54.53
+      ]
+    }
+  ],
+  "reported_p": "<0.0001",
+  "between_group_effect": "not supplied in the row",
+  "source_page_render": {
+    "format": "PNG",
+    "sha256": "711cff0e5b74788b4d6e134bc2795429c92f6a2128d55c065770448705079d51",
+    "dimensions": [
+      1224,
+      1584
+    ],
+    "method": "Public FDA PDF page render; zero-based index 18; crop boxes in this rendering's pixels, left/top/right/bottom."
+  },
+  "crops": {
+    "E": {
+      "pixel_box": [
+        147,
+        1086,
+        366,
+        1220
+      ],
+      "webp_sha256": "d951bddd27e17d977bcdc95fc65dfd04da696016f5a7b474637dcaf7f08e0fe9"
+    },
+    "D": {
+      "pixel_box": [
+        371,
+        1087,
+        538,
+        1219
+      ],
+      "webp_sha256": "dea8c9cf1a0ab5da704f3a83d9957328164be64e99427e6b40380e1aa2cdda04"
+    },
+    "C": {
+      "pixel_box": [
+        544,
+        1087,
+        687,
+        1219
+      ],
+      "webp_sha256": "086470d1bf04d46becf722ca962109f42dac146fa76a3ed2b16343607ca47be6"
+    },
+    "P": {
+      "pixel_box": [
+        964,
+        1119,
+        1076,
+        1183
+      ],
+      "webp_sha256": "e0f00d6e5b758f83031ee576c60362abd1f87a491e0538ea72bac4d7c42de860"
+    }
+  },
+  "synthesis": "Not pooled; same COAPT cohort; distinct from patient-important or safety outcomes."
+}
