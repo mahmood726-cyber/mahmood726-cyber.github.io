@@ -174,6 +174,48 @@
         "locator": "US prescribing information Table 5",
         "status": "Upper bound 1.32 as displayed; not a correction or an input to this trace."
       }
+    },
+    {
+      "id": "R12A",
+      "trial": "FIDELIO-DKD",
+      "claim": "Cardiovascular death as individual outcome: finerenone 128/2833 vs placebo 150/2841; reported HR 0.855 (nominal 95% CI 0.675–1.083). Lower individual-component row. Do not use the upper 98 versus 115 counts, which describe deaths that were the first composite event.",
+      "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215341Orig1s000IntegratedR.pdf#page=51",
+      "source_location": "FDA Integrated Review, Table 19, PDF p. 51",
+      "sourceLabels": [
+        "FD1",
+        "FD2",
+        "FD3"
+      ],
+      "crop": "fin-cvd-f-marked.webp",
+      "pdf_sha256": "7653153a0a736f2dd272258cb24051ee6eca20dbc2425c8dff06387901dccbc8",
+      "image_sha256": "3b2d7e129940da25da9915c7129d2ae69127401ca012ccece67fc62b2d0fcd73",
+      "receipt": "fin-cvd-source-receipt.json",
+      "paper": "paper-studio.html#cv-death-fidelio-source",
+      "extraction": "extraction.html#cv-death-component",
+      "analysis": "analysis.html#cv-death-plots",
+      "status": "provisional; no pooling, equivalence or independent human verification",
+      "risk_of_bias": "risk-of-bias.html#cv-death-bias"
+    },
+    {
+      "id": "R12B",
+      "trial": "FIGARO-DKD",
+      "claim": "Cardiovascular death as individual outcome: finerenone 194/3686 vs placebo 214/3666; reported HR 0.90 (nominal 95% CI 0.74–1.09). Adjudicated cardiovascular-death component in the full analysis set.",
+      "source": "https://www.ema.europa.eu/en/documents/variation-report/kerendia-h-c-5200-ii-0001-g-epar-assessment-report-variation_en.pdf#page=74",
+      "source_location": "EMA assessment, Table 19, PDF p. 74",
+      "sourceLabels": [
+        "GD1",
+        "GD2",
+        "GD3"
+      ],
+      "crop": "fin-cvd-g-marked.webp",
+      "pdf_sha256": "b14aff2f4617a9104d4cf2db7d28bdb2c0172fc0c6a320979ae5fdedbf098978",
+      "image_sha256": "6a2721736fc7f61d72b546ff6f7878d1fef436d5051fc2b4217e2b7fc7a135f3",
+      "receipt": "fin-cvd-source-receipt.json",
+      "paper": "paper-studio.html#cv-death-figaro-source",
+      "extraction": "extraction.html#cv-death-component",
+      "analysis": "analysis.html#cv-death-plots",
+      "status": "provisional; no pooling, equivalence or independent human verification",
+      "risk_of_bias": "risk-of-bias.html#cv-death-bias"
     }
   ]
 }
