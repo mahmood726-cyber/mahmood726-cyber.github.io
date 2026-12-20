@@ -20,7 +20,41 @@
         "Unfavourable outcomes in each treatment group",
         "Unadjusted risk difference and 96.6% confidence interval"
       ],
-      "denominator_source": "paper-studio.html#analysis-population-e2b"
+      "denominator_source": "paper-studio.html#practecal-week72-denominator-crops",
+      "analysis_population_explanation": "paper-studio.html#analysis-population-e2b",
+      "assessable_denominator_evidence": {
+        "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=1",
+        "locator": "Final report, Summary Findings, PDF p. 1",
+        "pdf_sha256": "dbc0888b5e75ff985435fb2599ab771654a345d0193941d90d3e75a2542e597a",
+        "license": "CC BY 4.0",
+        "coordinates": "PDF points [left, top, right, bottom]; top-left origin; 216 dpi render",
+        "values": [
+          {
+            "label": "E1-D",
+            "arm": "BPaLM",
+            "assessable": 137,
+            "source_crop_points": [
+              140,
+              567,
+              201,
+              579
+            ],
+            "embedded_webp_sha256": "dbf621640e36fc869b6c79980f113fccc75ef1b369908bdcc4555a572aa2582d"
+          },
+          {
+            "label": "E1-E",
+            "arm": "Standard care",
+            "assessable": 137,
+            "source_crop_points": [
+              36,
+              578,
+              103,
+              590
+            ],
+            "embedded_webp_sha256": "962d941db97d2c7103f8b8ecb20d5df9930416fb17ed16f6510d8b987f7b526a"
+          }
+        ]
+      }
     },
     {
       "id": "E1-DEF",
