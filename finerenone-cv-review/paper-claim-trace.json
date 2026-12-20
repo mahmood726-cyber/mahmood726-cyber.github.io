@@ -305,6 +305,23 @@
         }
       ],
       "status": "Registry-based discussion cue. Not a full eligibility inventory, outcome analysis or verified human decision."
+    },
+    {
+      "id": "D3-SERIOUS-K",
+      "paper": "paper-studio.html#d3",
+      "statement": "Native registry single-term serious Hyperkalaemia, people affected / at risk: FIDELIO 42/2827 vs 12/2831; FIGARO 23/3683 vs 4/3658. No common absolute follow-up horizon, pooling, lab-threshold inference, or human verification.",
+      "source": "hyperkalaemia-source-receipt.json",
+      "locators": [
+        {
+          "trial": "NCT02540993",
+          "path": "/resultsSection/adverseEventsModule/seriousEvents/466/stats"
+        },
+        {
+          "trial": "NCT02545049",
+          "path": "/resultsSection/adverseEventsModule/seriousEvents/555/stats"
+        }
+      ],
+      "extraction": "extraction.html#hyperkalaemia-coding"
     }
   ]
 }

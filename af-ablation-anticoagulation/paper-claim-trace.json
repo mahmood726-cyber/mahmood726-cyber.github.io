@@ -67,7 +67,31 @@
       "id": "B1",
       "statement": "Cheng Figure 2 OCEAN input 5/641 vs 9/643 matches MRI-inclusive row, not clinical only",
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13552201.1/PMC13552201.1.pdf#page=6",
-      "status": "published evidence-derived inference; no author intent or correction"
+      "status": "published evidence-derived inference; no author intent or correction",
+      "paper": "paper-studio.html#cheng-endpoint-cue",
+      "source_links": [
+        {
+          "label": "D3a",
+          "anchor": "#cheng-d3a",
+          "crop": "cheng-figure2-ocean.webp",
+          "git_blob": "200eaf442bd7d522a92b1b54f02ebce479e16bc3",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13552201/pdf/#page=6"
+        },
+        {
+          "label": "D3b",
+          "anchor": "#cheng-d3b",
+          "crop": "cheng-table2-ocean.webp",
+          "git_blob": "cb75a8a122cd46921a8bd9888523e8f1b7e78ec1",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13552201/pdf/#page=7"
+        },
+        {
+          "label": "D3c",
+          "anchor": "#cheng-d3c",
+          "crop": "cheng-table2-ocean.webp",
+          "git_blob": "cb75a8a122cd46921a8bd9888523e8f1b7e78ec1",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13552201/pdf/#page=7"
+        }
+      ]
     },
     {
       "id": "L1",

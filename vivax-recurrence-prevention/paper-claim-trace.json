@@ -17,10 +17,14 @@
     },
     {
       "id": "E2",
-      "paper": "paper-studio.html#results",
+      "paper": "paper-studio.html#effort-draft-result",
       "statement": "EFFORT HR .66 and .64; 97.55% intervals; neither meets adjusted .0245",
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13215974.1/PMC13215974.1.pdf#page=7",
-      "status": "published values, no adjudication"
+      "status": "published values, no adjudication",
+      "marked_source": "paper-studio.html#effort-results-source",
+      "crop": "effort-table2.png",
+      "source_location": "Table 2 HR rows/columns D and E; multiplicity footnote",
+      "extraction": "extraction.html#effort-table2-marked"
     },
     {
       "id": "H1",

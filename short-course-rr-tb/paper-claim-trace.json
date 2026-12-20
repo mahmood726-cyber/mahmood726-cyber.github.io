@@ -164,6 +164,45 @@
       "statement": "Independent risk-of-bias and certainty judgments not complete",
       "source": "risk-of-bias.html",
       "status": "not adjudicated"
+    },
+    {
+      "id": "BEAT76-SUCCESS",
+      "paper": "paper-studio.html#beat76-result",
+      "statement": "Success at treatment end AND week 76: trial strategy 174/202; local standard care 172/200. Not the separately adjusted difference.",
+      "source": "https://www.nejm.org/doi/10.1056/NEJMoa2503687",
+      "source_location": "Table 2",
+      "crop": "beat-table2-factual.webp",
+      "extraction": "extraction.html#beat76",
+      "receipt": "beat-76week-source-receipt.json",
+      "status": "Provisional, unpooled; no independent check."
+    },
+    {
+      "id": "STREAM76-COMPOSITE",
+      "paper": "paper-studio.html#stream76-result",
+      "statement": "Week 76 fixed-time favourable outcome: six-month 122/134 vs concurrent nine-month control 87/127, adjusted difference +22.2 pp (95% CI 13.1 to 31.2); six-month minus control.",
+      "source": "https://eprints.nirt.res.in/1943/1/202265.pdf#page=6",
+      "source_location": "Table 2 right-hand concurrent comparison",
+      "crop": "stream76-table2-marked.webp",
+      "extraction": "extraction.html#stream76",
+      "receipt": "stream76-table2-receipt.json",
+      "status": "Provisional; same STREAM cohort as week 132, distinct measure; unpooled."
+    },
+    {
+      "id": "STREAM132-HEARING",
+      "paper": "paper-studio.html#stream-hearing-result",
+      "statement": "Brock grade 3–4 hearing loss, last visit through 132 weeks: 5/143 six-month vs 11/136 concurrent nine-month control; reported six-month minus control RD −4.6 pp (95% CI −10.1 to +0.9).",
+      "source": "https://discovery.ucl.ac.uk/id/eprint/10198450/1/STREAM2_long_term.pdf#page=11",
+      "source_location": "Table 4, right-hand concurrently randomised groups",
+      "source_labels": [
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5"
+      ],
+      "extraction": "extraction.html#stream-severe-hearing-last-visit",
+      "receipt": "stream-severe-hearing-last-visit-source.json",
+      "status": "Provisional; exact week-132 complete assessment not implied; unpooled."
     }
   ]
 }
