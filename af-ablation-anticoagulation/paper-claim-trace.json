@@ -21,7 +21,50 @@
       "analysis": "analysis.html#clinical-proof",
       "crop": "ocean-clinical.webp",
       "crop_git_blob": "df6f4cf4d6087e977d582ed771ac61828da7e2e1",
-      "original_numeric_cells": "https://orbi.uliege.be/bitstream/2268/338069/1/_OCEAN%20NEJM%2008NOV2025.pdf#page=7"
+      "original_numeric_cells": "https://orbi.uliege.be/bitstream/2268/338069/1/_OCEAN%20NEJM%2008NOV2025.pdf#page=7",
+      "denominator_source": {
+        "paper": "paper-studio.html#ocean-group-totals",
+        "crop": "ocean-denominators.webp",
+        "crop_git_blob": "fb48c0a2c8c9be11357f861847761c423554cf09",
+        "locator": "OCEAN Table 2 column headers, PDF page 7: randomized N=641 rivaroxaban, N=643 aspirin"
+      },
+      "original_row_locator": "Event numerators, percentages, and reported risk ratio with interval are in the marked result-row crop separately from randomized group totals.",
+      "marked_native_pixels": {
+        "group_sizes": [
+          [
+            89,
+            10
+          ],
+          [
+            205,
+            10
+          ]
+        ],
+        "event_numerators": [
+          [
+            32,
+            13
+          ],
+          [
+            130,
+            13
+          ]
+        ],
+        "risk_ratio_and_interval": [
+          [
+            239,
+            13
+          ],
+          [
+            295,
+            13
+          ],
+          [
+            369,
+            13
+          ]
+        ]
+      }
     },
     {
       "id": "O2",
@@ -32,7 +75,50 @@
       "analysis": "analysis.html#primary-proof",
       "crop": "ocean-primary.webp",
       "crop_git_blob": "7d24ed162bd34e7d945ea624f3c6453624050a24",
-      "original_numeric_cells": "https://orbi.uliege.be/bitstream/2268/338069/1/_OCEAN%20NEJM%2008NOV2025.pdf#page=7"
+      "original_numeric_cells": "https://orbi.uliege.be/bitstream/2268/338069/1/_OCEAN%20NEJM%2008NOV2025.pdf#page=7",
+      "denominator_source": {
+        "paper": "paper-studio.html#ocean-group-totals",
+        "crop": "ocean-denominators.webp",
+        "crop_git_blob": "fb48c0a2c8c9be11357f861847761c423554cf09",
+        "locator": "OCEAN Table 2 column headers, PDF page 7: randomized N=641 rivaroxaban, N=643 aspirin"
+      },
+      "original_row_locator": "Event numerators, percentages, and reported risk ratio with interval are in the marked result-row crop separately from randomized group totals.",
+      "marked_native_pixels": {
+        "group_sizes": [
+          [
+            89,
+            10
+          ],
+          [
+            205,
+            10
+          ]
+        ],
+        "event_numerators": [
+          [
+            32,
+            13
+          ],
+          [
+            130,
+            13
+          ]
+        ],
+        "risk_ratio_and_interval": [
+          [
+            240,
+            13
+          ],
+          [
+            296,
+            13
+          ],
+          [
+            369,
+            13
+          ]
+        ]
+      }
     },
     {
       "id": "O3",
