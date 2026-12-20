@@ -133,6 +133,47 @@
       "support": "https://pubmed.ncbi.nlm.nih.gov/42246672/#abstract",
       "paper": "paper-studio.html#infinity-scope",
       "status": "Context only. No subgroup estimate, independent validation, new eligible trial, or pooling; linked abstract, no rehosted image."
+    },
+    {
+      "id": "R11A",
+      "trial": "FIDELIO-DKD",
+      "claim": "First nonfatal myocardial infarction: finerenone 70/2833 vs placebo 87/2841; reported HR 0.796 (95% CI 0.581–1.090), standalone lower analysis row, not composite-trigger events.",
+      "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215341Orig1s000IntegratedR.pdf#page=51",
+      "source_location": "FIDELIO FDA · Table 19 lower standalone row, PDF p. 51",
+      "sourceLabels": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "receipt": "finerenone-nonfatal-mi-source.json",
+      "paper": "paper-studio.html#paper-nonfatal-mi",
+      "extraction": "extraction.html#finerenone-nonfatal-mi",
+      "status": "provisional descriptive standalone result; no pooling, equivalence or independent human verification"
+    },
+    {
+      "id": "R11B",
+      "trial": "FIGARO-DKD",
+      "claim": "First nonfatal myocardial infarction: finerenone 103/3686 vs placebo 102/3666; reported HR 0.99 (95% CI 0.76–1.31) as printed by EMA. Keep upper bound source-specific; do not average or silently replace with 1.32.",
+      "source": "https://www.ema.europa.eu/en/documents/variation-report/kerendia-h-c-5200-ii-0001-g-epar-assessment-report-variation_en.pdf#page=74",
+      "source_location": "FIGARO EMA · Table 19, PDF p. 74",
+      "sourceLabels": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "receipt": "finerenone-nonfatal-mi-source.json",
+      "paper": "paper-studio.html#paper-nonfatal-mi",
+      "extraction": "extraction.html#finerenone-nonfatal-mi",
+      "status": "provisional descriptive standalone result; no pooling, equivalence or independent human verification",
+      "alternate_presentation": {
+        "source": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=fc726765-5d5a-4d6e-b037-b847bda9fb7c&type=display",
+        "locator": "US prescribing information Table 5",
+        "status": "Upper bound 1.32 as displayed; not a correction or an input to this trace."
+      }
     }
   ]
 }
