@@ -1,0 +1,130 @@
+{
+  "version": "2026-12-20-v1",
+  "trial": "INSPECTOR",
+  "endpoint": "Reported QT prolonged adverse events through day 29",
+  "status": "candidate; not pooled; no independent human verification",
+  "rights": "CC BY 4.0 as corrected; narrowly cropped and annotated.",
+  "interpretation_boundary": "The table reports people with an adverse event coded as electrocardiogram QT prolonged through day 29. It is not a count over a specific QTc threshold. The separate serious-event row is a different outcome; do not add it. The background-only control is shared; no independent parallel pairwise pool, causal claim or safety equivalence.",
+  "fields": [
+    {
+      "label": "I1",
+      "field": "DP alone · participants with the coded event",
+      "reported_display": "4 (8%)",
+      "source": {
+        "locator": "INSPECTOR · Table 3 upper day‑29 block, PDF p. 7",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/pdf/#page=7",
+        "pdf_page": 7,
+        "pdf_sha256": "0ff6d9662829214d9ef9a344bc0dfc450689b2c67e542279db2512df02209839"
+      },
+      "crop_points": [
+        [
+          362,
+          188.3,
+          390,
+          199.2
+        ]
+      ],
+      "status": "candidate; no independent human verification"
+    },
+    {
+      "label": "I2",
+      "field": "DP alone · safety N",
+      "reported_display": "50",
+      "source": {
+        "locator": "INSPECTOR · Table 3 upper day‑29 block, PDF p. 7",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/pdf/#page=7",
+        "pdf_page": 7,
+        "pdf_sha256": "0ff6d9662829214d9ef9a344bc0dfc450689b2c67e542279db2512df02209839"
+      },
+      "crop_points": [
+        [
+          362,
+          142,
+          385,
+          152
+        ]
+      ],
+      "status": "candidate; no independent human verification"
+    },
+    {
+      "label": "I3",
+      "field": "Tafenoquine + DP · participants with the coded event",
+      "reported_display": "6 (12%)",
+      "source": {
+        "locator": "INSPECTOR · Table 3 upper day‑29 block, PDF p. 7",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/pdf/#page=7",
+        "pdf_page": 7,
+        "pdf_sha256": "0ff6d9662829214d9ef9a344bc0dfc450689b2c67e542279db2512df02209839"
+      },
+      "crop_points": [
+        [
+          415,
+          188.3,
+          447,
+          199.2
+        ]
+      ],
+      "status": "candidate; no independent human verification"
+    },
+    {
+      "label": "I4",
+      "field": "Tafenoquine + DP · safety N",
+      "reported_display": "50",
+      "source": {
+        "locator": "INSPECTOR · Table 3 upper day‑29 block, PDF p. 7",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/pdf/#page=7",
+        "pdf_page": 7,
+        "pdf_sha256": "0ff6d9662829214d9ef9a344bc0dfc450689b2c67e542279db2512df02209839"
+      },
+      "crop_points": [
+        [
+          415,
+          142,
+          438,
+          152
+        ]
+      ],
+      "status": "candidate; no independent human verification"
+    },
+    {
+      "label": "I5",
+      "field": "Primaquine + DP · participants with the coded event",
+      "reported_display": "2 (4%)",
+      "source": {
+        "locator": "INSPECTOR · Table 3 upper day‑29 block, PDF p. 7",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/pdf/#page=7",
+        "pdf_page": 7,
+        "pdf_sha256": "0ff6d9662829214d9ef9a344bc0dfc450689b2c67e542279db2512df02209839"
+      },
+      "crop_points": [
+        [
+          486,
+          188.3,
+          512,
+          199.2
+        ]
+      ],
+      "status": "candidate; no independent human verification"
+    },
+    {
+      "label": "I6",
+      "field": "Primaquine + DP · safety N",
+      "reported_display": "50",
+      "source": {
+        "locator": "INSPECTOR · Table 3 upper day‑29 block, PDF p. 7",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/pdf/#page=7",
+        "pdf_page": 7,
+        "pdf_sha256": "0ff6d9662829214d9ef9a344bc0dfc450689b2c67e542279db2512df02209839"
+      },
+      "crop_points": [
+        [
+          486,
+          142,
+          508,
+          152
+        ]
+      ],
+      "status": "candidate; no independent human verification"
+    }
+  ]
+}

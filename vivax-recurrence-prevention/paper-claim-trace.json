@@ -3,24 +3,28 @@
   "claims": [
     {
       "id": "S1",
+      "paper": "paper-studio.html#methods",
       "statement": "244 PubMed / 72 ClinicalTrials.gov focused accessions; no human screening claim",
       "source": "focused-search.html",
       "status": "search receipt"
     },
     {
       "id": "E1",
+      "paper": "paper-studio.html#results",
       "statement": "960 randomized, 901 day-15 analysis; 25/15/19 losses",
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13215974.1/PMC13215974.1.pdf#page=5",
       "status": "clinical trial flow, pending independent verification"
     },
     {
       "id": "E2",
+      "paper": "paper-studio.html#results",
       "statement": "EFFORT HR .66 and .64; 97.55% intervals; neither meets adjusted .0245",
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13215974.1/PMC13215974.1.pdf#page=7",
       "status": "published values, no adjudication"
     },
     {
       "id": "H1",
+      "paper": "paper-studio.html#effort-serious-result",
       "statement": "EFFORT Table 3 serious adverse-event reports in printed order: 3, 0, 1. The fatal event in the third arm was assessed as unrelated to treatment.",
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13215974.1/PMC13215974.1.pdf#page=9",
       "source_location": "Table 3, All serious adverse events row and group headers; Results for attribution",
@@ -31,12 +35,15 @@
     },
     {
       "id": "I1",
+      "paper": "paper-studio.html#results",
+      "extraction": "extraction.html#inspector",
       "statement": "INSPECTOR primary HR .444 [.285,.693]; separate post-hoc active odds ratio 4.57 [1.75,11.97]",
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10533414.1/PMC10533414.1.pdf#page=6",
       "status": "different outcomes/scales, no pooling"
     },
     {
       "id": "G1",
+      "paper": "paper-studio.html#gather-benchmark-result",
       "statement": "GATHER-only FDA micro-ITT recurrence HR 0.984 (95% CI 0.577–1.678), tafenoquine vs primaquine, separate from six-month recurrence-free Kaplan–Meier percentages 72.7% and 75.1%, analysis group sizes 166 and 85.",
       "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf#page=100",
       "source_location": "FDA Table 40, PDF page 100/printed 99; journal Efficacy, Supplement Table S18 and Fig S6",
@@ -47,6 +54,7 @@
     },
     {
       "id": "B1",
+      "paper": "paper-studio.html#gather-benchmark-result",
       "statement": "Cochrane 2020 reported six-month recurrence RR 1.04 (95% CI 0.80–1.34), three cohorts and 747 participants. GATHER overlaps; this is not independent replication of a trial-only HR.",
       "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8094590/",
       "source_location": "Included studies; Summary of findings 2; Analysis 2.1 and Figure 4",
@@ -55,6 +63,7 @@
     },
     {
       "id": "L1",
+      "paper": "paper-studio.html#limitations",
       "statement": "Risk of bias and GRADE verification remain outstanding",
       "source": "risk-of-bias.html",
       "status": "no human judgment"
@@ -80,6 +89,19 @@
       "crop": "effort-hb-large-falls.png",
       "timing_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
       "timing_location": "Appendix 1, Table S20, printed p. 65"
+    },
+    {
+      "id": "P1",
+      "statement": "DETECTIVE Part 1 six-month Kaplan–Meier freedom from recurrence: selected 300 mg tafenoquine group 89.2% (95% CI 77–95), n=57; primaquine group 77.3% (95% CI 63–87), n=50. No direct comparative inference. Both groups received background chloroquine.",
+      "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf#page=79",
+      "source_location": "Table 22 continued, PDF p. 79, printed p. 78, selected active-arm columns",
+      "crop": "detective1-table22-marked.webp",
+      "receipt": "detective1-table22-receipt.json",
+      "paper": "paper-studio.html#detective1-draft-result",
+      "analysis": "analysis.html#detective1-km-plot",
+      "extraction": "extraction.html#detective1-recurrence",
+      "status": "Published source estimates; no pooling, no observed counts or human sign-off. Distinct cohort from DETECTIVE Part 2.",
+      "context_source": "https://www.tga.gov.au/sites/default/files/auspar-tafenoquine-as-succinate-181115-cer.pdf#page=46"
     }
   ]
 }
