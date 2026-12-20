@@ -13,7 +13,14 @@
       "paper": "paper-studio.html#results",
       "statement": "Week-72 unfavourable clinical outcome: BPaLM 16/137 vs standard care 56/137; RD −29.2 pp (96.6% CI −39.8 to −18.6)",
       "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
-      "status": "paper Table 2; independent verification pending"
+      "status": "paper Table 2; independent verification pending",
+      "marked_source": "paper-studio.html#practecal-week72-marked-results",
+      "visible_crop": "practecal-table2.webp",
+      "marked_fields": [
+        "Unfavourable outcomes in each treatment group",
+        "Adjusted risk difference and 96.6% confidence interval"
+      ],
+      "denominator_source": "paper-studio.html#practecal-assessable-population"
     },
     {
       "id": "E1-DEF",
