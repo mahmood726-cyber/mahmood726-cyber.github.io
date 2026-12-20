@@ -1,0 +1,106 @@
+{
+  "trial": "COAPT",
+  "outcome": "12-month Kaplan–Meier freedom from the primary composite device-safety endpoint",
+  "status": "provisional; human verification pending; not a randomized safety contrast",
+  "source": {
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S028B.pdf",
+    "sha256": "5c10d54693e57de49147ebc39874b742395faf04b756ae7fbcca0a2f87189045",
+    "edition": "FDA SSED P100009/S028",
+    "population": "p. 11, Table 3 and footnote",
+    "estimate": "p. 16 Primary Safety Endpoint; p. 17 Figure 4",
+    "table5": "p. 17, component breakdown only"
+  },
+  "crops": [
+    {
+      "k": "A",
+      "page": 11,
+      "term": "293",
+      "clip": [
+        410,
+        347,
+        475,
+        376
+      ],
+      "units": "PDF points, top-left",
+      "renderScale": 2
+    },
+    {
+      "k": "B",
+      "page": 11,
+      "term": "an attempted implant procedure",
+      "clip": [
+        195,
+        366,
+        362,
+        378
+      ],
+      "units": "PDF points, top-left",
+      "renderScale": 2
+    },
+    {
+      "k": "C",
+      "page": 11,
+      "term": "administration of anesthesia",
+      "clip": [
+        285,
+        384,
+        429,
+        396
+      ],
+      "units": "PDF points, top-left",
+      "renderScale": 2
+    },
+    {
+      "k": "D",
+      "page": 16,
+      "term": "96.6%",
+      "clip": [
+        435,
+        645,
+        480,
+        657
+      ],
+      "units": "PDF points, top-left",
+      "renderScale": 2
+    },
+    {
+      "k": "E",
+      "page": 16,
+      "term": "94.8%",
+      "clip": [
+        200,
+        659,
+        247,
+        671
+      ],
+      "units": "PDF points, top-left",
+      "renderScale": 2
+    },
+    {
+      "k": "F",
+      "page": 16,
+      "term": "88%",
+      "clip": [
+        87,
+        673,
+        117,
+        685
+      ],
+      "units": "PDF points, top-left",
+      "renderScale": 2
+    },
+    {
+      "k": "G",
+      "page": 17,
+      "term": "Figure 4: Kaplan-Meier Curve",
+      "clip": [
+        106,
+        85,
+        536,
+        101
+      ],
+      "units": "PDF points, top-left",
+      "renderScale": 2
+    }
+  ]
+}
