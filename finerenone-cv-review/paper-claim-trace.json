@@ -99,10 +99,40 @@
       "status": "separate endpoint; no pooling or independent human source verification"
     },
     {
+      "id": "R10",
+      "claim": "Reported preferred-term treatment-emergent acute kidney injury: FIGARO-DKD finerenone 91/3683 vs placebo 98/3658; FIDELIO-DKD 129/2827 vs 136/2831, treated safety populations.",
+      "source": "https://www.ema.europa.eu/en/documents/variation-report/kerendia-h-c-5200-ii-0001-g-epar-assessment-report-variation_en.pdf#page=138",
+      "source_location": "EMA/41550/2023 Table 50 PDF p. 138, PT Acute kidney injury, safety analysis populations",
+      "crop": "fin-aki-table50-marked.webp",
+      "receipt": "fin-aki-source-receipt.json",
+      "paper": "paper-studio.html#aki-summary",
+      "extraction": "extraction.html#aki-exact-cells",
+      "status": "Provisional. Observation periods not harmonized. Not an adjudicated or lab-defined event, pooled estimate, equivalence claim or human verification.",
+      "analysis": "analysis.html#aki-safety-plot"
+    },
+    {
+      "id": "S2",
+      "claim": "ARTS-DN Japan was a phase 2 dose-ranging study with a day-90 albuminuria endpoint; PMDA Table 26 describes adverse-event collection from first dose through three days after last dose. It does not contribute to the candidate long-term cardiovascular outcome synthesis.",
+      "source": "https://www.pmda.go.jp/files/000264058.pdf#page=50",
+      "source_location": "Table 26 and the preceding collection-window paragraph",
+      "support": "https://pubmed.ncbi.nlm.nih.gov/28025025/",
+      "paper": "paper-studio.html#arts-dn-japan-scope",
+      "status": "Study-scope context only; no extracted safety effect or human eligibility adjudication."
+    },
+    {
       "id": "L1",
       "claim": "Formal screening, independent verification, RoB 2 and GRADE not completed",
       "source": "risk-of-bias.html",
       "status": "unadjudicated"
+    },
+    {
+      "id": "B-INFINITY",
+      "claim": "Broader three-trial INFINITY IPD analysis overlaps both diabetic-CKD parents and adds FIND-CKD without diabetes. Its main composite is heart-failure hospitalisation or cardiovascular death, not the four-component endpoint in this review.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42248158/#abstract",
+      "source_location": "Indexed abstract, Methods; FIND-CKD indexed abstract, Background and Methods",
+      "support": "https://pubmed.ncbi.nlm.nih.gov/42246672/#abstract",
+      "paper": "paper-studio.html#infinity-scope",
+      "status": "Context only. No subgroup estimate, independent validation, new eligible trial, or pooling; linked abstract, no rehosted image."
     }
   ]
 }
