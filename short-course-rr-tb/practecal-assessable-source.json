@@ -1,0 +1,45 @@
+{
+  "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf",
+  "doi": "10.1016/S2213-2600(23)00389-2",
+  "pdf_sha256": "dbc0888b5e75ff985435fb2599ab771654a345d0193941d90d3e75a2542e597a",
+  "license": "CC BY 4.0",
+  "crops": [
+    {
+      "label": "E2A",
+      "pdf_page": 6,
+      "source_location": "Six standard-care participants switched",
+      "crop_points_top_left": [
+        342,
+        678,
+        563,
+        729
+      ],
+      "scale": 2
+    },
+    {
+      "label": "E2B",
+      "pdf_page": 7,
+      "source_location": "BPaLM primary mITT header: 138",
+      "crop_points_top_left": [
+        43,
+        171,
+        226,
+        197
+      ],
+      "scale": 2
+    },
+    {
+      "label": "E2C",
+      "pdf_page": 7,
+      "source_location": "One BPaLM outcome not assessable",
+      "crop_points_top_left": [
+        43,
+        239,
+        226,
+        252
+      ],
+      "scale": 2
+    }
+  ],
+  "status": "Source documentation only; not human verification."
+}

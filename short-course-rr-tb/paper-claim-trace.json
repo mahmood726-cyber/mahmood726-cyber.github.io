@@ -17,10 +17,28 @@
     },
     {
       "id": "E2",
-      "paper": "paper-studio.html#results",
-      "statement": "Six standard-care participants switched after recruitment stopped and were excluded from main mITT; one BPaLM outcome non-assessable",
+      "paper": "paper-studio.html#analysis-population-e2a",
+      "statement": "Six standard-care participants switched to BPaLM after enrolment stopped and were excluded from the primary mITT analysis.",
       "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=6",
-      "status": "paper Results p.6 and Table 2 p.7"
+      "source_location": "Results, PDF p. 6; Figure 1; mITT explicitly named in Discussion PDF p. 11",
+      "sourceLabels": [
+        "E2A"
+      ],
+      "receipt": "practecal-assessable-source.json",
+      "status": "as reported; independent source verification pending"
+    },
+    {
+      "id": "E2B",
+      "paper": "paper-studio.html#analysis-population-e2b",
+      "statement": "The primary mITT analysis includes 137 standard-care and 138 BPaLM participants; zero and one are non-assessable, respectively, giving 137 assessable per arm.",
+      "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
+      "source_location": "Table 2 primary mITT group headers and Number non-assessable row, PDF p. 7",
+      "sourceLabels": [
+        "E2B",
+        "E2C"
+      ],
+      "receipt": "practecal-assessable-source.json",
+      "status": "as reported; independent source verification pending"
     },
     {
       "id": "H1",
