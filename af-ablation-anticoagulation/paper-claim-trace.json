@@ -3,9 +3,14 @@
   "claims": [
     {
       "id": "S1",
-      "statement": "140 PubMed and 75 ClinicalTrials.gov focused accessions; 200 not linked to prepared cards",
-      "source": "screening.html",
-      "status": "not screened or excluded"
+      "statement": "Focused source accessions: PubMed 140 (5 linked, 135 not linked) and ClinicalTrials.gov 75 (10 linked, 65 not linked), total 215 (15 linked, 200 not linked).",
+      "source": "focused-screening-queue.html#queue",
+      "status": "Prepared evidence/practice link status only. Does not measure independent human screening, eligibility, abstracts read, or total studies. No unlinked accession excluded.",
+      "source_location": "Record-by-record table, data-source and data-card attributes; 215 unique ids within source.",
+      "search_receipt": "https://github.com/mahmood726-cyber/e156-ecosystem-starter/blob/d906e6f915239bf15fe539e3247d2323a3b9f983/docs/scheduled-research/2026-12-18/af-focused-search-receipt.json",
+      "paper": "paper-studio.html#focused-disposition",
+      "search_run_date": "2026-12-17",
+      "inventory_release_date": "2026-12-18"
     },
     {
       "id": "O1",
