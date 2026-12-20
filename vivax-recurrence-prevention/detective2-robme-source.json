@@ -1,0 +1,55 @@
+{
+  "trial": "DETECTIVE Part 2",
+  "nct": "NCT01376167",
+  "status": "result availability only; no ROB-ME rating or new synthesis entry",
+  "registry": {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT01376167",
+    "lastUpdatePosted": "2018-04-23",
+    "sha256": "632ebe60e60338499748f668b84503b4f47f06e9b1769cf4ebcef272fa14f216",
+    "planned": "/protocolSection/outcomesModule/primaryOutcomes/0",
+    "posted": "/resultsSection/outcomeMeasuresModule/outcomeMeasures/0",
+    "valueLocator": "/classes/0/categories/0/measurements",
+    "denominatorLocator": "/denoms/0/counts",
+    "groupMap": {
+      "OG000": [
+        "chloroquine-only",
+        35,
+        133
+      ],
+      "OG001": [
+        "tafenoquine + chloroquine",
+        155,
+        260
+      ],
+      "OG002": [
+        "primaquine + chloroquine",
+        83,
+        129
+      ]
+    },
+    "modelLocator": "/analyses/0 and /analyses/1, each active vs chloroquine alone"
+  },
+  "fda": {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf#page=89",
+    "locator": "Table 30, PDF p. 89, Part 2 micro-ITT, D0 and D3 active arms",
+    "receipt": "detective2-table30-receipt.json",
+    "image": "detective2-table30-marked.webp",
+    "kaplanMeier": {
+      "tafenoquine": [
+        62.4,
+        54.9,
+        69
+      ],
+      "primaquine": [
+        69.6,
+        60.2,
+        77.1
+      ]
+    }
+  },
+  "indexedReport": "https://pubmed.ncbi.nlm.nih.gov/30650322/#abstract",
+  "bounds": [
+    "Registry reports counts; FDA recurrence-free proportions are Kaplan–Meier estimates, not division.",
+    "Trial cohort distinct from Part 1 and overlapping with pooled GATHER + DETECTIVE results."
+  ]
+}
