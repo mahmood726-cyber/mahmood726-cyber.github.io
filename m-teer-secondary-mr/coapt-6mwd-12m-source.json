@@ -1,0 +1,70 @@
+{
+  "version": "2026-12-20-v1",
+  "trial": "COAPT",
+  "endpoint": "Change from baseline in six-minute walk distance",
+  "status": "candidate; not pooled; no independent human verification",
+  "rights": "Original FDA public regulatory numeric-cell crops; source and modifications identified.",
+  "interpretation_boundary": "Adjusted least-squares mean change at 12 months, in metres. The FDA methods describe ANCOVA and worst-outcome imputation for heart-failure death before 12 months. These are not survivor-only means or randomized denominator counts. This is one reported adjusted between-arm estimate, not a pooled effect.",
+  "fields": [
+    {
+      "label": "W1",
+      "field": "Device · adjusted mean change",
+      "reported_display": "−2.17 m; SE 9.12; 95% CI −20.10 to 15.76",
+      "source": {
+        "locator": "FDA · Table 7 row 5, PDF p. 20",
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S028B.pdf#page=20",
+        "pdf_page": 20,
+        "pdf_sha256": "5c10d54693e57de49147ebc39874b742395faf04b756ae7fbcca0a2f87189045"
+      },
+      "crop_points": [
+        [
+          187,
+          354,
+          265,
+          394
+        ]
+      ],
+      "status": "candidate; no independent human verification"
+    },
+    {
+      "label": "W2",
+      "field": "Control · adjusted mean change",
+      "reported_display": "−60.03 m; SE 8.99; 95% CI −77.69 to −42.36",
+      "source": {
+        "locator": "FDA · Table 7 row 5, PDF p. 20",
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S028B.pdf#page=20",
+        "pdf_page": 20,
+        "pdf_sha256": "5c10d54693e57de49147ebc39874b742395faf04b756ae7fbcca0a2f87189045"
+      },
+      "crop_points": [
+        [
+          273,
+          352,
+          341,
+          401
+        ]
+      ],
+      "status": "candidate; no independent human verification"
+    },
+    {
+      "label": "W3",
+      "field": "Adjusted difference · device minus control",
+      "reported_display": "+57.86 m; 95% CI 32.67 to 83.05",
+      "source": {
+        "locator": "FDA · Table 7 row 5, PDF p. 20",
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S028B.pdf#page=20",
+        "pdf_page": 20,
+        "pdf_sha256": "5c10d54693e57de49147ebc39874b742395faf04b756ae7fbcca0a2f87189045"
+      },
+      "crop_points": [
+        [
+          349,
+          359,
+          419,
+          394
+        ]
+      ],
+      "status": "candidate; no independent human verification"
+    }
+  ]
+}

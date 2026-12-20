@@ -1,0 +1,116 @@
+{
+  "version": "2026-12-20-v1",
+  "trial": "ODIn-AF",
+  "endpoint": "Reported bleeding by assigned arm at 12 months",
+  "status": "candidate; not pooled; no independent human verification",
+  "rights": "CC BY 4.0; tightly cropped and labelled.",
+  "interpretation_boundary": "Randomized-arm secondary outcome. Footnote b classifies all observed bleeds as minor. Not the as-treated serious-event result, not clinically relevant nonmajor bleeding, and not evidence of equivalent safety.",
+  "fields": [
+    {
+      "label": "O1",
+      "field": "Assigned continuation · people with bleeding",
+      "reported_display": "2 (2.0%)",
+      "source": {
+        "locator": "ODIn-AF · Table 2, PDF p. 9",
+        "url": "https://link.springer.com/content/pdf/10.1007/s00392-023-02319-9.pdf#page=9",
+        "pdf_page": 9,
+        "pdf_sha256": "0cbcf0d85ad757700629c5e49d59f8f8d80a7414227a1ee27db1eeeb93c1e93a"
+      },
+      "crop_points": [
+        [
+          364,
+          187,
+          393,
+          196.9
+        ]
+      ],
+      "status": "candidate; no independent human verification"
+    },
+    {
+      "label": "O2",
+      "field": "Assigned continuation · randomized group",
+      "reported_display": "99",
+      "source": {
+        "locator": "ODIn-AF · Table 2, PDF p. 9",
+        "url": "https://link.springer.com/content/pdf/10.1007/s00392-023-02319-9.pdf#page=9",
+        "pdf_page": 9,
+        "pdf_sha256": "0cbcf0d85ad757700629c5e49d59f8f8d80a7414227a1ee27db1eeeb93c1e93a"
+      },
+      "crop_points": [
+        [
+          398,
+          74,
+          428,
+          84
+        ]
+      ],
+      "status": "candidate; no independent human verification"
+    },
+    {
+      "label": "O3",
+      "field": "Assigned withdrawal · people with bleeding",
+      "reported_display": "1 (1.0%)",
+      "source": {
+        "locator": "ODIn-AF · Table 2, PDF p. 9",
+        "url": "https://link.springer.com/content/pdf/10.1007/s00392-023-02319-9.pdf#page=9",
+        "pdf_page": 9,
+        "pdf_sha256": "0cbcf0d85ad757700629c5e49d59f8f8d80a7414227a1ee27db1eeeb93c1e93a"
+      },
+      "crop_points": [
+        [
+          432,
+          187,
+          461,
+          196.9
+        ]
+      ],
+      "status": "candidate; no independent human verification"
+    },
+    {
+      "label": "O4",
+      "field": "Assigned withdrawal · randomized group",
+      "reported_display": "101",
+      "source": {
+        "locator": "ODIn-AF · Table 2, PDF p. 9",
+        "url": "https://link.springer.com/content/pdf/10.1007/s00392-023-02319-9.pdf#page=9",
+        "pdf_page": 9,
+        "pdf_sha256": "0cbcf0d85ad757700629c5e49d59f8f8d80a7414227a1ee27db1eeeb93c1e93a"
+      },
+      "crop_points": [
+        [
+          467,
+          74,
+          502,
+          84
+        ]
+      ],
+      "status": "candidate; no independent human verification"
+    },
+    {
+      "label": "O5",
+      "field": "Footnote b · observed bleeds",
+      "reported_display": "Graded minor",
+      "source": {
+        "locator": "ODIn-AF · Table 2 footnote b, PDF p. 8",
+        "url": "https://link.springer.com/content/pdf/10.1007/s00392-023-02319-9.pdf#page=8",
+        "pdf_page": 8,
+        "pdf_sha256": "0cbcf0d85ad757700629c5e49d59f8f8d80a7414227a1ee27db1eeeb93c1e93a"
+      },
+      "crop_points": [
+        [
+          512,
+          584,
+          546,
+          596
+        ],
+        [
+          303,
+          596,
+          335,
+          609
+        ]
+      ],
+      "status": "candidate; no independent human verification"
+    }
+  ]
+}
