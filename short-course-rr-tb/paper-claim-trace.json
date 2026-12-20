@@ -48,6 +48,40 @@
       "status": "as reported; separate from grade ≥3; not exact week-76 timing, treatment attribution, equivalence or pooled result; independent human verification pending"
     },
     {
+      "id": "H5",
+      "statement": "Week-108 serious or grade 3 or higher adverse event: BPaLM 35/151 (58 events) vs standard care 75/151 (127 events); reported unadjusted difference −26.5 percentage points (96.6% CI −37.8 to −15.2).",
+      "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=9",
+      "source_location": "Table 3, week-108 section and footnote",
+      "paper": "paper-studio.html#practecal-108-result",
+      "extraction": "extraction.html#safety108",
+      "analysis": "analysis.html#practecal108-plot",
+      "status": "provisional; treatment received, post-switch events excluded; same cohort as week 72, no independent sign-off"
+    },
+    {
+      "id": "STREAM132-RD",
+      "statement": "STREAM Stage 2 concurrent six-month regimen versus nine-month control: week-132 estimated probability of an unfavourable outcome 9.8% (95% CI 4.6–14.9; mITT n=134) versus 32.5% (23.7–40.2; n=127); the reported control-minus-six-month difference is +22.8 percentage points (13.7–32.2).",
+      "source": "https://discovery.ucl.ac.uk/id/eprint/10198450/1/STREAM2_long_term.pdf#page=8",
+      "source_location": "Table 2, concurrent 6-month group and 9-month control",
+      "paper": "paper-studio.html#stream132-result",
+      "extraction": "extraction.html#stream132",
+      "analysis": "analysis.html#stream132-plot",
+      "crop": "stream132-marked.webp",
+      "receipt": "stream132-source-receipt.json",
+      "status": "provisional estimate, not a crude risk or independent from the week-76 cohort; independent human source verification pending"
+    },
+    {
+      "id": "STREAM132-HR",
+      "statement": "STREAM Stage 2 time from randomization to unfavourable outcome in the same concurrent comparison: nine-month control versus six-month regimen HR 3.67 (95% CI 1.97–6.85).",
+      "source": "https://discovery.ucl.ac.uk/id/eprint/10198450/1/STREAM2_long_term.pdf#page=9",
+      "source_location": "Figure 2A right panel, not Figure 2B",
+      "paper": "paper-studio.html#stream132-hazard-result",
+      "extraction": "extraction.html#stream132-hazard-check",
+      "analysis": "analysis.html#stream132-hazard",
+      "crop": "stream132-fig2a-marked.webp",
+      "receipt": "stream132-fig2a-receipt.json",
+      "status": "provisional; same participants as fixed-time row, not another trial or pooled result; independent human source verification pending"
+    },
+    {
       "id": "L1",
       "statement": "Independent risk-of-bias and certainty judgments not complete",
       "source": "risk-of-bias.html",

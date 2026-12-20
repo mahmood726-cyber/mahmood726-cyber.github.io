@@ -59,6 +59,33 @@
       "original": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=9",
       "asset_sha256": "c7e8b74c717d01d2e4f7d269bb8b9506e1a18bf5798b68d3bb8e2a79c096fe03",
       "count_rd": -25.16556291390728
+    },
+    {
+      "id": "practecal108-plot",
+      "title": "At least one grade ≥3 or serious adverse event",
+      "clock": "Through week 108 after randomization",
+      "intervention": [
+        35,
+        151
+      ],
+      "control": [
+        75,
+        151
+      ],
+      "rd": -26.5,
+      "ci": [
+        -37.8,
+        -15.2
+      ],
+      "level": 96.6,
+      "table": "Table 3",
+      "page": 9,
+      "asset": "inline in analysis.html#practecal108-plot-evidence",
+      "population": "Same treatment-received safety groups as the 72-week row; events after switch excluded. The 58 and 127 episode totals are separate. No intention-to-treat, pooling, or independent human verification.",
+      "code": "108",
+      "estimate": "Reported unadjusted descriptive BPaLM minus standard-care risk difference. Confidence interval is reproduced, not recomputed.",
+      "original": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=9",
+      "count_rd": -26.490066225165563
     }
   ]
 }
