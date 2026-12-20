@@ -83,6 +83,26 @@
       "source": "https://pubmed.ncbi.nlm.nih.gov/42971252/#abstract",
       "paper": "paper-studio.html#published-comparison-scope",
       "status": "Context only. The indexed abstract does not establish a matched no-replacement RCT effect; original not rehosted."
+    },
+    {
+      "id": "A-IS",
+      "trial": "ALONE-AF",
+      "statement": "24-month ischaemic stroke: 0.3% versus 0.8%; difference −0.5 pp (95% CI −1.6 to +0.6), stopping minus continuing.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/40886309/#abstract",
+      "source_location": "Indexed abstract Results; sentence reporting the specified component, not the mixed primary composite",
+      "extraction": "extraction.html#alone-component-abstract",
+      "paper": "paper-studio.html#alone-secondary-components",
+      "status": "provisional indexed-abstract result only; no pooling, full-report verification, or independent human check"
+    },
+    {
+      "id": "A-MB",
+      "trial": "ALONE-AF",
+      "statement": "24-month major bleeding: 0 versus 5 people (1.4% in the continuing group); difference −1.4 pp (95% CI −2.6 to −0.2), stopping minus continuing.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/40886309/#abstract",
+      "source_location": "Indexed abstract Results; sentence reporting the specified component, not the mixed primary composite",
+      "extraction": "extraction.html#alone-component-abstract",
+      "paper": "paper-studio.html#alone-secondary-components",
+      "status": "provisional indexed-abstract result only; no pooling, full-report verification, or independent human check"
     }
   ]
 }
