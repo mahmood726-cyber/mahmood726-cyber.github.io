@@ -1,0 +1,61 @@
+{
+  "trial": "COAPT",
+  "nct": "NCT01626079",
+  "outcome": "NYHA functional class I or II at 12 months",
+  "status": "candidate extraction; no independent human verification, pooling or clinical recommendation",
+  "source": {
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S028B.pdf#page=20",
+    "pdfSha256": "5c10d54693e57de49147ebc39874b742395faf04b756ae7fbcca0a2f87189045",
+    "locator": "Table 7, row 7, FDA PDF page 20",
+    "cropUnits": "PDF points, origin top-left",
+    "renderScale": 2,
+    "deathHandlingFootnote": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S028B.pdf#page=21"
+  },
+  "fields": {
+    "device": {
+      "n": 237,
+      "count": 171,
+      "percent": 72.2,
+      "ci95": [
+        65.98,
+        77.76
+      ],
+      "pdfCrop": [
+        198,
+        514,
+        258,
+        575
+      ]
+    },
+    "control": {
+      "n": 232,
+      "count": 115,
+      "percent": 49.6,
+      "ci95": [
+        42.96,
+        56.19
+      ],
+      "pdfCrop": [
+        278,
+        514,
+        337,
+        575
+      ]
+    },
+    "test": {
+      "operator": "<",
+      "limit": 0.0001,
+      "pdfCrop": [
+        485,
+        535,
+        536,
+        555
+      ]
+    }
+  },
+  "limits": [
+    "Table 7 gives no contrast estimate or confidence interval; arm intervals are not a between-arm interval.",
+    "Source endpoint denominator, not all randomized and not assumed survivor-only.",
+    "Same COAPT trial; no additional independent k."
+  ]
+}
