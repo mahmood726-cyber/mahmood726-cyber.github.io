@@ -35,11 +35,41 @@
     },
     {
       "id": "I1",
-      "paper": "paper-studio.html#results",
-      "extraction": "extraction.html#inspector",
-      "statement": "INSPECTOR primary HR .444 [.285,.693]; separate post-hoc active odds ratio 4.57 [1.75,11.97]",
-      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10533414.1/PMC10533414.1.pdf#page=6",
-      "status": "different outcomes/scales, no pooling"
+      "paper": "paper-studio.html#inspector-tq-cox",
+      "source_label": "D",
+      "statement": "Tafenoquine + DP vs DP alone. Hazard ratio for relapse: 0.444 (95% CI 0.285–0.693).",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/pdf/#page=6",
+      "source_location": "Figure 2, upper-right hazard-ratio panel, TQ + DP row",
+      "existing_marked_crop": "inspector-figure2.webp",
+      "crop_git_blob": "e93fe12d0578fccb9b39f781e5756b0a65f3a004",
+      "extraction": "extraction.html#insp-D",
+      "analysis_source": "analysis.html#source-ins-tq",
+      "status": "Primary battalion-adjusted Cox estimate; these two contrasts share the same control and are not independent; no human sign-off."
+    },
+    {
+      "id": "I2",
+      "paper": "paper-studio.html#inspector-pq-cox",
+      "source_label": "E",
+      "statement": "Primaquine + DP vs DP alone. Hazard ratio for relapse: 0.258 (95% CI 0.155–0.431).",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/pdf/#page=6",
+      "source_location": "Figure 2, upper-right hazard-ratio panel, PQ + DP row",
+      "existing_marked_crop": "inspector-figure2.webp",
+      "crop_git_blob": "e93fe12d0578fccb9b39f781e5756b0a65f3a004",
+      "extraction": "extraction.html#insp-E",
+      "analysis_source": "analysis.html#source-ins-pq",
+      "status": "Secondary battalion-adjusted Cox estimate; these two contrasts share the same control and are not independent; no human sign-off."
+    },
+    {
+      "id": "I3",
+      "paper": "paper-studio.html#inspector-direct-odds",
+      "source_label": "F",
+      "statement": "Tafenoquine + DP vs primaquine + DP. Odds ratio for relapse by six months: 4.57 (95% CI 1.75–11.97).",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/pdf/#page=6",
+      "source_location": "Table 2, tafenoquine plus DP row, comparison with primaquine plus DP, adjusted odds ratio and 95% CI columns",
+      "existing_marked_crop": "inspector-table2.webp",
+      "crop_git_blob": "a3830b4737f575ee6022867ce06776a2c9e228f9",
+      "extraction": "extraction.html#insp-F",
+      "status": "Secondary randomized contrast, post hoc battalion-adjusted logistic model; not a hazard ratio and not independent of other INSPECTOR contrasts; no human sign-off."
     },
     {
       "id": "G1",
