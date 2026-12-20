@@ -1,0 +1,73 @@
+{
+  "status": "Candidate extraction; independent human verification pending; no pooling",
+  "trial": "COAPT",
+  "outcome": "12-month change from baseline in KCCQ Overall Summary Score",
+  "source": {
+    "document": "FDA SSED P100009/S028",
+    "table": "Table 7, secondary row 4",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S028B.pdf#page=20",
+    "pdf_sha256": "5c10d54693e57de49147ebc39874b742395faf04b756ae7fbcca0a2f87189045"
+  },
+  "methods": {
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S028B.pdf#page=21",
+    "analysis": "ANCOVA",
+    "imputation": "Worst clinical outcome for deaths from heart failure before 12 months",
+    "other_missingness": "not established by this source row or footnote",
+    "endpoint_group_sizes": "not reported in the row"
+  },
+  "fields": [
+    {
+      "label": "K1",
+      "arm": "M-TEER plus medical therapy",
+      "reported": "12.50 points; SE 1.82; 95% CI 8.93 to 16.08",
+      "pdf_page": 20,
+      "coordinates_pdf_points": [
+        195,
+        276,
+        260,
+        304
+      ],
+      "webp_sha256": "b36e7b6ea916b0d1d3db0224431b804b1934b975cd474acb78fcf1a1fff695e9"
+    },
+    {
+      "label": "K2",
+      "arm": "Medical therapy alone",
+      "reported": "−3.56 points; SE 1.85; 95% CI −7.21 to 0.08",
+      "pdf_page": 20,
+      "coordinates_pdf_points": [
+        274,
+        276,
+        340,
+        304
+      ],
+      "webp_sha256": "503a613ce0864196c17a5d30f20a7597f4d34fed5ac1c2cf6c4ef754ca2fa250"
+    },
+    {
+      "label": "K3",
+      "arm": "Reported between-group difference",
+      "reported": "16.07 points; 95% CI 10.97 to 21.17",
+      "pdf_page": 20,
+      "coordinates_pdf_points": [
+        348,
+        276,
+        418,
+        304
+      ],
+      "webp_sha256": "2224d326b1f2dd21a41aacee7066badedf355f3cc922be925792cca6be3075b4"
+    },
+    {
+      "label": "K4",
+      "arm": "Reported P value",
+      "reported": "P < 0.0001",
+      "pdf_page": 20,
+      "coordinates_pdf_points": [
+        486,
+        283,
+        534,
+        297
+      ],
+      "webp_sha256": "63b8f35c361968fc88650a94ee1b41da42abf003b9ec50bddd7b88a725ee2a51"
+    }
+  ],
+  "crop_coordinate_system": "PDF points, origin upper left; 216 dpi; lossless WebP"
+}
