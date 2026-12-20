@@ -102,6 +102,20 @@
       "extraction": "extraction.html#detective1-recurrence",
       "status": "Published source estimates; no pooling, no observed counts or human sign-off. Distinct cohort from DETECTIVE Part 2.",
       "context_source": "https://www.tga.gov.au/sites/default/files/auspar-tafenoquine-as-succinate-181115-cer.pdf#page=46"
+    },
+    {
+      "id": "M-SCOPE",
+      "paper": "paper-studio.html#draft-cohorts",
+      "statement": "The current manuscript draft illustrates five named cohorts and is not the final screened or included set.",
+      "source": "paper-studio.html#draft-cohorts",
+      "scope": "Editorial display inventory only; not completed eligibility, new trial discovery or a pooled study count.",
+      "cohort_sections": {
+        "EFFORT": "#effort-draft-result",
+        "INSPECTOR": "#inspector-draft-result",
+        "GATHER": "#gather-benchmark-result",
+        "DETECTIVE Part 1": "#detective1-draft-result",
+        "DETECTIVE Part 2": "#detective2-draft-result"
+      }
     }
   ]
 }
