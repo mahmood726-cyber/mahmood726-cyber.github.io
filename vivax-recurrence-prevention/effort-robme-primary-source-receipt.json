@@ -1,0 +1,47 @@
+{
+  "status": "Single evidence-map item, no human judgement or whole-synthesis conclusion.",
+  "registry": {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT04411836",
+    "last_update_posted": "2024-10-08",
+    "native_json_sha256": "650bdc73112542ccb5aff5cfaeee11825191f8922b792a1e7c711b2861a9768e",
+    "pointer": "/protocolSection/outcomesModule/primaryOutcomes/0",
+    "measure": "Incidence risk any P vivax PQ7 / PQ14",
+    "description": "The incidence risk (time to first event) of any P. vivax parasitaemia during the 6-month follow up period as determined by microscopy compared between the PQ7 arm and the control arm (PQ14).",
+    "timeFrame": "6 months",
+    "hasResults": false
+  },
+  "publication": {
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/pdf/#page=7",
+    "location": "Table 2, Any P vivax parasitaemia, HR row, 7-day high-dose primaquine vs 14-day low-dose primaquine",
+    "confidence_level_percent": 97.55,
+    "hr": 0.66,
+    "ci": [
+      0.4,
+      1.09
+    ],
+    "crop_asset": "effort-table2.png",
+    "git_blob": "7522231ca86fe1f249869b6442e19012f99e4b20",
+    "crop_viewboxes_xywh": [
+      [
+        2,
+        121,
+        226,
+        31
+      ],
+      [
+        793,
+        5,
+        151,
+        111
+      ],
+      [
+        793,
+        217,
+        151,
+        19
+      ]
+    ],
+    "license": "CC BY 4.0; original crop, labels and leaders added",
+    "notes": "Published analysis excluded patients lost before day 15. Presence of a result is verified at the stated endpoint/contrast; protocol adherence and synthesis-wide missing evidence are not established."
+  }
+}
