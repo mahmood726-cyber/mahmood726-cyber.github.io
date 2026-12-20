@@ -104,6 +104,27 @@
       "context_source": "https://www.tga.gov.au/sites/default/files/auspar-tafenoquine-as-succinate-181115-cer.pdf#page=46"
     },
     {
+      "id": "P2",
+      "cohort": "DETECTIVE Part 2 (separate phase 3 cohort; not Part 1)",
+      "trial_registry": "NCT01376167",
+      "statement": "Six-month Kaplan–Meier probability of remaining recurrence-free: 62.4% (95% CI 54.9–69.0) in the tafenoquine-plus-chloroquine arm (micro-ITT n=260) and 69.6% (60.2–77.1) in the primaquine-plus-chloroquine arm (micro-ITT n=129).",
+      "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf#page=89",
+      "source_location": "FDA NDA 210795 Table 30 PDF p. 89, printed p. 88; active-arm columns; Kaplan–Meier footnote a",
+      "source_labels": [
+        "D0: analysis group sizes",
+        "D3: Kaplan–Meier probabilities and 95% intervals"
+      ],
+      "pdf_sha256": "65ae8bfbaf7a889640835ac720e95d4cf5dbff99c9c61b53e5c53f57c2f368d9",
+      "crop": "detective2-table30-marked.webp",
+      "image_sha256": "c318f9534a4a01b9033f527a7f8b4d556190eeef31244a186e29d27a1417576b",
+      "receipt": "detective2-table30-receipt.json",
+      "paper": "paper-studio.html#detective2-draft-result",
+      "marked_source": "paper-studio.html#detective2-d3-source",
+      "analysis": "analysis.html#detective-d3-plot",
+      "extraction": "extraction.html#detective2-recurrence",
+      "status": "Published arm estimates only. Analysis group sizes are not complete follow-up or crude recurrence-free count denominators for the KM estimates. No direct comparison, noninferiority result, new pool, or human sign-off. Combined GATHER plus DETECTIVE Part 2 reuses this cohort."
+    },
+    {
       "id": "M-SCOPE",
       "paper": "paper-studio.html#draft-cohorts",
       "statement": "The current manuscript draft illustrates five named cohorts and is not the final screened or included set.",
