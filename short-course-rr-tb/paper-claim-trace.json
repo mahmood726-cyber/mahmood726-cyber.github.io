@@ -89,6 +89,21 @@
       "status": "provisional; same participants as fixed-time row, not another trial or pooled result; independent human source verification pending"
     },
     {
+      "id": "L2",
+      "paper": "paper-studio.html#outcome-adjudication",
+      "statement": "TB-PRACTECAL investigators adjudicated outcomes without masking. An independent committee reviewed difficult cases and was masked to treatment assignment when possible. The report does not quantify how often the committee was masked or establish whether referral differed by arm.",
+      "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=11",
+      "source_location": "Discussion, printed/PDF page 11, paragraph describing outcome adjudication",
+      "evidence_labels": [
+        "D4-A",
+        "D4-B",
+        "D4-C",
+        "D4-D"
+      ],
+      "worksheet": "risk-of-bias.html#d4",
+      "status": "Source clarification; no human RoB 2 judgment entered"
+    },
+    {
       "id": "L1",
       "paper": "paper-studio.html#limitations",
       "statement": "Independent risk-of-bias and certainty judgments not complete",
