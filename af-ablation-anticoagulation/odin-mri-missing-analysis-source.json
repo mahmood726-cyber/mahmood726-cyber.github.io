@@ -1,0 +1,48 @@
+{
+  "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11269394.1/PMC11269394.1.pdf",
+  "doi": "10.1007/s00392-023-02319-9",
+  "pdf_sha256": "0cbcf0d85ad757700629c5e49d59f8f8d80a7414227a1ee27db1eeeb93c1e93a",
+  "license": "CC BY 4.0",
+  "locators": [
+    {
+      "label": "M1",
+      "page_pdf": 9,
+      "location": "Figure 2 caption · available scans",
+      "phrase": "Missing values were ignored.",
+      "crop_points_top_left": [
+        439,
+        501,
+        548,
+        514
+      ],
+      "scale": 2
+    },
+    {
+      "label": "M2",
+      "page_pdf": 8,
+      "location": "Table 2 note · prespecified rule",
+      "phrase": "counted as occurrence of cerebral embolism",
+      "crop_points_top_left": [
+        302,
+        559,
+        551,
+        585
+      ],
+      "scale": 2
+    },
+    {
+      "label": "M3",
+      "page_pdf": 8,
+      "location": "Results · additional missing-as-failure analysis",
+      "phrase": "also performed",
+      "crop_points_top_left": [
+        302,
+        346,
+        547,
+        384
+      ],
+      "scale": 2
+    }
+  ],
+  "note": "PDF page 8 contains the Table 2 footnotes before the table on page 9 as well as the Results passage; page 9 contains Figure 2 and its caption. Original pixels cropped and annotated."
+}

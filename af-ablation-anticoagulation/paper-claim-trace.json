@@ -103,6 +103,20 @@
       "extraction": "extraction.html#alone-component-abstract",
       "paper": "paper-studio.html#alone-secondary-components",
       "status": "provisional indexed-abstract result only; no pooling, full-report verification, or independent human check"
+    },
+    {
+      "id": "D1-M",
+      "statement": "ODIn-AF reports available-scan analysis and an additional analysis counting missing scans as events. The Table 2 footnote is not enough to identify the handling used for every displayed statistic.",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11269394.1/PMC11269394.1.pdf#page=8",
+      "source_location": "PDF p. 8 Results and Table 2 note a; p. 9 Figure 2 caption",
+      "sourceLabels": [
+        "M1",
+        "M2",
+        "M3"
+      ],
+      "receipt": "odin-mri-missing-analysis-source.json",
+      "paper": "paper-studio.html#odin-mri-missing-analysis",
+      "status": "Source description only; no new imputed comparison, confirmed reporting error or human sign-off"
     }
   ]
 }
