@@ -18,9 +18,9 @@
       "visible_crop": "practecal-table2.webp",
       "marked_fields": [
         "Unfavourable outcomes in each treatment group",
-        "Adjusted risk difference and 96.6% confidence interval"
+        "Unadjusted risk difference and 96.6% confidence interval"
       ],
-      "denominator_source": "paper-studio.html#practecal-assessable-population"
+      "denominator_source": "paper-studio.html#analysis-population-e2b"
     },
     {
       "id": "E1-DEF",
