@@ -1,0 +1,45 @@
+{
+  "trial": "TB-PRACTECAL",
+  "nct": "NCT02589782",
+  "outcome": "Unfavourable composite at 72 weeks, BPaLM vs standard care",
+  "status": "RoB 2 D4 evidence only; not a judgement",
+  "source": {
+    "url": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=11",
+    "doi": "10.1016/S2213-2600(23)00389-2",
+    "pdfPage": 11,
+    "pdfSha256": "dbc0888b5e75ff985435fb2599ab771654a345d0193941d90d3e75a2542e597a",
+    "copyright": "CC BY 4.0",
+    "labelledCrops": {
+      "a": [
+        380,
+        335,
+        479,
+        347
+      ],
+      "b": [
+        419,
+        346,
+        478,
+        358
+      ],
+      "c": [
+        341,
+        357,
+        477,
+        369
+      ],
+      "d": [
+        261,
+        368,
+        402,
+        380
+      ]
+    },
+    "cropUnits": "PDF points (top-left)",
+    "scale": 2
+  },
+  "limitations": [
+    "Conditional treatment masking refers to the independent committee, not general adjudication.",
+    "Different outcome components can have different susceptibility to judgement; actual differential ascertainment or effect on the estimate is not established."
+  ]
+}
