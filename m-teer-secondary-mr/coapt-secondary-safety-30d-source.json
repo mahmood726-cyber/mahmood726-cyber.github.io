@@ -1,0 +1,85 @@
+{
+  "trial": "COAPT",
+  "nct": "NCT01626079",
+  "endpoint": "30-day secondary device safety composite event-free count and proportion versus performance goal",
+  "window_days": 30,
+  "population": "SA: 293 randomized to device with attempted implant, defined as administration of anaesthesia; FDA Table 3 p11",
+  "result": {
+    "event_free": 284,
+    "analysis_n": 293,
+    "percent": 96.9,
+    "lower_95_percent": 94.7,
+    "performance_goal_percent": 80
+  },
+  "source": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S028B.pdf",
+  "sha256": "5c10d54693e57de49147ebc39874b742395faf04b756ae7fbcca0a2f87189045",
+  "sources": {
+    "11": "Table 3 SA definition and footnote",
+    "21": "Table 7, endpoint #10, device-group count and lower limit",
+    "27": "Outcome #10 narrative, prespecified goal",
+    "28": "Figure 15, SA population"
+  },
+  "crops": [
+    {
+      "label": "A",
+      "page_pdf": 21,
+      "locator": "30-day composite outcome",
+      "box_points_top_left": [
+        73,
+        213,
+        197,
+        346
+      ],
+      "scale": 2
+    },
+    {
+      "label": "B",
+      "page_pdf": 21,
+      "locator": "284/293 free of the composite (96.9%)",
+      "box_points_top_left": [
+        198,
+        275,
+        255,
+        302
+      ],
+      "scale": 2
+    },
+    {
+      "label": "C",
+      "page_pdf": 21,
+      "locator": "Lower 95% confidence limit: 94.7%",
+      "box_points_top_left": [
+        426,
+        283,
+        472,
+        296
+      ],
+      "scale": 2
+    },
+    {
+      "label": "D",
+      "page_pdf": 27,
+      "locator": "Prespecified performance goal: 80%",
+      "box_points_top_left": [
+        481,
+        445,
+        505,
+        458
+      ],
+      "scale": 2
+    },
+    {
+      "label": "E",
+      "page_pdf": 11,
+      "locator": "Anaesthesia marks the attempted-implant population",
+      "box_points_top_left": [
+        291,
+        383,
+        424,
+        396
+      ],
+      "scale": 2
+    }
+  ],
+  "status": "Candidate; no human verification, randomized comparison, individual-component counts, or pooling. Distinct from 12-month primary safety KM result."
+}
