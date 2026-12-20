@@ -3,42 +3,49 @@
   "claims": [
     {
       "id": "S1",
+      "paper": "paper-studio.html#methods",
       "statement": "205 PubMed / 117 ClinicalTrials.gov focused records; screening remains incomplete",
       "source": "focused-search.html",
       "status": "search inventory only"
     },
     {
       "id": "E1",
+      "paper": "paper-studio.html#results",
       "statement": "Week-72 unfavourable clinical outcome: BPaLM 16/137 vs standard care 56/137; RD −29.2 pp (96.6% CI −39.8 to −18.6)",
       "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=7",
       "status": "paper Table 2; independent verification pending"
     },
     {
       "id": "E2",
+      "paper": "paper-studio.html#results",
       "statement": "Six standard-care participants switched after recruitment stopped and were excluded from main mITT; one BPaLM outcome non-assessable",
       "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=6",
       "status": "paper Results p.6 and Table 2 p.7"
     },
     {
       "id": "H1",
+      "paper": "paper-studio.html#results",
       "statement": "Week-72 serious or grade ≥3 adverse event: BPaLM 34/151 vs standard care 72/151; descriptive RD −25.2 pp (96.6% CI −36.4 to −13.9)",
       "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=9",
       "status": "paper Table 3; treated groups, not assignment effect"
     },
     {
       "id": "H2",
+      "paper": "paper-studio.html#methods",
       "statement": "Safety groups reflect regimen received; events after crossover excluded",
       "source": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf#page=4",
       "status": "paper Methods"
     },
     {
       "id": "H3",
+      "paper": "paper-studio.html#safety-comparison",
       "statement": "BEAT-TB grade ≥3 events: 63/202 vs 74/200, Table 3 +5.8 pp (95% CI −3.4 to 15.1). Separate window and endpoint from PRACTECAL; paper and registry windows retained separately.",
       "source": "beat-safety-source-receipt.json",
       "status": "as reported; direction not inferred from footnote; separate serious-event control count held; no pooling or human sign-off"
     },
     {
       "id": "H4",
+      "paper": "paper-studio.html#beat-mortality-result",
       "statement": "BEAT-TB deaths during treatment or follow-up: 10/202 trial strategy vs 10/200 standard care; Table 3 printed risk difference 0.0 percentage points (95% CI −4.2 to +4.3).",
       "source": "https://www.nejm.org/cms/10.1056/NEJMoa2503687/asset/9d0a6f1e-3987-482c-9faa-ef671c2bd60d/assets/images/large/nejmoa2503687_t3.jpg",
       "source_location": "Table 3, Death at any time row, two group headers, and reported difference column",
@@ -83,6 +90,7 @@
     },
     {
       "id": "L1",
+      "paper": "paper-studio.html#limitations",
       "statement": "Independent risk-of-bias and certainty judgments not complete",
       "source": "risk-of-bias.html",
       "status": "not adjudicated"

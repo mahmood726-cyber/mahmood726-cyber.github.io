@@ -1,0 +1,110 @@
+{
+  "version": "2026-12-20-v1",
+  "trial": "STREAM Stage 2",
+  "endpoint": "Severe audiometric hearing loss",
+  "status": "candidate; not pooled; no independent human verification",
+  "rights": "CC BY 4.0; tightly cropped with labels and lines added.",
+  "interpretation_boundary": "Brock grades 3–4, last visit in follow-up through week 132. The six-month and concurrent nine-month comparison uses the right-hand columns. These are not all participants with a test at exactly week 132. The reported interval crosses zero; no equivalence or pooled inference. Do not use the broader control denominator or add overlapping STREAM comparisons.",
+  "fields": [
+    {
+      "label": "H1",
+      "field": "Concurrent nine-month control · severe hearing loss",
+      "reported_display": "11 (8%)",
+      "source": {
+        "locator": "STREAM Stage 2 · Table 4 right-hand concurrent comparison, PDF p. 11",
+        "url": "https://discovery.ucl.ac.uk/id/eprint/10182050/1/STREAM2_long_term.pdf#page=11",
+        "pdf_page": 11,
+        "pdf_sha256": "c7a221d57d7c65c20bd8e036c278d5927d6d1f05bd385f051056863e8c17965a"
+      },
+      "crop_points": [
+        [
+          219,
+          223.8,
+          248,
+          236
+        ]
+      ],
+      "status": "candidate; no independent human verification"
+    },
+    {
+      "label": "H2",
+      "field": "Concurrent nine-month control · analysis N",
+      "reported_display": "136",
+      "source": {
+        "locator": "STREAM Stage 2 · Table 4 right-hand concurrent comparison, PDF p. 11",
+        "url": "https://discovery.ucl.ac.uk/id/eprint/10182050/1/STREAM2_long_term.pdf#page=11",
+        "pdf_page": 11,
+        "pdf_sha256": "c7a221d57d7c65c20bd8e036c278d5927d6d1f05bd385f051056863e8c17965a"
+      },
+      "crop_points": [
+        [
+          221,
+          155,
+          248,
+          165
+        ]
+      ],
+      "status": "candidate; no independent human verification"
+    },
+    {
+      "label": "H3",
+      "field": "Six-month regimen · severe hearing loss",
+      "reported_display": "5 (4%)",
+      "source": {
+        "locator": "STREAM Stage 2 · Table 4 right-hand concurrent comparison, PDF p. 11",
+        "url": "https://discovery.ucl.ac.uk/id/eprint/10182050/1/STREAM2_long_term.pdf#page=11",
+        "pdf_page": 11,
+        "pdf_sha256": "c7a221d57d7c65c20bd8e036c278d5927d6d1f05bd385f051056863e8c17965a"
+      },
+      "crop_points": [
+        [
+          300,
+          223.8,
+          327,
+          236
+        ]
+      ],
+      "status": "candidate; no independent human verification"
+    },
+    {
+      "label": "H4",
+      "field": "Six-month regimen · analysis N",
+      "reported_display": "143",
+      "source": {
+        "locator": "STREAM Stage 2 · Table 4 right-hand concurrent comparison, PDF p. 11",
+        "url": "https://discovery.ucl.ac.uk/id/eprint/10182050/1/STREAM2_long_term.pdf#page=11",
+        "pdf_page": 11,
+        "pdf_sha256": "c7a221d57d7c65c20bd8e036c278d5927d6d1f05bd385f051056863e8c17965a"
+      },
+      "crop_points": [
+        [
+          296,
+          155,
+          322,
+          165
+        ]
+      ],
+      "status": "candidate; no independent human verification"
+    },
+    {
+      "label": "H5",
+      "field": "Risk difference · six-month minus control",
+      "reported_display": "−4.6 percentage points; 95% CI −10.1 to +0.9",
+      "source": {
+        "locator": "STREAM Stage 2 · Table 4 right-hand concurrent comparison, PDF p. 11",
+        "url": "https://discovery.ucl.ac.uk/id/eprint/10182050/1/STREAM2_long_term.pdf#page=11",
+        "pdf_page": 11,
+        "pdf_sha256": "c7a221d57d7c65c20bd8e036c278d5927d6d1f05bd385f051056863e8c17965a"
+      },
+      "crop_points": [
+        [
+          390.8,
+          223.8,
+          465,
+          236
+        ]
+      ],
+      "status": "candidate; no independent human verification"
+    }
+  ]
+}
