@@ -33,13 +33,24 @@
       "id": "D1",
       "statement": "ODIn-AF 2/86 continuation versus 0/90 withdrawal among available 12-month MRI scans",
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11269394.1/PMC11269394.1.pdf#page=9",
-      "status": "13/11 without scans; not assigning absent events"
+      "status": "13/99 and 11/101 without final scans; observed scans only; no independent human verification",
+      "source_location": "Table 2, Figure 2 and Results; analysis restricted to participants with final scans",
+      "crops": [
+        "odin-table2.webp",
+        "odin-figure2.webp",
+        "odin-missing-mri.webp"
+      ],
+      "paper": "paper-studio.html#odin-draft-results"
     },
     {
       "id": "D2",
       "statement": "ODIn serious adverse event people 34/107 vs 18/93",
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11269394.1/PMC11269394.1.pdf#page=11",
-      "status": "treatment received; not causal assignment effect"
+      "status": "grouped after switches, not causal assignment effect; no independent human verification",
+      "source_location": "Table 3 and Results; people reporting one or more serious adverse events",
+      "crop": "odin-sae-table3.webp",
+      "extraction": "extraction.html#odin-safety",
+      "paper": "paper-studio.html#odin-draft-results"
     },
     {
       "id": "A1",

@@ -1,0 +1,36 @@
+{
+  "trial": "NCT01959425",
+  "source": "https://clinicaltrials.gov/api/v2/studies/NCT01959425",
+  "source_sha256": "f2265f0f33e3c9631038c4ff0999f735cf9f41318d093e65153d5eaea1108698",
+  "registry_version_posted": "2025-02-04",
+  "payload": "Preserved native registry snapshot; not the byte sequence used for O1–O3.",
+  "locator": "/resultsSection/outcomeMeasuresModule/outcomeMeasures/1",
+  "reporting_status": "POSTED",
+  "endpoint": "Participants with minor bleeds",
+  "definition": "Clinical bleeding not meeting the registry definition of a major haemorrhagic event",
+  "time_frame": "12 months",
+  "unit": "percentage of participants",
+  "arms": [
+    {
+      "registry_id": "OG000",
+      "assignment": "stop",
+      "participants_listed": 32,
+      "published_percent": 0,
+      "posted_bounds": [
+        0,
+        0
+      ]
+    },
+    {
+      "registry_id": "OG001",
+      "assignment": "continue",
+      "participants_listed": 31,
+      "published_percent": 3.2,
+      "posted_bounds": [
+        0.1,
+        16.7
+      ]
+    }
+  ],
+  "status": "Provisional. Source percentages, not participant counts or a comparative effect. Registry bounds are not independently validated. This definition does not identify clinically relevant nonmajor bleeding."
+}
