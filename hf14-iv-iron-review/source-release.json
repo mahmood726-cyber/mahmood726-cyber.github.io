@@ -1,0 +1,21 @@
+{
+  "review": "HF-14",
+  "corpus": "public practice and research preview only",
+  "source_commit": "4c3b0583b9cf9d9cd2ed029dd3660d26f71f6d03",
+  "files": {
+    "affirm-ahf-mortality.html": "c8979b5ae47a62d680a998285765265a1ea525342a0ccf23a43d87f05135dfae",
+    "benchmark-coverage.html": "cc63a6d3c492a600a8a7e37f58c47b4f860c918a02634b2d4255303297d91ced",
+    "confirm-hf-evidence.html": "f309c8fdd4d3806f28291760e1b071d148c3922a64c891bdcace690f1647f1c3",
+    "evidence-zoom.css": "54490e7304c2a21dab16a5104069a638700847e32e66ef5bcace86101e4dd874",
+    "evidence-zoom.js": "36f7220a75e6a21e83c0f344fbd66db7cfd9f93ec7f286befaa6e1975bb311ff",
+    "evidence.html": "59f1fb6368fb8a08387dc49ca96d70de7621a2666edc6bf93042659877351ab1",
+    "frozen-queue.html": "c5de655ad906a0573528c1760cd6b940a2acef1841e1b9948f7959d7422f1d00",
+    "fulltext-screening.html": "1a64a9408e96c4521d5c8ce29226e4525374b5c5690beb9eb4424312f49de4cd",
+    "harms-evidence.html": "dc2cf80468bb4d853f375b3716fcb24c3ab5a01ed0ab5008d769f3ad9534543a",
+    "index.html": "e9a23149ec1eea8126edc39582ac34453aba5409187b49729c7664e25d924906",
+    "outcome-evidence.html": "a3665e03152cd273f672836e5e525cb6189231a9eed632d3d511542800db28d3",
+    "paper.html": "1c513e8fc05d92b0c08573568e18c17ba8852518213dc92272f0ac6a6fb26686",
+    "practice-draft.js": "4c97398e79287e8a974a92103e21854b81c6c3a1ca4fad6c973ad06ded1c1a01",
+    "screening.html": "eba42569bc7f2ba1dbfe2f53b46dc7b906a38c63adaf07274b7ebdab80553f48"
+  }
+}
