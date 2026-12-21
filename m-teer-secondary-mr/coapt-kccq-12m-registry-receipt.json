@@ -1,0 +1,174 @@
+{
+  "source": "https://clinicaltrials.gov/api/v2/studies/NCT01626079",
+  "registry": "NCT01626079",
+  "posted": "2023-11-27",
+  "source_sha256": "0e3797616b0221dbff4f025acb968a39b2f99f053a119e07813700dfee6c07d0",
+  "array_index_base": 0,
+  "outcomes": [
+    {
+      "index": 30,
+      "title": "Change in Quality of Life (QoL) as Measured by the Kansas City Cardiomyopathy Questionnaire (KCCQ)",
+      "timeFrame": "12 months over baseline",
+      "populationDescription": "Analysis population includes subjects still active and with paired available compared to baseline.",
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "OG000",
+              "value": "237"
+            },
+            {
+              "groupId": "OG001",
+              "value": "228"
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "id": "OG000",
+          "title": "MitraClip System",
+          "description": "Percutaneous mitral valve repair using MitraClip System\n\nMitraClip System: Percutaneous mitral valve repair using MitraClip System"
+        },
+        {
+          "id": "OG001",
+          "title": "Control Group",
+          "description": "Patients with mitral regurgitation managed non-surgically based on standard hospital clinical practice."
+        }
+      ],
+      "paramType": "MEAN",
+      "dispersionType": "Standard Deviation",
+      "classes": [
+        {
+          "categories": [
+            {
+              "measurements": [
+                {
+                  "groupId": "OG000",
+                  "value": "12.5",
+                  "spread": "1.8"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "-3.6",
+                  "spread": "1.9"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 231,
+      "title": "KCCQ QoL Scores",
+      "timeFrame": "12 months",
+      "populationDescription": "All available data has been reported.",
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "OG000",
+              "value": "219"
+            },
+            {
+              "groupId": "OG001",
+              "value": "189"
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "id": "OG000",
+          "title": "MitraClip System",
+          "description": "Percutaneous mitral valve repair using MitraClip System\n\nMitraClip System: Percutaneous mitral valve repair using MitraClip System"
+        },
+        {
+          "id": "OG001",
+          "title": "Control Group",
+          "description": "Patients with mitral regurgitation managed non-surgically based on standard hospital clinical practice."
+        }
+      ],
+      "paramType": "MEAN",
+      "dispersionType": "Standard Deviation",
+      "classes": [
+        {
+          "categories": [
+            {
+              "measurements": [
+                {
+                  "groupId": "OG000",
+                  "value": "71.8",
+                  "spread": "22.2"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "60.2",
+                  "spread": "24.5"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 235,
+      "title": "Change in KCCQ QoL Scores From Baseline",
+      "timeFrame": "Between baseline and 12 months",
+      "populationDescription": "All available paired data has been reported.",
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "OG000",
+              "value": "219"
+            },
+            {
+              "groupId": "OG001",
+              "value": "188"
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "id": "OG000",
+          "title": "MitraClip System",
+          "description": "Percutaneous mitral valve repair using MitraClip System\n\nMitraClip System: Percutaneous mitral valve repair using MitraClip System"
+        },
+        {
+          "id": "OG001",
+          "title": "Control Group",
+          "description": "Patients with mitral regurgitation managed non-surgically based on standard hospital clinical practice."
+        }
+      ],
+      "paramType": "MEAN",
+      "dispersionType": "Standard Deviation",
+      "classes": [
+        {
+          "categories": [
+            {
+              "measurements": [
+                {
+                  "groupId": "OG000",
+                  "value": "17.0",
+                  "spread": "25.4"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "5.1",
+                  "spread": "24.5"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
