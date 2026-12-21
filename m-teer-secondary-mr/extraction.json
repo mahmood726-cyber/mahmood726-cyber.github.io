@@ -1351,7 +1351,7 @@
       "unit": "Events / person-years, not participants",
       "source": "Butler Table 3",
       "url": "https://academic.oup.com/eurheartj/article/47/19/2290/8384163",
-      "notes": "Do not count health-status strata as separate trials; mortality window is complete follow-up.",
+      "notes": "Do not count health-status strata as separate trials; this hospitalization outcome was reported within 24 months.",
       "source_mode": "linked original",
       "status": "candidate",
       "img": null
@@ -1368,7 +1368,7 @@
       "unit": "Events / person-years, not participants",
       "source": "Butler Table 3",
       "url": "https://academic.oup.com/eurheartj/article/47/19/2290/8384163",
-      "notes": "Do not count health-status strata as separate trials; mortality window is complete follow-up.",
+      "notes": "Do not count health-status strata as separate trials; this hospitalization outcome was reported within 24 months.",
       "source_mode": "linked original",
       "status": "candidate",
       "img": null
@@ -1385,7 +1385,7 @@
       "unit": "Events / person-years, not participants",
       "source": "Butler Table 3",
       "url": "https://academic.oup.com/eurheartj/article/47/19/2290/8384163",
-      "notes": "Do not count health-status strata as separate trials; mortality window is complete follow-up.",
+      "notes": "Do not count health-status strata as separate trials; this hospitalization outcome was reported within 24 months.",
       "source_mode": "linked original",
       "status": "candidate",
       "img": null
@@ -1402,7 +1402,7 @@
       "unit": "Events / person-years, not participants",
       "source": "Butler Table 3",
       "url": "https://academic.oup.com/eurheartj/article/47/19/2290/8384163",
-      "notes": "Do not count health-status strata as separate trials; mortality window is complete follow-up.",
+      "notes": "Do not count health-status strata as separate trials; this hospitalization outcome was reported within 24 months.",
       "source_mode": "linked original",
       "status": "candidate",
       "img": null
@@ -1419,7 +1419,7 @@
       "unit": "Events / person-years, not participants",
       "source": "Butler Table 3",
       "url": "https://academic.oup.com/eurheartj/article/47/19/2290/8384163",
-      "notes": "Do not count health-status strata as separate trials; mortality window is complete follow-up.",
+      "notes": "Do not count health-status strata as separate trials; this hospitalization outcome was reported within 24 months.",
       "source_mode": "linked original",
       "status": "candidate",
       "img": null
@@ -1436,7 +1436,7 @@
       "unit": "Events / person-years, not participants",
       "source": "Butler Table 3",
       "url": "https://academic.oup.com/eurheartj/article/47/19/2290/8384163",
-      "notes": "Do not count health-status strata as separate trials; mortality window is complete follow-up.",
+      "notes": "Do not count health-status strata as separate trials; this hospitalization outcome was reported within 24 months.",
       "source_mode": "linked original",
       "status": "candidate",
       "img": null
