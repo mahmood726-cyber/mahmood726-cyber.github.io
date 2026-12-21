@@ -69,5 +69,69 @@
       "webp_sha256": "63b8f35c361968fc88650a94ee1b41da42abf003b9ec50bddd7b88a725ee2a51"
     }
   ],
-  "crop_coordinate_system": "PDF points, origin upper left; 216 dpi; lossless WebP"
+  "crop_coordinate_system": "PDF points, origin upper left; 216 dpi; lossless WebP",
+  "missing_score_source_clips": {
+    "status": "Procedural source only; no human risk-of-bias judgement assigned.",
+    "fragments": [
+      {
+        "key": "impute",
+        "pdf_page": 21,
+        "coordinates_pdf_points": [
+          121,
+          449,
+          307,
+          462
+        ],
+        "webp_sha256": "cb33227f8ff0dae1b2c15b3a1143f39779f43313c1633ad8a0ca5250b1ac926e"
+      },
+      {
+        "key": "cause",
+        "pdf_page": 21,
+        "coordinates_pdf_points": [
+          324,
+          449,
+          532,
+          462
+        ],
+        "webp_sha256": "077ac974cb2d1a39bb5f800656537ab8cd622ca67a3d981f26cd1313452b1d65"
+      },
+      {
+        "key": "months",
+        "pdf_page": 21,
+        "coordinates_pdf_points": [
+          72,
+          462,
+          109,
+          475
+        ],
+        "webp_sha256": "0b7b91d8d84e2fa589b65ded4b3ebda65af4b295940b8e8ca4aca6558805fc1e"
+      },
+      {
+        "key": "itt",
+        "pdf_page": 23,
+        "coordinates_pdf_points": [
+          477,
+          210,
+          525,
+          225
+        ],
+        "webp_sha256": "f3d6df425a6df59d4fb00ddf34a721920bfdad16efe2e3dd837486cea7c647d0"
+      },
+      {
+        "key": "population",
+        "pdf_page": 23,
+        "coordinates_pdf_points": [
+          299,
+          224,
+          393,
+          239
+        ],
+        "webp_sha256": "9b6fa457e6b07496e51bcdf9fdce5078cf20b92c89fb5fcfc7f73f224092d99f"
+      }
+    ],
+    "limitations": [
+      "No questionnaire completion counts in Figure 8",
+      "No treatment of other missing scores established by these clips"
+    ]
+  }
 }
