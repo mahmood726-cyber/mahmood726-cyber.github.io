@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-24",
+  "status": "AI candidate; abstract-grounded only, full-text and independent human checks pending; not approved as review outcome",
+  "parent": {
+    "trial": "ALONE-AF",
+    "registration": "NCT04432220",
+    "pmid": 40886309,
+    "randomized": {
+      "withdrawal": 417,
+      "continuation": 423
+    }
+  },
+  "report": {
+    "pmid": 42035938,
+    "doi": "10.1016/j.hrthm.2026.04.023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42035938/",
+    "journal": "Heart Rhythm 2026;23:e2471–e2478",
+    "role": "same-parent secondary cognitive report, not additional RCT",
+    "locators": [
+      "Abstract Methods: both baseline and 2-year MoCA completed",
+      "Abstract Results: arm changes and between-group difference",
+      "Abstract Conclusion: not designed for this association"
+    ],
+    "publisher": "https://www.heartrhythmjournal.com/article/S1547-5271%2826%2902273-3/fulltext",
+    "repository": "https://dspace.ewha.ac.kr/handle/2015.oak/276896",
+    "rights": "factual abstract observations only; no screenshot or full text verified"
+  },
+  "candidate": {
+    "outcome": "2-year MoCA change, complete-case subset, separate from clinical stroke and MRI lesions",
+    "withdrawal": {
+      "paired_complete": 318,
+      "parent_randomized": 417,
+      "outside_paired_subset": 99,
+      "outside_paired_pct": 23.741007194244606,
+      "baseline_mean": 24.4,
+      "followup_mean": 25,
+      "reported_change": 0.6,
+      "ci": [
+        0.3,
+        0.9
+      ]
+    },
+    "continuation": {
+      "paired_complete": 328,
+      "parent_randomized": 423,
+      "outside_paired_subset": 95,
+      "outside_paired_pct": 22.458628841607567,
+      "baseline_mean": 24.2,
+      "followup_mean": 24.9,
+      "reported_change": 0.7,
+      "ci": [
+        0.4,
+        1
+      ]
+    },
+    "reported_between_group_change": {
+      "estimate": 0.1,
+      "ci": [
+        -0.3,
+        0.5
+      ],
+      "p": 0.759,
+      "direction": "not explicitly established in abstract; do not infer from rounded arm changes"
+    },
+    "paired_total": 646,
+    "not_in_paired_subset": 194,
+    "nonincluded_pct": 23.095238095238095,
+    "analysis": "No new RCT, no pooling, no noninferiority/equivalence claim. Verify missing reasons, population and estimator/adjustment, sign, CI and source tables."
+  },
+  "comparison": {
+    "rr_only_reviews": [
+      42282058,
+      42717288,
+      42398953
+    ],
+    "note": "Known reviews cover randomized thromboembolism/bleeding; no cognition outcome in inspected abstracts. Full review comparator check required before novelty claim."
+  },
+  "odin_grid_check": {
+    "path": "odin-mri-completion-sensitivity.csv",
+    "sha": "59060f1abf4fd738d8e075c435f25e5e10bc832f",
+    "rows": 168,
+    "distinct": 168,
+    "maximum_absolute_rounding_error_pp": 1.515232384e-11,
+    "min_pp": -15.15151515,
+    "max_pp": 8.87088709,
+    "positive": 45,
+    "negative": 123,
+    "zero": 0,
+    "all_missing_positive_rd_pp": -4.26042604,
+    "status": "hypothetical missing-scan completion only, not probability or observed risk"
+  }
+}
