@@ -17,6 +17,9 @@ function view(p){
  write(key+':exposure',[...exposed]);
 }
 for(const p of document.querySelectorAll('[data-psx-rating]')){
+ const handoff=document.createElement('p');handoff.textContent="This HTML is the worksheet. To return your decisions, download answers JSON, then attach the resulting JSON or paste the exported answers. Saving or forwarding this HTML does not send your answers.";handoff.style.cssText='padding:.4rem;border-left:3px solid #17695b;background:#f2f7f4';
+ const actionRow=field(p,'download').closest('p')||field(p,'download');actionRow.before(handoff);
+ const copy=document.createElement('textarea');copy.readOnly=true;copy.rows=6;copy.hidden=true;copy.style.width='100%';copy.setAttribute('data-psx-return-json','');copy.setAttribute('aria-label','Copyable reviewer export JSON for '+p.dataset.psxRating);p.append(copy);
  const label=document.createElement('label'), note=document.createElement('textarea');
  label.textContent='Discrepancy or notes (optional, even on a confirmed rating)';
  note.rows=2;note.style.width='100%';note.maxLength=3000;note.value=notes.get(p.dataset.psxRating)||'';
@@ -24,7 +27,7 @@ for(const p of document.querySelectorAll('[data-psx-rating]')){
  note.setAttribute('data-psx-discrepancy','');label.append(note);
  const why=field(p,'why');const whyContainer=why.closest('label')||why;
  whyContainer.after(label);
- note.addEventListener('input',()=>{const id=p.dataset.psxRating;if(note.value)notes.set(id,note.value);else notes.delete(id);const ok=write(notesKey,Object.fromEntries(notes));status(p,ok?'Note saved in this tab; download to keep a copy.':'Note stored on this open page only. Download before leaving.');refresh(p)});
+ note.addEventListener('input',()=>{const id=p.dataset.psxRating;if(note.value)notes.set(id,note.value);else notes.delete(id);const ok=write(notesKey,Object.fromEntries(notes));status(p,ok?'Note saved in this browser tab only; download and attach the JSON or paste the export.':'Note stored on this open page only. Export and attach before leaving.');refresh(p)});
  const r=saved.get(p.dataset.psxRating);if(r){
   const sel=field(p,'pick');if([...sel.options].some(o=>o.value===r.decision)){sel.value=r.decision;field(p,'why').value=r.reason||'';status(p,'Previous local draft restored. Recheck the source before changing it.');}
  }
@@ -44,15 +47,18 @@ document.addEventListener('click',e=>{
   if(!why.value.trim()){status(p,'Add your own reason before confirming.');why.focus();return;}
   saved.set(id,{id,question:field(p,'name').textContent,decision:sel.value,reason:why.value.trim(),source:field(p,'source').textContent,sourceInspected:true,suggestionSeen:exposed.has(id),confirmedAt:new Date().toISOString(),status:'local reviewer confirmation only; not adjudicated'});
   const ok=write(key,[...saved.values()]);
-  status(p,ok?'Confirmed in this tab only. Download to keep a copy.':'Confirmed in memory only. Download before leaving.');refresh(p);return;
+  status(p,ok?'Confirmed in this browser tab only. Download and attach the JSON or paste the export.':'Confirmed in memory only. Export before leaving.');refresh(p);return;
  }
  if(action==='clear'){
-  saved.delete(id);write(key,[...saved.values()]);notes.delete(id);write(notesKey,Object.fromEntries(notes));p.querySelector('[data-psx-discrepancy]').value='';sel.value='';box.checked=false;why.value='';status(p,'Local confirmation cleared. Prior suggestion exposure is retained.');refresh(p);return;
+  saved.delete(id);write(key,[...saved.values()]);notes.delete(id);write(notesKey,Object.fromEntries(notes));p.querySelector('[data-psx-discrepancy]').value='';sel.value='';box.checked=false;why.value='';const copy=p.querySelector('[data-psx-return-json]');copy.value='';copy.hidden=true;status(p,'Local confirmation cleared. Prior suggestion exposure is retained.');refresh(p);return;
  }
  if(action==='download'&&(saved.has(id)||notes.get(id)?.trim())){
   const review=saved.get(id)||null;
-  const r=URL.createObjectURL(new Blob([JSON.stringify({version:1,page:location.pathname,question_id:id,review,discrepancy_note:notes.get(id)?.trim()||null,notes_only:review===null},null,2)],{type:'application/json'}));
-  const a=document.createElement('a');a.href=r;a.download=id+'-source-check.json';a.click();setTimeout(()=>URL.revokeObjectURL(r),1500);status(p,'Download requested. Nothing was submitted.');
+  const payload=JSON.stringify({version:1,page:location.pathname,question_id:id,review,discrepancy_note:notes.get(id)?.trim()||null,notes_only:review===null},null,2);
+  const copy=p.querySelector('[data-psx-return-json]');copy.value=payload;copy.hidden=false;
+  try{const r=URL.createObjectURL(new Blob([payload],{type:'application/json'}));
+  const a=document.createElement('a');a.href=r;a.download=id+'-source-check.json';a.click();setTimeout(()=>URL.revokeObjectURL(r),1500);status(p,'Export generated locally. Attach the JSON or paste the fallback. Nothing has been sent or received.');}
+  catch{status(p,'Download unavailable. Select and paste the export below into your reply. Nothing has been sent or received.');}
  }
 });
 })();

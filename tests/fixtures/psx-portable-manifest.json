@@ -1,0 +1,27 @@
+{
+  "schema": "psx-return-manifest-v1",
+  "export_schema": "psx-source-check-v2",
+  "pack": "SYNTHETIC-TRIAL-v2",
+  "pack_version": "2",
+  "source_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "fields": [
+    {
+      "id": "A",
+      "required": true,
+      "locator": "fixture A",
+      "allowed": [
+        "Yes",
+        "No",
+        "Unsure"
+      ]
+    },
+    {
+      "id": "B",
+      "required": true,
+      "locator": "fixture B",
+      "kind": "integer",
+      "min": 0,
+      "max": 999
+    }
+  ]
+}
