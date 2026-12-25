@@ -106,7 +106,7 @@ try:
             assert count>0, (review,page_name)
             print("NOTES", review, page_name, count)
         page.goto(url+"/finerenone-cv-review/screening.html")
-        assert page.get_by_role("button",name="Copy displayed source text",exact=True).count()>0
+        assert page.locator("button[aria-label^='Copy displayed source text for evidence field ']").count()>0
         print("PASS: portfolio legacy pages and source-copy controls.")
         context.close()
         browser.close()
