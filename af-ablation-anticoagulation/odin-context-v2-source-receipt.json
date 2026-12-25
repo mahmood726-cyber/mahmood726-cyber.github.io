@@ -1,0 +1,225 @@
+{
+  "pack": "AF-ODIn-context-v2",
+  "version": 2,
+  "date": "2026-12-25",
+  "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11269394.1/PMC11269394.1.pdf",
+  "doi": "10.1007/s00392-023-02319-9",
+  "pdf_sha256": "0cbcf0d85ad757700629c5e49d59f8f8d80a7414227a1ee27db1eeeb93c1e93a",
+  "license": "CC BY 4.0",
+  "pixel_provenance": "Original PDF rendered PyMuPDF 2x, lossless WebP; overlays added separately in SVG; not a typed reconstruction.",
+  "fields": [
+    {
+      "id": "on_n",
+      "label": "Q1A",
+      "question": "How many participants were randomized to On OAC?",
+      "locator": "PDF p. 9 Table 2 full header"
+    },
+    {
+      "id": "off_n",
+      "label": "Q1B",
+      "question": "How many participants were randomized to Off OAC?",
+      "locator": "PDF p. 9 Table 2 full header"
+    },
+    {
+      "id": "on_events",
+      "label": "Q2A",
+      "question": "How many participants with new MRI lesions are printed for On OAC?",
+      "locator": "PDF p. 9 Table 2 primary endpoint row"
+    },
+    {
+      "id": "off_events",
+      "label": "Q2B",
+      "question": "How many participants with new MRI lesions are printed for Off OAC?",
+      "locator": "PDF p. 9 Table 2 primary endpoint row"
+    },
+    {
+      "id": "on_observed",
+      "label": "Q3A",
+      "question": "How many On OAC participants had an observed final MRI? Add the two Figure 2 counts.",
+      "locator": "PDF p. 9 Figure 2 On OAC; calculated sum, not a printed total"
+    },
+    {
+      "id": "off_observed",
+      "label": "Q3B",
+      "question": "How many Off OAC participants had an observed final MRI? Add the two Figure 2 counts.",
+      "locator": "PDF p. 9 Figure 2 Off OAC; calculated sum, not a printed total"
+    },
+    {
+      "id": "missing_on",
+      "label": "Q4A",
+      "question": "How many On OAC participants did not have a final MRI?",
+      "locator": "PDF p. 8 Results, missing MRI paragraph"
+    },
+    {
+      "id": "missing_off",
+      "label": "Q4B",
+      "question": "How many Off OAC participants did not have a final MRI?",
+      "locator": "PDF p. 8 Results, missing MRI paragraph"
+    },
+    {
+      "id": "missing_rule",
+      "label": "Q5A",
+      "question": "What did Methods prescribe for missing MRI data?",
+      "locator": "PDF p. 4 Outcomes and adverse events"
+    },
+    {
+      "id": "missing_rule_table",
+      "label": "Q5B",
+      "question": "What does Table 2 note a say about missing values?",
+      "locator": "PDF p. 8 Table 2 note a, preceding page"
+    },
+    {
+      "id": "missing_rule_figure",
+      "label": "Q5C",
+      "question": "What does Figure 2 caption say about missing values?",
+      "locator": "PDF p. 9 Figure 2 caption"
+    },
+    {
+      "id": "sensitivity_on",
+      "label": "Q6A",
+      "question": "What percentage is reported for On OAC when missing scans are counted as failures?",
+      "locator": "PDF p. 8 Results, prespecified sensitivity analysis"
+    },
+    {
+      "id": "sensitivity_off",
+      "label": "Q6B",
+      "question": "What percentage is reported for Off OAC when missing scans are counted as failures?",
+      "locator": "PDF p. 8 Results, prespecified sensitivity analysis"
+    },
+    {
+      "id": "sensitivity_p",
+      "label": "Q6C",
+      "question": "What P value does Results report for the missing-as-failure sensitivity analysis?",
+      "locator": "PDF p. 8 Results, prespecified sensitivity analysis"
+    },
+    {
+      "id": "on_visit",
+      "label": "Q7A",
+      "question": "How many On OAC participants completed the 12-month study visit?",
+      "locator": "PDF p. 5 Results, completion counts"
+    },
+    {
+      "id": "off_visit",
+      "label": "Q7B",
+      "question": "How many Off OAC participants completed the 12-month study visit?",
+      "locator": "PDF p. 5 Results, completion counts"
+    },
+    {
+      "id": "on_stopped",
+      "label": "Q8A",
+      "question": "How many On OAC participants stopped OAC?",
+      "locator": "PDF p. 8 Results, crossover paragraph"
+    },
+    {
+      "id": "off_started",
+      "label": "Q8B",
+      "question": "How many Off OAC participants started OAC?",
+      "locator": "PDF p. 8 Results, crossover paragraph"
+    },
+    {
+      "id": "efficacy_population",
+      "label": "Q9",
+      "question": "Which population was used for the primary efficacy analysis?",
+      "locator": "PDF p. 5 Statistical analysis, primary outcome analysis"
+    }
+  ],
+  "assets": {
+    "table2-context": {
+      "page_pdf": 9,
+      "crop_points_top_left": [
+        48,
+        49,
+        551,
+        263
+      ],
+      "width": 1006,
+      "height": 428,
+      "webp_sha256": "9daa4940e6cbbf71ab63b0d7e25ea5ca28f5d03d126d404be2c334d65fa843dd"
+    },
+    "figure2-context": {
+      "page_pdf": 9,
+      "crop_points_top_left": [
+        48,
+        263,
+        551,
+        537
+      ],
+      "width": 1006,
+      "height": 548,
+      "webp_sha256": "69abb1bf7cabcbdcd52408fe5c8bb51f55f8278a0cba4e8237c21af6238572d1"
+    },
+    "table2-footnote-context": {
+      "page_pdf": 8,
+      "crop_points_top_left": [
+        302,
+        508,
+        551,
+        616
+      ],
+      "width": 498,
+      "height": 216,
+      "webp_sha256": "12cad232dbc00ac54cc0d94f3d13032b78d6a3fa91e9d55d7ba9275bfeda7961"
+    },
+    "results-context": {
+      "page_pdf": 8,
+      "crop_points_top_left": [
+        302,
+        267,
+        551,
+        434
+      ],
+      "width": 498,
+      "height": 334,
+      "webp_sha256": "f2013f6cdac4b20569be736bb417411e32f1b63b17b891a87c441a891af9a9af"
+    },
+    "methods-missing-context": {
+      "page_pdf": 4,
+      "crop_points_top_left": [
+        302,
+        248,
+        551,
+        347
+      ],
+      "width": 498,
+      "height": 198,
+      "webp_sha256": "4f255bcd160a5641030a5e070f979cb82c825a5a294ac18988a0ca09ede7c09f"
+    },
+    "visit-context": {
+      "page_pdf": 5,
+      "crop_points_top_left": [
+        302,
+        320,
+        551,
+        445
+      ],
+      "width": 498,
+      "height": 250,
+      "webp_sha256": "44bf353eba5a766da6cb30661756f378a879b999c0cb42b4973244286c151e7e"
+    },
+    "crossover-context": {
+      "page_pdf": 8,
+      "crop_points_top_left": [
+        48,
+        467,
+        295,
+        611
+      ],
+      "width": 494,
+      "height": 288,
+      "webp_sha256": "69f90042c085bd90d0eb9cbe412e54795a99bde1806de3b096befc1600cd7b64"
+    },
+    "methods-context": {
+      "page_pdf": 5,
+      "crop_points_top_left": [
+        48,
+        438,
+        295,
+        573
+      ],
+      "width": 494,
+      "height": 270,
+      "webp_sha256": "ab2b166b7c52cf74a74671c75d224f37914f2329493f24288fbf107edfb9e2a3"
+    }
+  },
+  "status": "Blank independent reviewer packet. No human responses or verification status attached."
+}

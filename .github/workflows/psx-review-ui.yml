@@ -1,0 +1,28 @@
+name: PSX reviewer UI regression
+on:
+  pull_request:
+    paths:
+      - 'psx-*.js'
+      - 'psx-review-playbook/**'
+      - 'af-ablation-anticoagulation/**'
+      - 'finerenone-cv-review/**'
+      - 'short-course-rr-tb/**'
+      - 'vivax-recurrence-prevention/**'
+      - 'm-teer-secondary-mr/**'
+      - 'hf14-iv-iron-review/**'
+      - 'tests/psx_review_browser.py'
+      - '.github/workflows/psx-review-ui.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: python tests/psx_review_browser.py

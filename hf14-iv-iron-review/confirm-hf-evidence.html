@@ -13,4 +13,4 @@ const wait=()=>{clearTimeout(timer);timer=setTimeout(()=>preview.hidden=true,240
 preview.onpointerenter=()=>clearTimeout(timer);preview.onpointerleave=wait;
 for(const b of document.querySelectorAll('button.thumb')){b.onpointerenter=e=>{if(e.pointerType==='mouse'&&!dlg.open)show(b)};b.onpointerleave=wait;b.onclick=()=>{clearTimeout(timer);preview.hidden=true;ttl.textContent=b.closest('figure').querySelector('figcaption').textContent;zoom.replaceChildren(b.querySelector('svg').cloneNode(true));dlg.showModal()}}
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){clearTimeout(timer);preview.hidden=true}})
-</script></html>
+</script><script src="/psx-copy-source-v1.js" defer></script><script src="/psx-legacy-notes-v1.js" defer></script></html>

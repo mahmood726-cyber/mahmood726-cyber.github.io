@@ -27,4 +27,4 @@ sv.replaceChildren(...paths);
 const schedule=()=>{if(!request)request=requestAnimationFrame(draw)};
 if(window.ResizeObserver){const observer=new ResizeObserver(schedule);for(const {row,decision,evidence} of entries){observer.observe(row);observer.observe(decision);observer.observe(evidence);}}
 if(window.MutationObserver){const observer=new MutationObserver(schedule);for(const {evidence} of entries)observer.observe(evidence,{childList:true,subtree:true});}document.addEventListener("scroll",schedule,true);document.addEventListener("error",schedule,true);document.addEventListener("load",schedule,true);addEventListener("resize",schedule);addEventListener("load",schedule);document.fonts?.ready.then(schedule);schedule();
-})();</script></body></html>
+})();</script><script src="/psx-copy-source-v1.js" defer></script><script src="/psx-legacy-notes-v1.js" defer></script></body></html>
