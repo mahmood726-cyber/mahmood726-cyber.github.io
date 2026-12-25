@@ -92,7 +92,7 @@ try:
         assert out["review"] is None and out["notes_only"] and out["discrepancy_note"]=="SYNTHETIC_RATING_NOTE"
         assert set(out)=={"version","page","question_id","review","discrepancy_note","notes_only"}
         assert json.loads(rating.locator("[data-psx-return-json]").input_value())==out
-        page.evaluate("URL.createObjectURL=()=>{throw Error('synthetic blocked download')}")
+        page.evaluate("()=>{URL.createObjectURL=()=>{throw Error('synthetic blocked download')};}")
         rating.locator("[data-psx-field=download]").click()
         assert rating.locator("[data-psx-return-json]").is_visible()
         assert "Download unavailable" in rating.locator("[data-psx-field=status]").inner_text()
@@ -150,7 +150,7 @@ try:
         assert notes_download.suggested_filename=="SYNTHETIC-TRIAL-v2-notes-only.json"
         assert json.loads(notes_raw)["answers"]=={}
         # The original form's download failure keeps copyable exact JSON available.
-        page.evaluate("URL.createObjectURL=()=>{throw Error('synthetic blocked download')}")
+        page.evaluate("()=>{URL.createObjectURL=()=>{throw Error('synthetic blocked download')};}")
         page.get_by_role("button",name="Download answers JSON",exact=True).click()
         assert page.locator("#review-json").is_visible()
         assert json.loads(page.locator("#review-json").input_value())["answers"]==answer["answers"]
