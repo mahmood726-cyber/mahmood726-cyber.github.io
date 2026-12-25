@@ -69,7 +69,9 @@ try:
         row.locator("textarea").fill("SYNTHETIC_SHARED")
         page.reload()
         assert row.locator("textarea").input_value()=="SYNTHETIC_SHARED"
-        out=downloaded(page, "[data-psx-source-form] button[type=submit]")
+        with page.expect_download() as event:
+            row.locator("xpath=ancestor::form[1]").locator("button[type=submit]").click()
+        out=json.loads(Path(event.value.path()).read_text())
         assert out["decisions"] == []
         assert out["discrepancy_notes"] == [{"field_id":field,"note":"SYNTHETIC_SHARED"}]
         row.locator("textarea").fill("")
@@ -98,6 +100,14 @@ try:
         assert "decisions" not in out
         note.fill("")
         print("PASS: legacy screening note sidecar and independent export.")
+        for review,page_name in [("af-ablation-anticoagulation","screening.html"),("af-ablation-anticoagulation","extraction.html"),("finerenone-cv-review","extraction.html"),("short-course-rr-tb","screening.html"),("short-course-rr-tb","extraction.html"),("vivax-recurrence-prevention","screening.html"),("vivax-recurrence-prevention","extraction.html"),("m-teer-secondary-mr","visual-source-review.html"),("hf14-iv-iron-review","screening.html"),("hf14-iv-iron-review","fulltext-screening.html"),("hf14-iv-iron-review","harms-evidence.html"),("hf14-iv-iron-review","confirm-hf-evidence.html"),("hf14-iv-iron-review","evidence.html")]:
+            page.goto(url+"/"+review+"/"+page_name)
+            count=page.locator("textarea[aria-label^='Discrepancy notes for ']").count()
+            assert count>0, (review,page_name)
+            print("NOTES", review, page_name, count)
+        page.goto(url+"/finerenone-cv-review/screening.html")
+        assert page.get_by_role("button",name="Copy displayed source text",exact=True).count()>0
+        print("PASS: portfolio legacy pages and source-copy controls.")
         context.close()
         browser.close()
 finally:
