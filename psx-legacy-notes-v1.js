@@ -68,14 +68,14 @@ function read(){try{const x=JSON.parse(sessionStorage.getItem(storage)||'{}');re
 const prev=read();const notes=new Map();
 const box=document.createElement('section');box.style.cssText='margin:1rem 0;padding:.75rem;border:1px solid #9ab4a9;border-radius:.5rem;background:#f3f7f3';
 const h=document.createElement('h2');h.textContent='Optional notes for this existing reviewer page';
-const p=document.createElement('p');p.textContent='Original answer controls and saved responses are unchanged. Use the separate notes box under each question to record source discrepancies, even if confirming. Download these notes separately with your original answers; notes alone are not confirmation. Do not enter names or patient data.';
+const p=document.createElement('p');p.textContent='Original answer controls and saved responses are unchanged. Use the separate notes box under each question to record source discrepancies, even if confirming. Download these notes and attach the notes JSON separately with your original answers, or paste the exported notes. Saving or forwarding this HTML does not send the notes or answers. Notes alone are not confirmation. Do not enter names or patient data.';
 const btn=document.createElement('button');btn.type='button';btn.textContent='Download discrepancy notes / show copy fallback';btn.style.minHeight='44px';
 const status=document.createElement('p');status.setAttribute('role','status');
 const copy=document.createElement('textarea');copy.readOnly=true;copy.rows=7;copy.hidden=true;copy.setAttribute('aria-label','Copyable discrepancy notes JSON');copy.style.width='100%';
 box.append(h,p,btn,status,copy);root.prepend(box);
 function save(){
  const data=Object.fromEntries([...notes].map(([k,entry])=>[k,entry.input.value]));
- try{sessionStorage.setItem(storage,JSON.stringify(data));status.textContent='Notes saved in this tab only. Download before closing.'}
+ try{sessionStorage.setItem(storage,JSON.stringify(data));status.textContent='Notes saved in this browser tab only. Download then attach or paste before closing.'}
  catch{status.textContent='Notes stored on this open page only. Download before closing.'}
 }
 for(const {el,key,label,anchor} of choices){
@@ -91,7 +91,7 @@ btn.addEventListener('click',()=>{
  if(!entries.length){status.textContent='Enter at least one discrepancy note.';return}
  const payload={schema:'psx-discrepancy-notes-v1',review_route:route,exported_utc:new Date().toISOString(),status:'notes only; original answers and verification decisions are separate and unchanged',notes:entries};
  const json=JSON.stringify(payload,null,2);copy.value=json;copy.hidden=false;
- try{const u=URL.createObjectURL(new Blob([json],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download='psx-discrepancy-notes.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);status.textContent='Download requested. Copy fallback is below. Nothing was uploaded.'}
- catch{status.textContent='Download failed; select and copy the export below.'}
+ try{const u=URL.createObjectURL(new Blob([json],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download='psx-discrepancy-notes.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);status.textContent='Notes export generated locally. Attach the JSON or paste the fallback below. Nothing has been sent or received.'}
+ catch{status.textContent='Download failed; select and paste the export below into your reply.'}
 });
 })();
