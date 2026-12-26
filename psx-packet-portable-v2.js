@@ -5,7 +5,7 @@ const pack=form.dataset.pack,version=form.dataset.version,source=form.dataset.so
 const namespace='psx-review-draft-v2:'+pack+':'+version+':'+source;
 const fields=[...form.querySelectorAll('[data-field-id]')];
 const status=document.getElementById('review-status'),copy=document.getElementById('review-json');
-const handoff=document.createElement('p');handoff.textContent="This HTML is the worksheet. To return your decisions, click Download answers JSON, then attach the resulting JSON or paste the exported answers. Saving or forwarding this HTML does not send your answers.";handoff.style.cssText='padding:.6rem;border-left:4px solid #17695b;background:#f2f7f4';form.prepend(handoff);
+const handoff=document.createElement('p');handoff.textContent="This HTML is the worksheet. To return your decisions, click Download answers JSON, then attach the resulting JSON or paste the exported answers. Saving or forwarding this HTML does not send your answers.";handoff.style.cssText='padding:.6rem;border-left:4px solid #17695b;background:#f2f7f4';const guide=document.createElement('a');guide.href='/psx-review-playbook/reviewer-start.html';guide.textContent='Start guide (no coding required)';const start=document.createElement('p');start.append('No programming is required for a source check: ',guide);form.prepend(handoff);form.prepend(start);
 const safe=s=>s.replace(/[^A-Za-z0-9_.-]/g,'-'), stem=safe(pack).endsWith('-v'+safe(version))?safe(pack):safe(pack)+'-v'+safe(version);
 const notesBtn=document.createElement('button');notesBtn.type='button';notesBtn.dataset.exportNotesOnly='';notesBtn.textContent='Download notes only (not decisions)';
 const submit=form.querySelector('button[type=submit]');submit.after(notesBtn);
@@ -36,6 +36,7 @@ restore();
 form.addEventListener('input',storeDraft);
 form.addEventListener('change',storeDraft);
 for(const field of fields){
+ const access=document.createElement('small');access.style.display='block';access.textContent='Use the note to record the source-access route if relevant: original report/registry reopened; supplied original crop only; displayed registry/other text; or inaccessible/insufficient. Do not infer original retrieval from a crop-only check.';noteOf(field).after(access);
  const button=field.querySelector('[data-clear-question]');
  button.addEventListener('click',()=>{answerOf(field).value='';noteOf(field).value='';storeDraft();answerOf(field).focus()});
 }
