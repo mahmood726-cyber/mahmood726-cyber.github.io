@@ -227,6 +227,68 @@ try:
         assert "Browser storage unavailable" in no_storage.locator("#review-status").inner_text()
         denied.close()
         print("PASS: portable-return fresh-profile file validation, exact separate notes export, wrong/HTML/unknown/duplicate/partial/truncated/value/schema/source rejection, structural receipt, copy fallback, mobile keyboard and unavailable storage.")
+        # v1.4 reviewer start and source-access note path; no real reviewer data.
+        for width in (360, 1280):
+            page.set_viewport_size({"width": width, "height": 900})
+            page.goto(url+"/psx-review-playbook/reviewer-start.html")
+            assert page.get_by_role("heading",name="Check the evidence, not the software").is_visible()
+            assert page.get_by_text("There is no programming",exact=False).is_visible()
+            assert page.get_by_text("Supplied original crop:",exact=False).is_visible()
+            assert page.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
+            page.get_by_role("link",name="Try an invented practice worksheet").focus()
+            page.keyboard.press("Enter")
+            page.wait_for_url("**/tests/fixtures/psx-portable-worksheet.html")
+            assert page.get_by_role("link",name="Start guide (no coding required)").is_visible()
+            assert page.locator("[data-field-id]").filter(has_text="record the source-access route").count()==2
+            route_note="SYNTHETIC: supplied original crop; source report not reopened"
+            page.get_by_label("Synthetic answer A").select_option("Yes")
+            page.get_by_label("Synthetic answer B").fill("42")
+            page.get_by_label("Synthetic note A").fill(route_note)
+            page.reload()
+            assert page.get_by_label("Synthetic note A").input_value()==route_note
+            with page.expect_download() as event:
+                page.get_by_role("button",name="Download answers JSON",exact=True).click()
+            out=json.loads(Path(event.value.path()).read_text())
+            assert event.value.suggested_filename=="SYNTHETIC-TRIAL-v2-answers.json"
+            assert out["answers"]=={"A":"Yes","B":"42"}
+            assert out["discrepancy_notes"]=={"A":route_note}
+            assert set(out)=={"schema","pack","pack_version","source_sha256","exported_at","status","answers","discrepancy_notes","source_locations"}
+            page.locator("[data-field-id=A] [data-clear-question]").click()
+            page.locator("[data-field-id=B] [data-clear-question]").click()
+            page.goto(url+"/af-ablation-anticoagulation/index.html")
+            assert page.get_by_role("link",name="Start guide (no coding required)").first.is_visible()
+            row=page.locator("[data-proof-id]").first
+            assert row.get_by_text("If relevant, note how you accessed this field",exact=False).is_visible()
+            row.locator("textarea").fill(route_note)
+            with page.expect_download() as event:
+                row.locator("xpath=ancestor::form[1]").locator("button[type=submit]").click()
+            out=json.loads(Path(event.value.path()).read_text())
+            assert event.value.suggested_filename=="psx-source-decisions.json"
+            assert out["decisions"]==[]
+            assert out["discrepancy_notes"]==[{"field_id":row.get_attribute("data-proof-id"),"note":route_note}]
+            row.locator("textarea").fill("")
+        print("PASS: v1.4 no-code guide, keyboard entry, mobile/desktop, access-route note and unchanged legacy/portable exports.")
+        # Synthetic release-gate cases. These are declared QA verdicts, not pixel detection.
+        page.goto(url+"/tests/fixtures/psx-release-gate-fixture.html")
+        page.wait_for_function("Array.from(document.images).length===2 && Array.from(document.images).every(i=>i.complete && i.naturalWidth>0)")
+        cases=json.loads(page.locator("#results").inner_text())
+        assert cases["complete"]["ready_for_additional_release_checks"]
+        clipped=cases["all_images_present_but_bad_crop"]
+        assert not clipped["source_marks"]["complete"]
+        assert clipped["calculated_exhibits"]["complete"] and clipped["judgments"]["complete"]
+        assert any("clipped" in x for x in clipped["source_marks"]["holds"])
+        assert any("misplaced" in x for x in clipped["source_marks"]["holds"])
+        assert not clipped["ready_for_additional_release_checks"]
+        grade=cases["all_crops_pass_but_missing_grade"]
+        assert grade["source_marks"]["complete"] and grade["calculated_exhibits"]["complete"]
+        assert not grade["judgments"]["complete"] and not grade["ready_for_additional_release_checks"]
+        assert any("analysis input" in x for x in grade["judgments"]["holds"])
+        assert any("clinical threshold" in x for x in grade["judgments"]["holds"])
+        assert any("judgement receipts" in x for x in grade["judgments"]["holds"])
+        replay=cases["all_crops_and_ratings_pass_but_missing_replay"]
+        assert replay["source_marks"]["complete"] and replay["judgments"]["complete"]
+        assert not replay["calculated_exhibits"]["complete"] and not replay["ready_for_additional_release_checks"]
+        print("PASS: independent source exactness/context, calculated exhibit replay, and RoB/GRADE judgement gates; images alone cannot clear a gate.")
         context.close()
         browser.close()
 finally:

@@ -2,7 +2,7 @@
 // Additive usability extension. Original field IDs, decision names, and decision-note semantics are unchanged.
 for (const form of document.querySelectorAll('[data-psx-source-form]')) {
   const rows=[...form.querySelectorAll('[data-proof-id]')],status=form.querySelector('[role=status]');
-  const help=document.createElement('p');help.textContent="This HTML is the worksheet. To return your decisions, download answers JSON, then attach the resulting JSON or paste the exported answers. Saving or forwarding this HTML does not send your answers.";help.style.cssText='padding:.5rem;border-left:4px solid #17695b;background:#f2f7f4';form.prepend(help);
+  const help=document.createElement('p');help.textContent="This HTML is the worksheet. To return your decisions, download answers JSON, then attach the resulting JSON or paste the exported answers. Saving or forwarding this HTML does not send your answers.";help.style.cssText='padding:.5rem;border-left:4px solid #17695b;background:#f2f7f4';const guide=document.createElement('a');guide.href='/psx-review-playbook/reviewer-start.html';guide.textContent="Start guide (no coding required)";const start=document.createElement('p');start.append("No programming is required for a source check: ",guide);form.prepend(help);form.prepend(start);
   const namespace='psx-source-form-discrepancies-v1:'+location.pathname;
   const noteKey=row=>namespace+':'+row.dataset.proofId;
   function storageRead(k){try{return sessionStorage.getItem(k)||''}catch{return ''}}
@@ -25,7 +25,7 @@ for (const form of document.querySelectorAll('[data-psx-source-form]')) {
   rows.forEach(row=>{
     const label=document.createElement('label');label.textContent='Discrepancy or notes (optional, even if Confirm)';
     const note=document.createElement('textarea');note.rows=2;note.style.width='100%';note.autocomplete='off';note.maxLength=3000;note.setAttribute('aria-label','Discrepancy or notes for '+row.dataset.proofId);
-    note.value=storageRead(noteKey(row));label.append(note);row.append(label);extraNotes.set(row,note);
+    note.value=storageRead(noteKey(row));const route=document.createElement('small');route.style.display='block';route.textContent="If relevant, note how you accessed this field: original report/registry reopened; supplied original crop only; displayed registry/other text; or inaccessible/insufficient. Use Unsure for inadequate evidence. A crop-only check does not establish independently reopening the report.";label.append(route,note);row.append(label);extraNotes.set(row,note);
     note.addEventListener('input',()=>{if(!storageWrite(noteKey(row),note.value))status.textContent='Notes stored in this open page only. Download and attach/export before leaving.';});
     update(row);row.addEventListener('input',()=>update(row));
   });
