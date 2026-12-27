@@ -2,6 +2,8 @@
 
 Source for **[mahmood726-cyber.github.io](https://mahmood726-cyber.github.io/)** — Mahmood Ahmad's curated portfolio of evidence-synthesis tools, courses, and methods atlases.
 
+The meta-analysis workflow is now presented as **Ahmad Meta-analysis System (AMS)**: PSX for paper-based search, screening and extraction; Ahmad Meta for statistical analysis. Historical project names, links, and study identifiers are preserved.
+
 ## How it works
 
 - `data/site.yaml` — hero copy, byline, stats, about, footer.
