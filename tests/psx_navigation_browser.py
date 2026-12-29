@@ -34,7 +34,7 @@ try:
         browser = p.chromium.launch(headless=True, **({"executable_path": executable} if executable else {}))
         page = browser.new_page()
         for width in [360, 1280]:
-            page.set_viewport_size({"width": width, "height": 900})
+            page.set_viewport_size({"width": width, "height": 800 if width == 360 else 900})
             page.goto(base + "/scheduled-meta-analyses/index.html")
             home = page.locator('section[aria-labelledby="review-homes"]')
             assert home.locator('li > a').count() == 12
@@ -49,6 +49,9 @@ try:
                 primary = panel.locator("a.ams-review-start")
                 assert primary.count() == 1 and primary.get_attribute("href") == destination
                 assert primary.bounding_box()["height"] >= 44, route
+                if width == 360:
+                    box = primary.bounding_box()
+                    assert box["y"] + box["height"] <= 800, (route, box)
                 assert panel.evaluate("(e)=>e.getBoundingClientRect().left>=0 && e.getBoundingClientRect().right<=innerWidth+1 && e.scrollWidth<=e.clientWidth+1"),route
                 assert "notes-only export is not a decision return" in panel.inner_text().lower(),route
                 assert "private worksheet" in panel.inner_text().lower(),route
